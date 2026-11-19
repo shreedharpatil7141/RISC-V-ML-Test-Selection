@@ -1,0 +1,1247 @@
+[
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 48,
+        "start": 0
+      },
+      {
+        "end_exclusive": 404,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16392,
+        "origin": "explicit source operands",
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "origin": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 0,
+    "generator": "Stage16_8B corrected_evaluation_corpus.py",
+    "generator_source_sha256": "175250690cc44b5532156477ee4a0e1b56fd4c82bf36cb8d338f6a459f092a07",
+    "image_file_sha256": "b5fdaf535998195cc219d4a13bf83ed9284520c40f5d68e0099a40cab666ffa1",
+    "image_path": "stage8_hex/seed_loop_carried_forwarding_16104100.hex",
+    "image_payload_sha256": "b365e190f66d1934c95339416def75a79333be12a412cffb1baa2a56dc084842",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_final:loop_carried_forwarding:16104100",
+    "name": "seed_loop_carried_forwarding_16104100",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 48
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 404
+      }
+    ],
+    "predictor_input": false,
+    "replicate_index": 1,
+    "role": "final_evaluation",
+    "seed": 370163968,
+    "seed_hex": "16104100",
+    "source_file_sha256": "bb81daabbdd90cf7df69792cf680fa185353f2dc30677169fef0549aa3bb24df",
+    "source_path": "stage8_src/seed_loop_carried_forwarding_16104100.s",
+    "source_sha256": "3da0d3858dd8534e9e36e05f5cf7c3b24ea7cd773ef452d27497de64dfef95c6",
+    "static_decoder_contract": "v1.4 approved 71 ordered predictors; explicit assembler code regions; no outcome-derived regions",
+    "template_family": "loop_carried_forwarding",
+    "template_identity": "loop_carried_forwarding"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 48,
+        "start": 0
+      },
+      {
+        "end_exclusive": 404,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16392,
+        "origin": "explicit source operands",
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "origin": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 0,
+    "generator": "Stage16_8B corrected_evaluation_corpus.py",
+    "generator_source_sha256": "175250690cc44b5532156477ee4a0e1b56fd4c82bf36cb8d338f6a459f092a07",
+    "image_file_sha256": "dd7cfb83a8349e9fd1f19f9c76960fbd09b0bac79f84d82a6cb86b9904bf4869",
+    "image_path": "stage8_hex/seed_loop_carried_forwarding_16104200.hex",
+    "image_payload_sha256": "7e7981eaa1e526fdb9fb23595364493fc4007b261e8800293cda5ecf67709cf4",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_final:loop_carried_forwarding:16104200",
+    "name": "seed_loop_carried_forwarding_16104200",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 48
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 404
+      }
+    ],
+    "predictor_input": false,
+    "replicate_index": 2,
+    "role": "final_evaluation",
+    "seed": 370164224,
+    "seed_hex": "16104200",
+    "source_file_sha256": "b626e5c92a52805058caeec83a8c12c219236a25f916241b0490530ac0f6122d",
+    "source_path": "stage8_src/seed_loop_carried_forwarding_16104200.s",
+    "source_sha256": "97e9f6930b6442c60243bda01d1b543ef30e8ac2040cd504da6c304383504177",
+    "static_decoder_contract": "v1.4 approved 71 ordered predictors; explicit assembler code regions; no outcome-derived regions",
+    "template_family": "loop_carried_forwarding",
+    "template_identity": "loop_carried_forwarding"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 48,
+        "start": 0
+      },
+      {
+        "end_exclusive": 404,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16392,
+        "origin": "explicit source operands",
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "origin": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 0,
+    "generator": "Stage16_8B corrected_evaluation_corpus.py",
+    "generator_source_sha256": "175250690cc44b5532156477ee4a0e1b56fd4c82bf36cb8d338f6a459f092a07",
+    "image_file_sha256": "73f225a0e65db81a992db244229e2db66769e3f332369c372bc4edbd43c223ad",
+    "image_path": "stage8_hex/seed_loop_carried_forwarding_16104300.hex",
+    "image_payload_sha256": "f8892a87cfc952bb89fdbfaa649e1c5a89b6b6eb68ec9e61295778f2e2be86ea",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_final:loop_carried_forwarding:16104300",
+    "name": "seed_loop_carried_forwarding_16104300",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 48
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 404
+      }
+    ],
+    "predictor_input": false,
+    "replicate_index": 3,
+    "role": "final_evaluation",
+    "seed": 370164480,
+    "seed_hex": "16104300",
+    "source_file_sha256": "76914dfdee95c03dbf5da592cdd36afd3fb5afb9066f7330aae8ba0462473205",
+    "source_path": "stage8_src/seed_loop_carried_forwarding_16104300.s",
+    "source_sha256": "740feb7bb1d593f7f0033614085f422d07912d2398f0b64c6ab83b73710f7a91",
+    "static_decoder_contract": "v1.4 approved 71 ordered predictors; explicit assembler code regions; no outcome-derived regions",
+    "template_family": "loop_carried_forwarding",
+    "template_identity": "loop_carried_forwarding"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 20,
+        "start": 0
+      },
+      {
+        "end_exclusive": 264,
+        "start": 252
+      },
+      {
+        "end_exclusive": 280,
+        "start": 272
+      },
+      {
+        "end_exclusive": 404,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "origin": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 1,
+    "generator": "Stage16_8B corrected_evaluation_corpus.py",
+    "generator_source_sha256": "175250690cc44b5532156477ee4a0e1b56fd4c82bf36cb8d338f6a459f092a07",
+    "image_file_sha256": "bd171ca80d9e2f23c4f561f698f67ebc4990d91d644ca36d8363935333ca5bd4",
+    "image_path": "stage8_hex/seed_mixed_width_boundary_control_16114100.hex",
+    "image_payload_sha256": "c261f88feb90d8391320b72515a273ad8ad95640e39e2eac9577462ef572d9ba",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_final:mixed_width_boundary_control:16114100",
+    "name": "seed_mixed_width_boundary_control_16114100",
+    "padding_regions": [
+      {
+        "end_exclusive": 252,
+        "kind": "org_gap",
+        "start": 20
+      },
+      {
+        "end_exclusive": 272,
+        "kind": "org_gap",
+        "start": 264
+      },
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 280
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 404
+      }
+    ],
+    "predictor_input": false,
+    "replicate_index": 1,
+    "role": "final_evaluation",
+    "seed": 370229504,
+    "seed_hex": "16114100",
+    "source_file_sha256": "03871a09bdcf73fb495b6e360fbf3f478d332991b0a9f8f28c2c63036af68463",
+    "source_path": "stage8_src/seed_mixed_width_boundary_control_16114100.s",
+    "source_sha256": "a9997ecb0a837bd5e33b7c402d1ae43f04532cf8861c857e8b1c59219f178883",
+    "static_decoder_contract": "v1.4 approved 71 ordered predictors; explicit assembler code regions; no outcome-derived regions",
+    "template_family": "mixed_width_boundary_control",
+    "template_identity": "mixed_width_boundary_control"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 20,
+        "start": 0
+      },
+      {
+        "end_exclusive": 264,
+        "start": 252
+      },
+      {
+        "end_exclusive": 280,
+        "start": 272
+      },
+      {
+        "end_exclusive": 404,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "origin": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 1,
+    "generator": "Stage16_8B corrected_evaluation_corpus.py",
+    "generator_source_sha256": "175250690cc44b5532156477ee4a0e1b56fd4c82bf36cb8d338f6a459f092a07",
+    "image_file_sha256": "0994a32f26d81cc6f580d615cbc707a31d3a7189e86b6d16e0bb5a8f4270e42b",
+    "image_path": "stage8_hex/seed_mixed_width_boundary_control_16114200.hex",
+    "image_payload_sha256": "19f9f13d977aca90acdea378e618bdccb6ab7add80d9d6cd82211d675b20d10f",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_final:mixed_width_boundary_control:16114200",
+    "name": "seed_mixed_width_boundary_control_16114200",
+    "padding_regions": [
+      {
+        "end_exclusive": 252,
+        "kind": "org_gap",
+        "start": 20
+      },
+      {
+        "end_exclusive": 272,
+        "kind": "org_gap",
+        "start": 264
+      },
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 280
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 404
+      }
+    ],
+    "predictor_input": false,
+    "replicate_index": 2,
+    "role": "final_evaluation",
+    "seed": 370229760,
+    "seed_hex": "16114200",
+    "source_file_sha256": "c51ae58099b212f34191ea86569b9d48fa1c85dea8d5c48d304143901e59ec7d",
+    "source_path": "stage8_src/seed_mixed_width_boundary_control_16114200.s",
+    "source_sha256": "14258ef4e2d109efc6541330007f33c539e8629b8d59f51e03c444f1f923698e",
+    "static_decoder_contract": "v1.4 approved 71 ordered predictors; explicit assembler code regions; no outcome-derived regions",
+    "template_family": "mixed_width_boundary_control",
+    "template_identity": "mixed_width_boundary_control"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 20,
+        "start": 0
+      },
+      {
+        "end_exclusive": 264,
+        "start": 252
+      },
+      {
+        "end_exclusive": 280,
+        "start": 272
+      },
+      {
+        "end_exclusive": 404,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "origin": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 1,
+    "generator": "Stage16_8B corrected_evaluation_corpus.py",
+    "generator_source_sha256": "175250690cc44b5532156477ee4a0e1b56fd4c82bf36cb8d338f6a459f092a07",
+    "image_file_sha256": "6ad75d48123ef4884d534dd79062fcc4d3c0554ad6bea88b2c4dc9b61f719c2a",
+    "image_path": "stage8_hex/seed_mixed_width_boundary_control_16114300.hex",
+    "image_payload_sha256": "1d7f0ecbf43622b760d22de41f9dc795dba34cf997abcfbb6bdd3f8f9f6b9940",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_final:mixed_width_boundary_control:16114300",
+    "name": "seed_mixed_width_boundary_control_16114300",
+    "padding_regions": [
+      {
+        "end_exclusive": 252,
+        "kind": "org_gap",
+        "start": 20
+      },
+      {
+        "end_exclusive": 272,
+        "kind": "org_gap",
+        "start": 264
+      },
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 280
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 404
+      }
+    ],
+    "predictor_input": false,
+    "replicate_index": 3,
+    "role": "final_evaluation",
+    "seed": 370230016,
+    "seed_hex": "16114300",
+    "source_file_sha256": "536f2723640bbae8e1f933532074c3fa4173bd0a1d7d54ad82191cf06a846adc",
+    "source_path": "stage8_src/seed_mixed_width_boundary_control_16114300.s",
+    "source_sha256": "83be6cd341a798e5b07312af29655daf335d95093e51bf324618a51e1f80d36e",
+    "static_decoder_contract": "v1.4 approved 71 ordered predictors; explicit assembler code regions; no outcome-derived regions",
+    "template_family": "mixed_width_boundary_control",
+    "template_identity": "mixed_width_boundary_control"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 28,
+        "start": 0
+      },
+      {
+        "end_exclusive": 404,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "origin": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 2,
+    "generator": "Stage16_8B corrected_evaluation_corpus.py",
+    "generator_source_sha256": "175250690cc44b5532156477ee4a0e1b56fd4c82bf36cb8d338f6a459f092a07",
+    "image_file_sha256": "1c75b14a9e90ebf18bb31af404d42caf2e28af0b0620142271093577a4fad425",
+    "image_path": "stage8_hex/seed_csr_readonly_suppression_16124100.hex",
+    "image_payload_sha256": "8882612eefe339bbeb161d0c601e07975aee5bf1e344ce5560aa9d27ca45eb9c",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_final:csr_readonly_suppression:16124100",
+    "name": "seed_csr_readonly_suppression_16124100",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 28
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 404
+      }
+    ],
+    "predictor_input": false,
+    "replicate_index": 1,
+    "role": "final_evaluation",
+    "seed": 370295040,
+    "seed_hex": "16124100",
+    "source_file_sha256": "2622fc10c5ea506cb17be8b479fd4a272bd005e666631159e73a11018b4385b3",
+    "source_path": "stage8_src/seed_csr_readonly_suppression_16124100.s",
+    "source_sha256": "5c499ecd7d041704e4cd22e745ee4886bea31055c6836e62694b6b4d50d581b9",
+    "static_decoder_contract": "v1.4 approved 71 ordered predictors; explicit assembler code regions; no outcome-derived regions",
+    "template_family": "csr_readonly_suppression",
+    "template_identity": "csr_readonly_suppression"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 28,
+        "start": 0
+      },
+      {
+        "end_exclusive": 404,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "origin": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 2,
+    "generator": "Stage16_8B corrected_evaluation_corpus.py",
+    "generator_source_sha256": "175250690cc44b5532156477ee4a0e1b56fd4c82bf36cb8d338f6a459f092a07",
+    "image_file_sha256": "e3ff93fbf1d0bb37601c7773f23c0337f4fe3e76e4a906f4c4a5cdaeaab3f0e9",
+    "image_path": "stage8_hex/seed_csr_readonly_suppression_16124200.hex",
+    "image_payload_sha256": "eccd9d15269bf8ce0add295227b07a459be4a6078e5e3e6a830f48d06cc027ba",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_final:csr_readonly_suppression:16124200",
+    "name": "seed_csr_readonly_suppression_16124200",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 28
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 404
+      }
+    ],
+    "predictor_input": false,
+    "replicate_index": 2,
+    "role": "final_evaluation",
+    "seed": 370295296,
+    "seed_hex": "16124200",
+    "source_file_sha256": "eb06a92755675b92708116345fa15460967d0efcbab1de3a83d3800bc34cc780",
+    "source_path": "stage8_src/seed_csr_readonly_suppression_16124200.s",
+    "source_sha256": "10c54d3325c8e41019cdb657b757f924dd48cbf3094cfc3bb4e4718099b60d8e",
+    "static_decoder_contract": "v1.4 approved 71 ordered predictors; explicit assembler code regions; no outcome-derived regions",
+    "template_family": "csr_readonly_suppression",
+    "template_identity": "csr_readonly_suppression"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 28,
+        "start": 0
+      },
+      {
+        "end_exclusive": 404,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "origin": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 2,
+    "generator": "Stage16_8B corrected_evaluation_corpus.py",
+    "generator_source_sha256": "175250690cc44b5532156477ee4a0e1b56fd4c82bf36cb8d338f6a459f092a07",
+    "image_file_sha256": "ca25949a01a4a9f1d2281f847b75a28fdef5406a7488a359d03ddee8ea321846",
+    "image_path": "stage8_hex/seed_csr_readonly_suppression_16124300.hex",
+    "image_payload_sha256": "5c811d108d1dc4f97eb9bf1202037c9861a87bd23f6cbb12104472a31090b2ec",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_final:csr_readonly_suppression:16124300",
+    "name": "seed_csr_readonly_suppression_16124300",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 28
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 404
+      }
+    ],
+    "predictor_input": false,
+    "replicate_index": 3,
+    "role": "final_evaluation",
+    "seed": 370295552,
+    "seed_hex": "16124300",
+    "source_file_sha256": "d342a53913fdbedc1c15da67d86499bae286abf0a9e21deb4e3803a44db0403a",
+    "source_path": "stage8_src/seed_csr_readonly_suppression_16124300.s",
+    "source_sha256": "68403a0865890f1a58ddf8f1daa4fb83cb0fc27e41de1f7feb070c7b3b087b9e",
+    "static_decoder_contract": "v1.4 approved 71 ordered predictors; explicit assembler code regions; no outcome-derived regions",
+    "template_family": "csr_readonly_suppression",
+    "template_identity": "csr_readonly_suppression"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 48,
+        "start": 0
+      },
+      {
+        "end_exclusive": 404,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16392,
+        "origin": "explicit source operands",
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "origin": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 3,
+    "generator": "Stage16_8B corrected_evaluation_corpus.py",
+    "generator_source_sha256": "175250690cc44b5532156477ee4a0e1b56fd4c82bf36cb8d338f6a459f092a07",
+    "image_file_sha256": "eac9cf41c427ebcb7911a901c311712ce4c0a95db2a1759c4a5805418bf06593",
+    "image_path": "stage8_hex/seed_atomic_reservation_interference_16134100.hex",
+    "image_payload_sha256": "b1acfe76d5ae21a554b41750b47e213f7da31bfd50a0bd19e2db3f317d09a1d6",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_final:atomic_reservation_interference:16134100",
+    "name": "seed_atomic_reservation_interference_16134100",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 48
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 404
+      }
+    ],
+    "predictor_input": false,
+    "replicate_index": 1,
+    "role": "final_evaluation",
+    "seed": 370360576,
+    "seed_hex": "16134100",
+    "source_file_sha256": "048c4cc000e0e53c074af8032c161b8f82971bd2be9d3f0c52fdef2d8cdaa8e3",
+    "source_path": "stage8_src/seed_atomic_reservation_interference_16134100.s",
+    "source_sha256": "85cc2cdb84457f483c4798468afe36a946cb74259dc1a35e00f1fc354cdd063c",
+    "static_decoder_contract": "v1.4 approved 71 ordered predictors; explicit assembler code regions; no outcome-derived regions",
+    "template_family": "atomic_reservation_interference",
+    "template_identity": "atomic_reservation_interference"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 48,
+        "start": 0
+      },
+      {
+        "end_exclusive": 404,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16392,
+        "origin": "explicit source operands",
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "origin": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 3,
+    "generator": "Stage16_8B corrected_evaluation_corpus.py",
+    "generator_source_sha256": "175250690cc44b5532156477ee4a0e1b56fd4c82bf36cb8d338f6a459f092a07",
+    "image_file_sha256": "5b6189ba61c255561ea918ab2f85665f5b8df95594d068617b13a3579873f90f",
+    "image_path": "stage8_hex/seed_atomic_reservation_interference_16134200.hex",
+    "image_payload_sha256": "307048c03ae653ec16c9564565e58a4f4f62cbca2b5a1b1024237c5cd2060ba6",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_final:atomic_reservation_interference:16134200",
+    "name": "seed_atomic_reservation_interference_16134200",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 48
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 404
+      }
+    ],
+    "predictor_input": false,
+    "replicate_index": 2,
+    "role": "final_evaluation",
+    "seed": 370360832,
+    "seed_hex": "16134200",
+    "source_file_sha256": "b9b54cd1d56bd8e7c45864734168c769d11f2acecaa2d4351240809d57c0fbfd",
+    "source_path": "stage8_src/seed_atomic_reservation_interference_16134200.s",
+    "source_sha256": "72b58c80d5f6cb14147fa9994048fc8d634ff32ceed76200b929f7da6761b0b9",
+    "static_decoder_contract": "v1.4 approved 71 ordered predictors; explicit assembler code regions; no outcome-derived regions",
+    "template_family": "atomic_reservation_interference",
+    "template_identity": "atomic_reservation_interference"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 48,
+        "start": 0
+      },
+      {
+        "end_exclusive": 404,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16392,
+        "origin": "explicit source operands",
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "origin": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 3,
+    "generator": "Stage16_8B corrected_evaluation_corpus.py",
+    "generator_source_sha256": "175250690cc44b5532156477ee4a0e1b56fd4c82bf36cb8d338f6a459f092a07",
+    "image_file_sha256": "392a7b97900d36249fceec130ffae5e774902fbe6c2955dabf8a45083d26caad",
+    "image_path": "stage8_hex/seed_atomic_reservation_interference_16134300.hex",
+    "image_payload_sha256": "b11b8708f6ed1bcdfdb9010d8628ed2c5d3f457a0b6a918a9a4c44274b7acbf2",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_final:atomic_reservation_interference:16134300",
+    "name": "seed_atomic_reservation_interference_16134300",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 48
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 404
+      }
+    ],
+    "predictor_input": false,
+    "replicate_index": 3,
+    "role": "final_evaluation",
+    "seed": 370361088,
+    "seed_hex": "16134300",
+    "source_file_sha256": "f57d86910577bce4c35fe15dff182f23fe30337c8af3aeaa7b210a2e7c5a7046",
+    "source_path": "stage8_src/seed_atomic_reservation_interference_16134300.s",
+    "source_sha256": "30899135a4ef4841c08189ccd4747dec2151f91606a7e056518b1e3e874bceaa",
+    "static_decoder_contract": "v1.4 approved 71 ordered predictors; explicit assembler code regions; no outcome-derived regions",
+    "template_family": "atomic_reservation_interference",
+    "template_identity": "atomic_reservation_interference"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 40,
+        "start": 0
+      },
+      {
+        "end_exclusive": 404,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "write",
+          "execute_after_write"
+        ],
+        "end_exclusive": 65536,
+        "origin": "sentinel write creates 32-bit instruction prefix at 0xfffe",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 4,
+    "generator": "Stage16_8B corrected_evaluation_corpus.py",
+    "generator_source_sha256": "175250690cc44b5532156477ee4a0e1b56fd4c82bf36cb8d338f6a459f092a07",
+    "image_file_sha256": "48d98235c3890c60c7647f7173dbe0b693bb2f7cf6bf363270fe9b2cc35e7bcd",
+    "image_path": "stage8_hex/seed_fetch_boundary_precise_fault_16144100.hex",
+    "image_payload_sha256": "2ce84f50af39a9b17e92b904bca098aa7f98d62acd5e92db4aebde00847681b0",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_final:fetch_boundary_precise_fault:16144100",
+    "name": "seed_fetch_boundary_precise_fault_16144100",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 40
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 404
+      }
+    ],
+    "predictor_input": false,
+    "replicate_index": 1,
+    "role": "final_evaluation",
+    "seed": 370426112,
+    "seed_hex": "16144100",
+    "source_file_sha256": "797a46096435e544741db2bb39a9cfbc410301b506219a9f2eb22c0e5b493a7f",
+    "source_path": "stage8_src/seed_fetch_boundary_precise_fault_16144100.s",
+    "source_sha256": "cdfafab4c50f4669bf9ea03d03838d4195489275b5cea542661a6b934b8e9af9",
+    "static_decoder_contract": "v1.4 approved 71 ordered predictors; explicit assembler code regions; no outcome-derived regions",
+    "template_family": "fetch_boundary_precise_fault",
+    "template_identity": "fetch_boundary_precise_fault"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 40,
+        "start": 0
+      },
+      {
+        "end_exclusive": 404,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "write",
+          "execute_after_write"
+        ],
+        "end_exclusive": 65536,
+        "origin": "sentinel write creates 32-bit instruction prefix at 0xfffe",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 4,
+    "generator": "Stage16_8B corrected_evaluation_corpus.py",
+    "generator_source_sha256": "175250690cc44b5532156477ee4a0e1b56fd4c82bf36cb8d338f6a459f092a07",
+    "image_file_sha256": "48d98235c3890c60c7647f7173dbe0b693bb2f7cf6bf363270fe9b2cc35e7bcd",
+    "image_path": "stage8_hex/seed_fetch_boundary_precise_fault_16144200.hex",
+    "image_payload_sha256": "2ce84f50af39a9b17e92b904bca098aa7f98d62acd5e92db4aebde00847681b0",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_final:fetch_boundary_precise_fault:16144200",
+    "name": "seed_fetch_boundary_precise_fault_16144200",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 40
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 404
+      }
+    ],
+    "predictor_input": false,
+    "replicate_index": 2,
+    "role": "final_evaluation",
+    "seed": 370426368,
+    "seed_hex": "16144200",
+    "source_file_sha256": "797a46096435e544741db2bb39a9cfbc410301b506219a9f2eb22c0e5b493a7f",
+    "source_path": "stage8_src/seed_fetch_boundary_precise_fault_16144200.s",
+    "source_sha256": "cdfafab4c50f4669bf9ea03d03838d4195489275b5cea542661a6b934b8e9af9",
+    "static_decoder_contract": "v1.4 approved 71 ordered predictors; explicit assembler code regions; no outcome-derived regions",
+    "template_family": "fetch_boundary_precise_fault",
+    "template_identity": "fetch_boundary_precise_fault"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 40,
+        "start": 0
+      },
+      {
+        "end_exclusive": 404,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "write",
+          "execute_after_write"
+        ],
+        "end_exclusive": 65536,
+        "origin": "sentinel write creates 32-bit instruction prefix at 0xfffe",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 4,
+    "generator": "Stage16_8B corrected_evaluation_corpus.py",
+    "generator_source_sha256": "175250690cc44b5532156477ee4a0e1b56fd4c82bf36cb8d338f6a459f092a07",
+    "image_file_sha256": "48d98235c3890c60c7647f7173dbe0b693bb2f7cf6bf363270fe9b2cc35e7bcd",
+    "image_path": "stage8_hex/seed_fetch_boundary_precise_fault_16144300.hex",
+    "image_payload_sha256": "2ce84f50af39a9b17e92b904bca098aa7f98d62acd5e92db4aebde00847681b0",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_final:fetch_boundary_precise_fault:16144300",
+    "name": "seed_fetch_boundary_precise_fault_16144300",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 40
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 404
+      }
+    ],
+    "predictor_input": false,
+    "replicate_index": 3,
+    "role": "final_evaluation",
+    "seed": 370426624,
+    "seed_hex": "16144300",
+    "source_file_sha256": "797a46096435e544741db2bb39a9cfbc410301b506219a9f2eb22c0e5b493a7f",
+    "source_path": "stage8_src/seed_fetch_boundary_precise_fault_16144300.s",
+    "source_sha256": "cdfafab4c50f4669bf9ea03d03838d4195489275b5cea542661a6b934b8e9af9",
+    "static_decoder_contract": "v1.4 approved 71 ordered predictors; explicit assembler code regions; no outcome-derived regions",
+    "template_family": "fetch_boundary_precise_fault",
+    "template_identity": "fetch_boundary_precise_fault"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 32,
+        "start": 0
+      },
+      {
+        "end_exclusive": 404,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "origin": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 5,
+    "generator": "Stage16_8B corrected_evaluation_corpus.py",
+    "generator_source_sha256": "175250690cc44b5532156477ee4a0e1b56fd4c82bf36cb8d338f6a459f092a07",
+    "image_file_sha256": "7201416acb24839afd97f0fa62b7ea7bad4636d4db4a90c33ed9ce5d7330a70a",
+    "image_path": "stage8_hex/seed_branch_kill_younger_exception_16154100.hex",
+    "image_payload_sha256": "7af6a0a49ca2c00849defcd04c25e1487391b6075efe81f0730250303a7e6ca6",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_final:branch_kill_younger_exception:16154100",
+    "name": "seed_branch_kill_younger_exception_16154100",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 32
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 404
+      }
+    ],
+    "predictor_input": false,
+    "replicate_index": 1,
+    "role": "final_evaluation",
+    "seed": 370491648,
+    "seed_hex": "16154100",
+    "source_file_sha256": "030519634473abef818f45d5bd1346fb230606d4da3fcbedb8332650c788ccfb",
+    "source_path": "stage8_src/seed_branch_kill_younger_exception_16154100.s",
+    "source_sha256": "bba314ae13cc3f4fc5a734763b98353394e3d6c5f703db2984781f55d4972800",
+    "static_decoder_contract": "v1.4 approved 71 ordered predictors; explicit assembler code regions; no outcome-derived regions",
+    "template_family": "branch_kill_younger_exception",
+    "template_identity": "branch_kill_younger_exception"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 32,
+        "start": 0
+      },
+      {
+        "end_exclusive": 404,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "origin": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 5,
+    "generator": "Stage16_8B corrected_evaluation_corpus.py",
+    "generator_source_sha256": "175250690cc44b5532156477ee4a0e1b56fd4c82bf36cb8d338f6a459f092a07",
+    "image_file_sha256": "7201416acb24839afd97f0fa62b7ea7bad4636d4db4a90c33ed9ce5d7330a70a",
+    "image_path": "stage8_hex/seed_branch_kill_younger_exception_16154200.hex",
+    "image_payload_sha256": "7af6a0a49ca2c00849defcd04c25e1487391b6075efe81f0730250303a7e6ca6",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_final:branch_kill_younger_exception:16154200",
+    "name": "seed_branch_kill_younger_exception_16154200",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 32
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 404
+      }
+    ],
+    "predictor_input": false,
+    "replicate_index": 2,
+    "role": "final_evaluation",
+    "seed": 370491904,
+    "seed_hex": "16154200",
+    "source_file_sha256": "030519634473abef818f45d5bd1346fb230606d4da3fcbedb8332650c788ccfb",
+    "source_path": "stage8_src/seed_branch_kill_younger_exception_16154200.s",
+    "source_sha256": "bba314ae13cc3f4fc5a734763b98353394e3d6c5f703db2984781f55d4972800",
+    "static_decoder_contract": "v1.4 approved 71 ordered predictors; explicit assembler code regions; no outcome-derived regions",
+    "template_family": "branch_kill_younger_exception",
+    "template_identity": "branch_kill_younger_exception"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 32,
+        "start": 0
+      },
+      {
+        "end_exclusive": 404,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "origin": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 5,
+    "generator": "Stage16_8B corrected_evaluation_corpus.py",
+    "generator_source_sha256": "175250690cc44b5532156477ee4a0e1b56fd4c82bf36cb8d338f6a459f092a07",
+    "image_file_sha256": "38eeef0f9f7d62534f03566f57e7a7df46394cddd08548991b697c8e5c8a204f",
+    "image_path": "stage8_hex/seed_branch_kill_younger_exception_16154300.hex",
+    "image_payload_sha256": "6bafe35e9c9826f5e2684c43ea040e3bbcdbc86e66931518742e9ea41f092706",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_final:branch_kill_younger_exception:16154300",
+    "name": "seed_branch_kill_younger_exception_16154300",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 32
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 404
+      }
+    ],
+    "predictor_input": false,
+    "replicate_index": 3,
+    "role": "final_evaluation",
+    "seed": 370492160,
+    "seed_hex": "16154300",
+    "source_file_sha256": "11ab45eb28ba48cd6ea4595b0b7f69279d40eca1fb1ffdca9426f7a896f16bde",
+    "source_path": "stage8_src/seed_branch_kill_younger_exception_16154300.s",
+    "source_sha256": "045312c05565a739d34fa74288bea6565419a14a120bcadfbbd0ccac750571e2",
+    "static_decoder_contract": "v1.4 approved 71 ordered predictors; explicit assembler code regions; no outcome-derived regions",
+    "template_family": "branch_kill_younger_exception",
+    "template_identity": "branch_kill_younger_exception"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "affected_counts": {
+    "target_rows": 1920,
+    "trajectories": 640
+  },
+  "corrected_evaluator_sha256": "e5d68db1b0394002facba9265d5b053f06f180e3e82b60293d9e532692a6207c",
+  "repair_tool_sha256": "b99cbdbb0ff9e58bbe035ef2d5cf70febb3aae6384fa1201b5303f52af1b0bdc",
+  "reused_counts": {
+    "target_rows": 3360,
+    "trajectories": 1120
+  },
+  "schema_id": "stage16.8c-repair-manifest-v1",
+  "source_report_sha256": "7d632632f6decd3dec680df4541190274397d3b415c47c039c30b95ce5f733f6",
+  "status": "PREDICTED_CYCLE_BUDGET_REPAIRED"
+}

@@ -1,0 +1,379 @@
+{
+  "aggregate_timing_status": "unavailable_original_writer_failed; per-block timings remain in checkpoints",
+  "checkpoint_counts": {
+    "coverage": 1108,
+    "cycle": 4,
+    "preprocessing": 4
+  },
+  "final_evaluation_values_read": false,
+  "fitting_repeated": false,
+  "producer_contract_sha256": "57d0b68f26290e7b11951233f84d73f0f0c9e361e74db3bacc7e2e70cf0b9dd0",
+  "producer_input_hash_count": 19,
+  "producer_input_hashes": [
+    {
+      "path": "documentation/machine_learning/stage16/static_features_v1_4/schema.json",
+      "sha256": "d1048c125b33840b185158955a06b642db9bba28d1445249e7fde55c189163b7"
+    },
+    {
+      "path": "reports/stage10_dataset/bin_dictionary.csv",
+      "sha256": "0b682f324dfcce80a20a53ba07acd2d1f4f1084d11ff2c6813b15c5c7c81b536"
+    },
+    {
+      "path": "reports/stage10_dataset/coverage_labels.csv",
+      "sha256": "237f70896dfd3a410a4e0ebad78e68288d9352f36bd206d997713a22fb11d8ab"
+    },
+    {
+      "path": "reports/stage10_dataset/execution_costs.csv",
+      "sha256": "dbdd75c30378ad99702eb5a42d97c0a71a298ac9f66c6148ac5fc727e0f4a5a8"
+    },
+    {
+      "path": "reports/stage10_dataset/features.csv",
+      "sha256": "d1b8dd4876c5cd7537158e44ce7bbe176ea0c0edfd31f7f52d7f03ac240e1050"
+    },
+    {
+      "path": "reports/stage10_dataset/manifest.json",
+      "sha256": "2fe6d918073892743b30013d671f64a40a8a1c744ea31c5611919eeea94253f0"
+    },
+    {
+      "path": "reports/stage10_dataset/split_assignments.csv",
+      "sha256": "f78176631ed275ddc154144de0d18826b738cb2f5f22ee6487d46d42543be123"
+    },
+    {
+      "path": "reports/stage16_3_static_features_v1_4/feature_provenance.csv",
+      "sha256": "8803b73d65ae72a81788d5657f6e4db2a2018c2ea5f13379ae37cce368955ac0"
+    },
+    {
+      "path": "reports/stage16_3_static_features_v1_4/feature_validity.csv",
+      "sha256": "b39d2e356da661995a9be5ef591ff502e7adab30c6bb8b7c4ac5c838828e151e"
+    },
+    {
+      "path": "reports/stage16_3_static_features_v1_4/features.csv",
+      "sha256": "4bc914d5e2e6fa1cba88ec9171413348426533b2dbe9a1b48435b32e17fe9467"
+    },
+    {
+      "path": "reports/stage16_3_static_features_v1_4/manifest.json",
+      "sha256": "4e9db3c05206c9f889eca40cab11a965dd00e6ffd5a6a23a775da4d291166d3a"
+    },
+    {
+      "path": "reports/stage16_4_screening_comparisons/run_20261118T_corrected_four_family_saved_compare_v4/comparison_manifest.json",
+      "sha256": "1021a73342c9fe5ca12f243dad99949a42d78e69549da58692b212406a8b6b4e"
+    },
+    {
+      "path": "reports/stage16_6b_development/run_20261118T_dev32_v1_3_12/development_manifest.json",
+      "sha256": "934c51b906ce6d4d6103a4b989af5ce83503068f44ee377cfecd14f3c4ba8777"
+    },
+    {
+      "path": "reports/stage16_6b_development/run_20261118T_dev32_v1_3_12/duplicate_group_audit.json",
+      "sha256": "7fef24188e135fefbbd367f278e1c1b9e1d96f98a5834773e02ce20bc2a453c8"
+    },
+    {
+      "path": "reports/stage16_6b_development/run_20261118T_dev32_v1_3_12/iss_reference_manifest.json",
+      "sha256": "8cf3e09d6f3fb017c7270dea8d0f3bad9958f860ff371a0aa9e9c04d4fd62cc6"
+    },
+    {
+      "path": "reports/stage16_6b_development/run_20261118T_dev32_v1_3_12/pre_execution_metadata.json",
+      "sha256": "96a470aa22dfb4e0588ea25645aaeed1b0815dbb081dd4fa188d70f3b6f5c222"
+    },
+    {
+      "path": "reports/stage16_6b_development/run_20261118T_dev32_v1_3_12/static_auxiliary_features.json",
+      "sha256": "4d81dbd91b13263443d2562ccfb99085453b3db2d69403f9b3c9b03e6670973a"
+    },
+    {
+      "path": "reports/stage16_6b_development_observations/run_20261118T_dev32_v1_3_12_verilator.json",
+      "sha256": "7dcae23a7842e66adf2e8e8bd52850bc85c9c850e27cda1b061e6ec6570673df"
+    },
+    {
+      "path": "reports/stage16_6b_development_observations/run_20261118T_dev32_v1_3_12_xsim.json",
+      "sha256": "55aaa2acd72b9974225a78a5dafd54ee8a59f0b9f7f9613d9d166d6d5bd0cc71"
+    }
+  ],
+  "producer_run_dir": "reports/stage16_7b_final_models/run_20261118T_final_228_fit_v1",
+  "producer_run_status": "IN_PROGRESS",
+  "producer_source_hashes": [
+    {
+      "path": "scripts/machine_learning/stage16/static_features.py",
+      "sha256": "126cc4d8c48063ea249a4856abd29a311dd74911a94fad4f1edddceb71c029ab"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_apply_calibration.m",
+      "sha256": "080e253bad5f965c553e52896c5c5cf4ab717702137463895b93bdd075ee013b"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_conformal_radius.m",
+      "sha256": "917cac97fa1927f1779088b4b7dbc62d4b7039e89b58a073b150332337e57165"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_coverage_model_settings.m",
+      "sha256": "c3c06fb8233d53f4ac6a29247bfa82df7c1d7648e2e9d2c5b807d6c1b8c3af5b"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_cycle_oof_residuals.m",
+      "sha256": "d225ac2c9af67dd5c65600384da6506e235197e550f5fc1afa7161c1f599b5ca"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_fit_calibration.m",
+      "sha256": "026b300cc6e34e0dc42b21844a18fafa838d85007bdc219bd9d8e33423bce7da"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_fit_coverage.m",
+      "sha256": "932b2d2db7b77aee2279395d6c0ac7d5432e6a64d5a4f1f8c0cffc3301e847ad"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_fit_cycle.m",
+      "sha256": "dae9f462f3c365c22568e899a164732918e74cfb8f5e903e8e60d28ca9176fe4"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_import_csv_table.m",
+      "sha256": "c99e577704640e7095d8a06e6ae4914660138c6183afd70eaa4add309c734852"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_inner_groups.m",
+      "sha256": "b3e018e596890ccdbc362ca986243c5ae07a367871e64552bc78a55723e7a34e"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_is_recoverable_fit_error.m",
+      "sha256": "e3ce1460d2b5181199bbd596966de4484e70c2cdc01dd48a20ee0f71819ce5e0"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_load_inputs.m",
+      "sha256": "1dd3f02323e06ab636cbd48c0ff8257b8a698ccdaa0e24228fe0cfd27d90ea90"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_predict_coverage.m",
+      "sha256": "b5cb6906af5d7848ae61942c056721a460487dc1d962196468dff645c0ecbc9a"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_predict_cycle.m",
+      "sha256": "a4793c85eb539efff366efcfd020df936a49878f2cdee39d422ed7adab4b054a"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_prediction_uncertainty.m",
+      "sha256": "4e9571c3190462275299a5debe1d0320a27da9bdb2941edc2246041e82598f93"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_preprocess_apply.m",
+      "sha256": "dd788d7b94a6fe44bba3ad887f5556b1cf902f595a203bd2ad97b5efabd27f3c"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_preprocess_fit.m",
+      "sha256": "7de135f58b4d3ae0327940f76625c83c931f1fd805b6885956192a156aff9a02"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_probability_ambiguity.m",
+      "sha256": "a7c7dc18e69344fb324188eb94331227cb83c3b365d6b5170bda876b2943850c"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_sha_file.m",
+      "sha256": "b05823c86eea9b8d712ed54b29c510cf0d21b7db8f62cafcc42199ad8ff3ed4d"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_threshold.m",
+      "sha256": "c6d31ae000a5e4dd77b3b83bf8e7759ace9f94cad7ae7795ca459290a45da3fd"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_tune_coverage.m",
+      "sha256": "d1a1db34176a878da365d0dc64533590fd8370153cdac9eebd459fc6efc4c058"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_tune_cycle.m",
+      "sha256": "32ffda7a5f5b64a28f8bbf2c8d8401acc6f720a5e97ebfb75061aca446d5ec6f"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7a/acquired_replay.py",
+      "sha256": "fd03f89f5d6190b734bf46bd26fb749673fca53f52d38ec3edca19f8b87c8af3"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7a/s16_7a_load_training.m",
+      "sha256": "cf2eb524ce916546a81a72f43dc52b429c11d3ab88ed79dd3ba3afdc21eab8c6"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7a/stage16_7a_protocol_check.py",
+      "sha256": "ff9e720627167125da82bac15e8a9797dfd37e45403ba03173e8de16f3081874"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/final_gate.py",
+      "sha256": "0b0f011cc2a11693ae73cb55e208275d6ebdd6dbf171d2603359dd38fbc90542"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/freeze_final_bundle.py",
+      "sha256": "d3cd8afc0fa10a591d85c264ff93241dbbc72f16b2620cf64c73317d8e41069e"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/freeze_protocol_v15.py",
+      "sha256": "e32883ad68883cb815240dd5006f8be986df39e5e326976c65213626c8e5f8c3"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/policy_dispatch.py",
+      "sha256": "5d8cbb892f71d836ba1b82620db0f575045105d9279425a7917c5f11a1aba91e"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/prepare_final_inputs.py",
+      "sha256": "a1b58623cf25edcddd87d04beb9c38a9cb3ce0aa315f58bff31def1f966e2280"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/protocol_v15.py",
+      "sha256": "a95265c96e02a5949473b979525b865c9496c73cf969f29957fd554033410d86"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/run_final_fit.py",
+      "sha256": "07c852dbabb98d1f4c85dad4c8017a2a1c3ecca6fb5ccee08573ee9f07511bfe"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/run_synthetic_e2e.py",
+      "sha256": "263c873fcd179bff4b47b407dff74554ba683d93931bbe81023fdb03ee457d0e"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/s16_7b_finalize.m",
+      "sha256": "673372cf404c34a6b8356f74d3d7c5b52c592153064e590671a5a5a0f05b978d"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/s16_7b_fit_final.m",
+      "sha256": "61a541ed96babdbd577adc805f058f51205430f45ae869e0cf6ffa86b4666731"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/s16_7b_infer_final.m",
+      "sha256": "db7d6d6f2c51a979d61be5348652cc32d5510f287c13827f29db1b3f5cbe3df7"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/s16_7b_synthetic_e2e.m",
+      "sha256": "27ae225432e431777ea03ea78f290ff7e38343e023a761527bff3b246c7919b7"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/s16_7b_validate_bundle.m",
+      "sha256": "2d5736a47cf1629f05debe6a58db2bcf340907803e5c790587ae8e50a288449a"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/s16_7b_verify_checkpoint.m",
+      "sha256": "97afb244e6b69ceaef65bd2e66500029ac7463d778e426498f08efefa82907e5"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/s16_7b_verify_run_contract.m",
+      "sha256": "4015727740386ea2de3ae2ca43df6760bd50bef9cf014a9a326ee6471231a22f"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/seal_prospective_predictions.py",
+      "sha256": "e2f7c5e78265eefdab122ee59e07daebb88ebd517709a72e86243991c7b5f47b"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/stage16_7b_tests.cmd",
+      "sha256": "9d8897894eb0ef51fc31e2c8354aeac2d485bc6d7327e5bfe248e5197be94514"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/test_stage16_7b.m",
+      "sha256": "36c2eeef5258bde122bd48ba172b01d848b96350d6fb00041a0dd0a884cbd1a8"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/test_stage16_7b.py",
+      "sha256": "a28af9e73de46307b7bc8a96ed007b2917ed5e8db6b0becc9b9906abebc8826b"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/validate_final_predictions.py",
+      "sha256": "8ac44e656bcc381f251a98d1ed2fe05840a9f19e4a7a06379e92968b9b5c7d6c"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/validate_final_result.py",
+      "sha256": "b755f75fbacfdd2db56d1880077a39aadf1afd87396038a78679292188ccc6b6"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/verify_final_bundle.py",
+      "sha256": "4a33dd8d41fd569f89be616b42f04afbeed5b29a41cbe20461165cc1b3e35c25"
+    },
+    {
+      "path": "scripts/simulation/stage9_coverage.py",
+      "sha256": "e617aaad021d5e5f436efddae8b8e0b7ededd79b2b24b63c2e2b6635d9223973"
+    }
+  ],
+  "producer_source_snapshot_count": 48,
+  "protocol_sha256": "4d5700dda7af38d80d15fec6687a071004a843710a6986f58e4290205ff58ccf",
+  "recovered_bundle_sha256": "1df3e940351608bfd59e1bdafe7e292ed6077af3995c3aa1b1f5f98c8e83d011",
+  "recovered_prediction_validation": {
+    "candidate_count": 228,
+    "candidate_view_rows": 1824,
+    "coverage_abstentions": 0,
+    "coverage_predictions": 365112,
+    "inapplicable_rows": 140136,
+    "matched_key_count": 1824,
+    "simulator_count": 2,
+    "status": "PASS"
+  },
+  "recovery_artifacts": {
+    "final_model_bundle.mat": "1df3e940351608bfd59e1bdafe7e292ed6077af3995c3aa1b1f5f98c8e83d011",
+    "final_model_bundle_manifest.json": "a5973f5586b63bde70009d54f42776f76d7c295328b92f960c2a4e5aace16015",
+    "validation_predictions.json": "6190334b144cdf4c5d6ce6f4be1caf945988a5e5baa46f408f790814aadb46e6"
+  },
+  "recovery_source_hashes": [
+    {
+      "path": "scripts/machine_learning/stage16_7b/recover_final_fit.py",
+      "sha256": "2409ff1bf72682454cb2f8976eddd88636c4505efa4e5bc59423596324b6fb29"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/s16_7b_recover_final.m",
+      "sha256": "54fc4761482397696253f67e51fdeb9649caf196d219af15f319bfa435fb574c"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/s16_7b_finalize.m",
+      "sha256": "9fe96232b9937303ae9ff00994b32ff6f0a11809d62a3ad0434e66a881d6b22e"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/s16_7b_write_json_atomic.m",
+      "sha256": "dea1de83a7f2c6fb5efe0164b9e452b00b31369ebff1d61e9efff8b6c67d70fe"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/s16_7b_infer_final.m",
+      "sha256": "89b720d13e379e862ef8679321ba44bfaeabc66f1fa8877383eaae69543eff3f"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/s16_7b_validate_bundle.m",
+      "sha256": "97c2ea28105f69ae6bdd481203acdec494055a7e74a7caf9e1c020506b48659e"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/s16_7b_verify_checkpoint.m",
+      "sha256": "97afb244e6b69ceaef65bd2e66500029ac7463d778e426498f08efefa82907e5"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/validate_final_predictions.py",
+      "sha256": "8ac44e656bcc381f251a98d1ed2fe05840a9f19e4a7a06379e92968b9b5c7d6c"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/validate_final_result.py",
+      "sha256": "b755f75fbacfdd2db56d1880077a39aadf1afd87396038a78679292188ccc6b6"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/verify_final_bundle.py",
+      "sha256": "8990d6d22839738e52b3b0e3531fef246571d75209ffeb5af47c20db712655ee"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/protocol_v15.py",
+      "sha256": "a95265c96e02a5949473b979525b865c9496c73cf969f29957fd554033410d86"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7a/s16_7a_load_training.m",
+      "sha256": "cf2eb524ce916546a81a72f43dc52b429c11d3ab88ed79dd3ba3afdc21eab8c6"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_4/s16_4_sha_file.m",
+      "sha256": "b05823c86eea9b8d712ed54b29c510cf0d21b7db8f62cafcc42199ad8ff3ed4d"
+    }
+  ],
+  "recovery_validation_source_hashes": [
+    {
+      "path": "scripts/machine_learning/stage16_7b/recover_final_fit.py",
+      "sha256": "d41b69bb99df114ab168bd02fa5535705d48dc1873bbd5621e11b8df697f2e40"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/verify_final_bundle.py",
+      "sha256": "fd0e7edc05f4275d1e7aca669ef0d9484fdbabd28b4510c99934aadf3010683f"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/validate_final_result.py",
+      "sha256": "b755f75fbacfdd2db56d1880077a39aadf1afd87396038a78679292188ccc6b6"
+    },
+    {
+      "path": "scripts/machine_learning/stage16_7b/validate_final_predictions.py",
+      "sha256": "8ac44e656bcc381f251a98d1ed2fe05840a9f19e4a7a06379e92968b9b5c7d6c"
+    }
+  ],
+  "schema_id": "stage16.7b-no-refit-recovery-v1",
+  "status": "RECOVERED_FINAL_BUNDLE_VALIDATED",
+  "verified_checkpoint_count": 1116
+}

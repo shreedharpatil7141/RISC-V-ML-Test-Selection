@@ -1,0 +1,19 @@
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Thu Nov 19 11:13:53 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/golden/xsim_script.tcl
+# xsim {golden} -testplusarg HEX=C:/RISC-V-ML-Test-Selection/reports/stage16_8b_final_campaigns/run_final_xsim_v2/runner_prepared/stage8_hex/seed_fetch_boundary_precise_fault_16144300.hex -testplusarg TRACE=C:/RISC-V-ML-Test-Selection/reports/stage16_8b_final_campaigns/run_final_xsim_v2/simulator_output/seed_fetch_boundary_precise_fault_16144300.golden.trace -testplusarg TRAP=C:/RISC-V-ML-Test-Selection/reports/stage16_8b_final_campaigns/run_final_xsim_v2/simulator_output/seed_fetch_boundary_precise_fault_16144300.golden.trap.tsv -testplusarg EXPECT_CAUSE=0 -testplusarg CHECK_GP=0 -testplusarg MCOV=C:/RISC-V-ML-Test-Selection/reports/stage16_8b_final_campaigns/run_final_xsim_v2/simulator_output/seed_fetch_boundary_precise_fault_16144300.golden.mcov -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+ATOMIC_STATS commits=0 writes=0
+STAGE8_COMPONENTS retire=19 traps=1 csr_access=3 csr_commit=2
+TEST_RESULT: PASS hex=C:/RISC-V-ML-Test-Selection/reports/stage16_8b_final_campaigns/run_final_xsim_v2/runner_prepared/stage8_hex/seed_fetch_boundary_precise_fault_16144300.hex cause=0 expect=0 gp=0x0 instret=19 cycles=20 oob=0        
+$finish called at time : 230 ns : File "C:/RISC-V-ML-Test-Selection/verification/environment/tb_rv_core.sv" Line 322
+exit
+INFO: [Common 17-206] Exiting xsim at Thu Nov 19 11:13:54 2026...

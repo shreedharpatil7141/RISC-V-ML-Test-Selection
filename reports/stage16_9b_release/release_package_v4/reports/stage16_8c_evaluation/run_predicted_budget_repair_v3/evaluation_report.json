@@ -1,0 +1,29 @@
+{
+  "artifact_sha256": {
+    "correction_report.json": "a7c88c660a5817bb803b128c1acf3093c08bd46a77c8dcbd1a9213eaee09c0a0",
+    "correction_report.md": "9345f0dc9f202116b824becd974d2aae99aced407143acb9b50dfa00ffe7bf4c",
+    "experiment_matrix.json": "5f581a1d361f11d89b63c00d8223299b92691cff9fac4fb78d441c70d60fc9f4",
+    "policy_results.json": "02cb7d3e4c28a4f93ecf684a2ca9cce71ff5b53037ee551712c5f354db185db5",
+    "policy_runs.json": "633bb2e411e50a16a6fd2ad9420617461a3eca56813515142a99a1c74e55deef",
+    "predictive_metrics.json": "07f81fc2a96b6944b64c69129b7c12ec0b3466401012f286a2c30ce44ea5ea1e",
+    "provenance.json": "55aa5b46630af875262856138afb7ea96c1f73a2f423a42a0499423f74aeab5b",
+    "repair_manifest.json": "2e91dd870bcf5d16adcdf8279a16e20015fac7e16d8be3f741500d694f18f065"
+  },
+  "family_count": 6,
+  "identity_count": 18,
+  "matrix_cell_count": 5280,
+  "predicted_cycle_target_rows_repaired": 1920,
+  "predicted_cycle_trajectories_repaired": 640,
+  "predictive_metric_records": 8,
+  "release_readiness": "HOLD_WITH_LIMITATIONS",
+  "remaining_blockers": [
+    "No policy-level duplicate-image or family-weighted sensitivity was performed.",
+    "Cycle prediction diagnostics remain negative R-squared with broad 90% intervals on 18 observations.",
+    "No measured host-runtime savings or calibrated target-success probability is available."
+  ],
+  "schema_id": "stage16.8c-evaluation-repair-report-v1",
+  "status": "PASS",
+  "successor_directory": "reports\\stage16_8c_evaluation\\run_predicted_budget_repair_v3",
+  "trajectory_count": 1760,
+  "unique_image_count": 15
+}

@@ -1,0 +1,161 @@
+{
+  "evaluation_freeze_sha256": "45e4bc4041e89a3147e2a79d575c401f2aab4ea66ff91183a8cf716bc070cda3",
+  "expected_traps": 6,
+  "failed_scenarios": 0,
+  "prediction_sha256": "fa768c92809cf89db417adf07d1686062a32a4de40bda9810ae7ac9646d85126",
+  "program_count": 18,
+  "programs": [
+    {
+      "cycles": 36,
+      "expected_traps": 0,
+      "logical_id": "stage16_final:loop_carried_forwarding:16104100",
+      "scenario_status": "SCENARIO_PASS",
+      "termination_status": "TERMINATION_PASS",
+      "unexpected_traps": 0
+    },
+    {
+      "cycles": 36,
+      "expected_traps": 0,
+      "logical_id": "stage16_final:loop_carried_forwarding:16104200",
+      "scenario_status": "SCENARIO_PASS",
+      "termination_status": "TERMINATION_PASS",
+      "unexpected_traps": 0
+    },
+    {
+      "cycles": 32,
+      "expected_traps": 0,
+      "logical_id": "stage16_final:loop_carried_forwarding:16104300",
+      "scenario_status": "SCENARIO_PASS",
+      "termination_status": "TERMINATION_PASS",
+      "unexpected_traps": 0
+    },
+    {
+      "cycles": 14,
+      "expected_traps": 0,
+      "logical_id": "stage16_final:mixed_width_boundary_control:16114100",
+      "scenario_status": "SCENARIO_PASS",
+      "termination_status": "TERMINATION_PASS",
+      "unexpected_traps": 0
+    },
+    {
+      "cycles": 14,
+      "expected_traps": 0,
+      "logical_id": "stage16_final:mixed_width_boundary_control:16114200",
+      "scenario_status": "SCENARIO_PASS",
+      "termination_status": "TERMINATION_PASS",
+      "unexpected_traps": 0
+    },
+    {
+      "cycles": 14,
+      "expected_traps": 0,
+      "logical_id": "stage16_final:mixed_width_boundary_control:16114300",
+      "scenario_status": "SCENARIO_PASS",
+      "termination_status": "TERMINATION_PASS",
+      "unexpected_traps": 0
+    },
+    {
+      "cycles": 15,
+      "expected_traps": 1,
+      "logical_id": "stage16_final:csr_readonly_suppression:16124100",
+      "scenario_status": "SCENARIO_PASS",
+      "termination_status": "TERMINATION_PASS",
+      "unexpected_traps": 0
+    },
+    {
+      "cycles": 15,
+      "expected_traps": 1,
+      "logical_id": "stage16_final:csr_readonly_suppression:16124200",
+      "scenario_status": "SCENARIO_PASS",
+      "termination_status": "TERMINATION_PASS",
+      "unexpected_traps": 0
+    },
+    {
+      "cycles": 15,
+      "expected_traps": 1,
+      "logical_id": "stage16_final:csr_readonly_suppression:16124300",
+      "scenario_status": "SCENARIO_PASS",
+      "termination_status": "TERMINATION_PASS",
+      "unexpected_traps": 0
+    },
+    {
+      "cycles": 16,
+      "expected_traps": 0,
+      "logical_id": "stage16_final:atomic_reservation_interference:16134100",
+      "scenario_status": "SCENARIO_PASS",
+      "termination_status": "TERMINATION_PASS",
+      "unexpected_traps": 0
+    },
+    {
+      "cycles": 16,
+      "expected_traps": 0,
+      "logical_id": "stage16_final:atomic_reservation_interference:16134200",
+      "scenario_status": "SCENARIO_PASS",
+      "termination_status": "TERMINATION_PASS",
+      "unexpected_traps": 0
+    },
+    {
+      "cycles": 16,
+      "expected_traps": 0,
+      "logical_id": "stage16_final:atomic_reservation_interference:16134300",
+      "scenario_status": "SCENARIO_PASS",
+      "termination_status": "TERMINATION_PASS",
+      "unexpected_traps": 0
+    },
+    {
+      "cycles": 19,
+      "expected_traps": 1,
+      "logical_id": "stage16_final:fetch_boundary_precise_fault:16144100",
+      "scenario_status": "SCENARIO_PASS",
+      "termination_status": "TERMINATION_PASS",
+      "unexpected_traps": 0
+    },
+    {
+      "cycles": 19,
+      "expected_traps": 1,
+      "logical_id": "stage16_final:fetch_boundary_precise_fault:16144200",
+      "scenario_status": "SCENARIO_PASS",
+      "termination_status": "TERMINATION_PASS",
+      "unexpected_traps": 0
+    },
+    {
+      "cycles": 19,
+      "expected_traps": 1,
+      "logical_id": "stage16_final:fetch_boundary_precise_fault:16144300",
+      "scenario_status": "SCENARIO_PASS",
+      "termination_status": "TERMINATION_PASS",
+      "unexpected_traps": 0
+    },
+    {
+      "cycles": 10,
+      "expected_traps": 0,
+      "logical_id": "stage16_final:branch_kill_younger_exception:16154100",
+      "scenario_status": "SCENARIO_PASS",
+      "termination_status": "TERMINATION_PASS",
+      "unexpected_traps": 0
+    },
+    {
+      "cycles": 10,
+      "expected_traps": 0,
+      "logical_id": "stage16_final:branch_kill_younger_exception:16154200",
+      "scenario_status": "SCENARIO_PASS",
+      "termination_status": "TERMINATION_PASS",
+      "unexpected_traps": 0
+    },
+    {
+      "cycles": 10,
+      "expected_traps": 0,
+      "logical_id": "stage16_final:branch_kill_younger_exception:16154300",
+      "scenario_status": "SCENARIO_PASS",
+      "termination_status": "TERMINATION_PASS",
+      "unexpected_traps": 0
+    }
+  ],
+  "protocol_sha256": "4297daf337a5e10ecc0a671f49b7a10c1d4c6964b266d4f78bde77aabdf04b3e",
+  "reference_manifest_sha256": "d584d35dd5acbb435ba45cdc928da591e794759538219c06e35356d65fdcda59",
+  "scenario_valid": 18,
+  "schema_id": "stage16.8b-corrected-reference-validation-v1",
+  "status": "PASS",
+  "terminated": 18,
+  "unexpected_traps": 0,
+  "validator_sha256": "9bf65794e190864d062d6c8f68329edaf60ce2f9924a142ac7b072a4c6eab85c"
+}

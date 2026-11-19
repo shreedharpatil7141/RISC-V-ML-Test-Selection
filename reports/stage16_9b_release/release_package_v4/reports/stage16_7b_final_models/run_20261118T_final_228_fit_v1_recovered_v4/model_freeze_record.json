@@ -1,0 +1,19 @@
+{
+  "adaptive_scoring_frozen": true,
+  "artifact_hashes": {
+    "final_model_bundle.mat": "1df3e940351608bfd59e1bdafe7e292ed6077af3995c3aa1b1f5f98c8e83d011",
+    "final_model_bundle_manifest.json": "a5973f5586b63bde70009d54f42776f76d7c295328b92f960c2a4e5aace16015",
+    "recovery_provenance.json": "fb048279a720b11cede822b00cf5d597d8aaf9f029c6840d9940f255a2d8850a",
+    "run_contract.json": "57d0b68f26290e7b11951233f84d73f0f0c9e361e74db3bacc7e2e70cf0b9dd0"
+  },
+  "bundle_manifest_sha256": "a5973f5586b63bde70009d54f42776f76d7c295328b92f960c2a4e5aace16015",
+  "bundle_sha256": "1df3e940351608bfd59e1bdafe7e292ed6077af3995c3aa1b1f5f98c8e83d011",
+  "final_evaluation_values_read": false,
+  "producer_contract_sha256": "57d0b68f26290e7b11951233f84d73f0f0c9e361e74db3bacc7e2e70cf0b9dd0",
+  "protocol_sha256": "4d5700dda7af38d80d15fec6687a071004a843710a6986f58e4290205ff58ccf",
+  "protocol_version": "1.5.0",
+  "recovery_provenance_sha256": "fb048279a720b11cede822b00cf5d597d8aaf9f029c6840d9940f255a2d8850a",
+  "schema_id": "stage16.7b-final-model-freeze-v1",
+  "status": "FINAL_MODEL_BUNDLE_SEALED",
+  "target_within_budget_success_probability": "unvalidated_not_exported"
+}

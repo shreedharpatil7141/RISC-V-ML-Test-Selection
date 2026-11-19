@@ -1,0 +1,149 @@
+{
+  "campaigns": {
+    "verilator": {
+      "campaign_report": "C:\\RISC-V-ML-Test-Selection\\reports\\stage16_8b_final_campaigns\\run_final_verilator_v2\\campaign_report.json",
+      "campaign_snapshot": "C:\\RISC-V-ML-Test-Selection\\reports\\stage16_8b_final_campaigns\\run_final_verilator_v2\\campaign_snapshot\\snapshot.json",
+      "comparison_counts": {
+        "pipe_to_golden_architectural": 18,
+        "rtl_to_iss_architectural": 36
+      },
+      "comparisons": {
+        "pipe_to_golden_architectural": 18,
+        "rtl_to_iss_architectural": 36
+      },
+      "cost_available": 18,
+      "coverage_state_counts": {
+        "inapplicable": 1944,
+        "not_targeted": 18,
+        "observed_hit": 579,
+        "observed_zero": 3075,
+        "unavailable": 0,
+        "unreachable": 0,
+        "unsupported": 72
+      },
+      "cycle_cost_availability": {
+        "available": 18,
+        "measurement": "pipeline TEST_RESULT cycles from simulator log; excludes ISS cycle counts and predictions",
+        "unavailable": 0
+      },
+      "evidence_hash_count": 234,
+      "export_path": "C:\\RISC-V-ML-Test-Selection\\reports\\stage16_8b_final_observations\\run_saved_validation_v6\\stage16_8b_verilator_observations.json",
+      "export_sha256": "f3565940c3689dac47f19e863a447fb2800b1b71bfa01ea4df50917cbda55e42",
+      "family_counts": {
+        "atomic_reservation_interference": 3,
+        "branch_kill_younger_exception": 3,
+        "csr_readonly_suppression": 3,
+        "fetch_boundary_precise_fault": 3,
+        "loop_carried_forwarding": 3,
+        "mixed_width_boundary_control": 3
+      },
+      "identities": [
+        "stage16_final:loop_carried_forwarding:16104100",
+        "stage16_final:loop_carried_forwarding:16104200",
+        "stage16_final:loop_carried_forwarding:16104300",
+        "stage16_final:mixed_width_boundary_control:16114100",
+        "stage16_final:mixed_width_boundary_control:16114200",
+        "stage16_final:mixed_width_boundary_control:16114300",
+        "stage16_final:csr_readonly_suppression:16124100",
+        "stage16_final:csr_readonly_suppression:16124200",
+        "stage16_final:csr_readonly_suppression:16124300",
+        "stage16_final:atomic_reservation_interference:16134100",
+        "stage16_final:atomic_reservation_interference:16134200",
+        "stage16_final:atomic_reservation_interference:16134300",
+        "stage16_final:fetch_boundary_precise_fault:16144100",
+        "stage16_final:fetch_boundary_precise_fault:16144200",
+        "stage16_final:fetch_boundary_precise_fault:16144300",
+        "stage16_final:branch_kill_younger_exception:16154100",
+        "stage16_final:branch_kill_younger_exception:16154200",
+        "stage16_final:branch_kill_younger_exception:16154300"
+      ],
+      "producer_snapshot": "C:\\RISC-V-ML-Test-Selection\\reports\\stage16_8b_final_campaigns\\run_final_verilator_v2\\simulator_output\\producer_snapshot\\snapshot.json",
+      "scenarios": 18,
+      "simulator_report": "C:\\RISC-V-ML-Test-Selection\\reports\\stage16_8b_final_campaigns\\run_final_verilator_v2\\simulator_output\\stage8_verilator_campaign_report.txt",
+      "state_counts": {
+        "inapplicable": 1944,
+        "not_targeted": 18,
+        "observed_hit": 579,
+        "observed_zero": 3075,
+        "unavailable": 0,
+        "unreachable": 0,
+        "unsupported": 72
+      }
+    },
+    "xsim": {
+      "campaign_report": "C:\\RISC-V-ML-Test-Selection\\reports\\stage16_8b_final_campaigns\\run_final_xsim_v2\\campaign_report.json",
+      "campaign_snapshot": "C:\\RISC-V-ML-Test-Selection\\reports\\stage16_8b_final_campaigns\\run_final_xsim_v2\\campaign_snapshot\\snapshot.json",
+      "comparison_counts": {
+        "pipe_to_golden_architectural": 18,
+        "rtl_to_iss_architectural": 36
+      },
+      "comparisons": {
+        "pipe_to_golden_architectural": 18,
+        "rtl_to_iss_architectural": 36
+      },
+      "cost_available": 18,
+      "coverage_state_counts": {
+        "inapplicable": 1944,
+        "not_targeted": 18,
+        "observed_hit": 579,
+        "observed_zero": 3075,
+        "unavailable": 0,
+        "unreachable": 0,
+        "unsupported": 72
+      },
+      "cycle_cost_availability": {
+        "available": 18,
+        "measurement": "pipeline TEST_RESULT cycles from simulator log; excludes ISS cycle counts and predictions",
+        "unavailable": 0
+      },
+      "evidence_hash_count": 234,
+      "export_path": "C:\\RISC-V-ML-Test-Selection\\reports\\stage16_8b_final_observations\\run_saved_validation_v6\\stage16_8b_xsim_observations.json",
+      "export_sha256": "40feee8dda3e7c4d0a8dd9564d59256a6e8e4e898f72ab3eb6d36cfa67b69537",
+      "family_counts": {
+        "atomic_reservation_interference": 3,
+        "branch_kill_younger_exception": 3,
+        "csr_readonly_suppression": 3,
+        "fetch_boundary_precise_fault": 3,
+        "loop_carried_forwarding": 3,
+        "mixed_width_boundary_control": 3
+      },
+      "identities": [
+        "stage16_final:loop_carried_forwarding:16104100",
+        "stage16_final:loop_carried_forwarding:16104200",
+        "stage16_final:loop_carried_forwarding:16104300",
+        "stage16_final:mixed_width_boundary_control:16114100",
+        "stage16_final:mixed_width_boundary_control:16114200",
+        "stage16_final:mixed_width_boundary_control:16114300",
+        "stage16_final:csr_readonly_suppression:16124100",
+        "stage16_final:csr_readonly_suppression:16124200",
+        "stage16_final:csr_readonly_suppression:16124300",
+        "stage16_final:atomic_reservation_interference:16134100",
+        "stage16_final:atomic_reservation_interference:16134200",
+        "stage16_final:atomic_reservation_interference:16134300",
+        "stage16_final:fetch_boundary_precise_fault:16144100",
+        "stage16_final:fetch_boundary_precise_fault:16144200",
+        "stage16_final:fetch_boundary_precise_fault:16144300",
+        "stage16_final:branch_kill_younger_exception:16154100",
+        "stage16_final:branch_kill_younger_exception:16154200",
+        "stage16_final:branch_kill_younger_exception:16154300"
+      ],
+      "producer_snapshot": "C:\\RISC-V-ML-Test-Selection\\reports\\stage16_8b_final_campaigns\\run_final_xsim_v2\\simulator_output\\producer_snapshot\\snapshot.json",
+      "scenarios": 18,
+      "simulator_report": "C:\\RISC-V-ML-Test-Selection\\reports\\stage16_8b_final_campaigns\\run_final_xsim_v2\\simulator_output\\stage8_xsim_campaign_report.txt",
+      "state_counts": {
+        "inapplicable": 1944,
+        "not_targeted": 18,
+        "observed_hit": 579,
+        "observed_zero": 3075,
+        "unavailable": 0,
+        "unreachable": 0,
+        "unsupported": 72
+      }
+    }
+  },
+  "preparation_directory": "C:\\RISC-V-ML-Test-Selection\\reports\\stage16_8b_preparations\\run_20261119T_final18_corrected_preoutcome_v1",
+  "reference_directory": "C:\\RISC-V-ML-Test-Selection\\reports\\stage16_8b_references\\run_corrected_v165_scenario_checked_iss_v2_mtvalfix",
+  "role": "evaluator_controlled",
+  "schema_id": "stage16.8b-final-observation-validation-v1",
+  "status": "PASS"
+}

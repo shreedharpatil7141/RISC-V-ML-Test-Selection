@@ -1,0 +1,42 @@
+{
+  "actual_cycles_measurement": "pipeline TEST_RESULT cycles from simulator log",
+  "artifact_sha256": {
+    "experiment_matrix.json": "5f581a1d361f11d89b63c00d8223299b92691cff9fac4fb78d441c70d60fc9f4",
+    "policy_results.json": "e5b7b61d612f3162668e7733a26950fcadb77918da5cb6d68beff9dd4de90ce2",
+    "policy_runs.json": "96b3fcd7221c32a2642acb1faf165ec9cadbfde982113625345f0aa311733f1f",
+    "predictive_metrics.json": "07f81fc2a96b6944b64c69129b7c12ec0b3466401012f286a2c30ce44ea5ea1e",
+    "provenance.json": "f16ffb2d1f5b4ee870e54d024dd8fe70984b701a96afc0851f589a8fb9caaae2"
+  },
+  "completed_runs": 1760,
+  "diagnostic_feature_pairs": [
+    [
+      "control",
+      "enriched"
+    ],
+    [
+      "enriched",
+      "control"
+    ]
+  ],
+  "family_count": 6,
+  "host_runtime": "Not used as a cycle-cost target; saved runtime_seconds blank for these campaigns.",
+  "identity_count": 18,
+  "matrix_cell_count": 5280,
+  "policy_comparison_limit": "Greedy actual-label reference is evaluator-only, descriptive, and not a proven optimum. Final labels cannot affect deployable ranking before selected reveal.",
+  "policy_target_result_count": 5280,
+  "predictive_metric_records": 8,
+  "primary_feature_pairs": [
+    [
+      "control",
+      "control"
+    ],
+    [
+      "enriched",
+      "enriched"
+    ]
+  ],
+  "schema_id": "stage16.8c-evaluation-report-v1",
+  "status": "PASS",
+  "trajectory_count": 1760,
+  "unique_image_count": 15
+}

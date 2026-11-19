@@ -1,0 +1,555 @@
+{
+  "excluded_bytes": 167662527,
+  "excluded_count": 91,
+  "files": [
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "bd913ff0b8149dd676e49c844b3c77dba2129473c9c7846459150ed32036aacf",
+      "size_bytes": 3542
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7.h",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "ce1b9f16ee6510ec01c37be886d598eb7b52a26a3ee748ebfd09d58992d016f6",
+      "size_bytes": 3697
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7.mk",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "99e7fd4d03c031d8f2096d8c188b5fad30ab27bf28a8816a5b94fac88c6b181f",
+      "size_bytes": 1929
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7__ALL.a",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "2ff32c863aa7e3b1d63d51b88e9aec3795407d7073c9d19160da7157e2b1fcb9",
+      "size_bytes": 97946
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7__ALL.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "d9a1c62462586da8231bd2453b3800f0d64d1d3c088eba04667934d174aa1403",
+      "size_bytes": 735
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7__ALL.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "6368d51fd4ab29acd53758dd1d95ee009dafce7c9b7a8d6a7618ab4555f81f26",
+      "size_bytes": 1095
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7__ALL.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "446c9a6ef527007ff15c51012e17bba7aab42d6b4ae10b6a57904c2332e1e9c1",
+      "size_bytes": 91880
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7__Syms.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "98fb7c2e3b05e50731655dbe8618215f5d4a841e0a66c61f5380d54c68c2e44b",
+      "size_bytes": 1279
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7__Syms.h",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "4f4a91e0956d3c64d223d0cc64b848d6cf9f446f5b28e9d0fa8ccc186e2b119b",
+      "size_bytes": 1179
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7___024root.h",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "c220eb3d3622056e9da918f882df1592af93b647aae9449ec0d485678d199640",
+      "size_bytes": 18938
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7___024root__DepSet_h79abb661__0.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "a1765c86524226b5138ede4618853dc8cd6dba509773ac3f1ac69b9973627226",
+      "size_bytes": 2019
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7___024root__DepSet_h79abb661__0__Slow.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "3e7fdd43e90456d5c64775860d704b206a2b81f30094c7a71ee5b9672123e9eb",
+      "size_bytes": 1050
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7___024root__DepSet_hc0bfe474__0.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "546ef28667f02b525c55542a023edafb340fe93b3aac40cdceeb8e2bc4f7b960",
+      "size_bytes": 498502
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7___024root__DepSet_hc0bfe474__0__Slow.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "f0bb0d0eebc7091d01a3df7931fa03b7b456853c04dff2dc4ece5bff3f4df19e",
+      "size_bytes": 231392
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7___024root__Slow.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "f6311bda716aaac27dbdbecc4ddc3a3c0631e097f1b923b74a620581cfe372af",
+      "size_bytes": 844
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7__main.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "990021d5bcacfabd094520c9f2dda22e935bf703daf50f244a77ed1887dd351e",
+      "size_bytes": 1087
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7__pch.h",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "f1803ee899c4baa69cb3f5e4538fb03a36868c4c6923b44313843a5abcd5ee88",
+      "size_bytes": 816
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7__ver.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "537941f34d9054634986a8002abbfbd4432c398481995be2cd031c8856e3493f",
+      "size_bytes": 4362
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7__verFiles.dat",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "66af7cd3e13afa373479433323d84b5ba99964b60006326f62736ed6db7c78b8",
+      "size_bytes": 9358
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7_classes.mk",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "694fa80e5234f9ec1331d3dae485bb032cb85507ec5c48e754e2d8292dcd9f19",
+      "size_bytes": 1952
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7_rv_s8_observe_if.h",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "c27133dfd02147c933b2a5867a23316610f2b6c81b74380ea9f88bf27c8d7a30",
+      "size_bytes": 964
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7_rv_s8_observe_if__DepSet_h85d45941__0.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "c34cc2d5ebc20e95addbf784a6e84c8d7245a3b4093d2855fcded88a680f6add",
+      "size_bytes": 470
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7_rv_s8_observe_if__DepSet_h85d45941__0__Slow.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "109e89cdac7df3fd114e61b03a555aae0bdb46f97f58b76b5cf58aa346ead900",
+      "size_bytes": 703
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/Vtb_rv_core_stage7_rv_s8_observe_if__Slow.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "c1837148989b57c0ff0c7d1117d2e1a8a68e3ad6eb4e15c13bb6b06411458b7a",
+      "size_bytes": 865
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/golden",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "0663804b1c0d5b7b558eb4234e88ed1b7137aaec176c43debaa9174426d385bd",
+      "size_bytes": 230280
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/verilated.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "5563d6eada32fa1e64dd0087ac2c24a67324baef3c828ba12eb5bc9e3fac9a5a",
+      "size_bytes": 598
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/verilated.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "5386547549f43b1acd54cb7c3abdf2a104d72a452f3e86b08e3590133ba57740",
+      "size_bytes": 223960
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/verilated_threads.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "58e40742732676a43a74c71b41c5f7f2f74fdd58e2bb55832280afbc3d05f2f2",
+      "size_bytes": 365
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/verilated_threads.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "2e212b833be6d655b4a97b54506297cb86039717d9b64538546d2b40e9e5d8c0",
+      "size_bytes": 29928
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/verilated_timing.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "19bc573a4e706f27e798b1017a74f02e9774064cc6c1b7232efaa12f435cc184",
+      "size_bytes": 362
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/golden/verilated_timing.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "d6142444a7f5e0650a7eacb0fd35aac9a3aeaf4aabdf4abec11c77684170d3a1",
+      "size_bytes": 10880
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "c56c54d499edb101855686a8dbf0864766ffb92dfccec88149d4ff16bf1f0770",
+      "size_bytes": 3542
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "284a2131af875e147027394b6d9f5493d942a92578ef890fb54beac4dc661ce7",
+      "size_bytes": 71
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7.h",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "a810a0e10b42b2ebe621994e556e045cbd17f20408a1087b656123b5ba4deaa3",
+      "size_bytes": 3697
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7.mk",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "a7204526764e16d83c66f73d9c0426b7f1c4d36fad1ea879d589bc3b940f8a06",
+      "size_bytes": 1925
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "ec0bf46dc08b44ce41bb6fe5250bca2d9e27793821ffc68f6bc966787568d2e8",
+      "size_bytes": 9040
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7__ALL.a",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "c274f34ceeb94295d58b9f749dbf67ea29ca00e30ba35b1c289b7addc2f19c8d",
+      "size_bytes": 297620
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7__ConstPool_0.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "3670b1903cc60e43554ef7de0696879348251cdeb8ee50fcb2e77f63395caca1",
+      "size_bytes": 769
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7__ConstPool_0.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "ec072e65f468f5d94c52ee7882af386e91f1aae175033e16a19c9af0a276465e",
+      "size_bytes": 115
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7__ConstPool_0.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "40bcaf8e7ec3f1ed9f8c8ba15e82104898b46483f541b6cc1553f0f33483dbae",
+      "size_bytes": 1296
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7__Syms.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "8626af011f7aa5f27e6c277e01e4344dc40ae2ad543caae72b8587b9091e10a2",
+      "size_bytes": 1279
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7__Syms.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "a3b3d9632f35b617ed3241fec5ef7dc930886ff9672abbd247b5939f9eadd09b",
+      "size_bytes": 179
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7__Syms.h",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "04fdda62cf20a15e7ea658642b7920a5681a7cd5f77d284ff5318e5371e9ad6a",
+      "size_bytes": 1179
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7__Syms.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "272846d1092cbd8cb5847e59aa018bf2cb23ffbd07784f73b8c6c71c7ea7d9f8",
+      "size_bytes": 18384
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root.h",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "290745e5d48dc0b6df4d4241e8429019bcadfe94115b9926d0e12a9a8187db9b",
+      "size_bytes": 27768
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root__DepSet_h898cb793__0.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "bde938f15422417d03d73a2b04f011a06ddf469431c95fe3977e1ce5835732a2",
+      "size_bytes": 677225
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root__DepSet_h898cb793__0.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "9ac826eb872ee1e99f7759bf71b5ad6b36000a1afa769cd62004b4e626caea33",
+      "size_bytes": 170
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root__DepSet_h898cb793__0.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "b89bbdba82b9158aab715a9da5da86d244c3e5eaaf3a9ff15573dd7691c4494e",
+      "size_bytes": 72792
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root__DepSet_h898cb793__0__Slow.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "cb559dd9ff62abd5c90ade8db21fa30e622eea4cb1d075c50e65fbeb05bf9d9d",
+      "size_bytes": 366204
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root__DepSet_h898cb793__0__Slow.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "dc434d33adbfd884d5898d3bd0cb5d39dab0b57aa6b660533e66a66ee69e732c",
+      "size_bytes": 182
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root__DepSet_h898cb793__0__Slow.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "2927871d0b506efd2a0bc4911036d30d322bc5959f4610df0412dbe626e38651",
+      "size_bytes": 103288
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root__DepSet_h898cb793__1.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "41a98725d553c1212bbbb44b5be846fa8599d3e1ae8bf02e2852fb0d4b93b54a",
+      "size_bytes": 6307
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root__DepSet_h898cb793__1.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "139c16f413c0452b9e476ac9cae6222009dd13aedb47a3852c95808196654de0",
+      "size_bytes": 170
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root__DepSet_h898cb793__1.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "b2dfe24dd55128337ff510830bc3f639c1c076e39f6ab940d56546b06bdc4179",
+      "size_bytes": 3880
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root__DepSet_hf083a0b8__0.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "30894c4bd463f5ce405bf134a293ffad46fc3e0e0dee9bb7ac233b75d984ea1f",
+      "size_bytes": 2019
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root__DepSet_hf083a0b8__0.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "e645e3944803590df6c95df1263918a539ec1fe19b6988924c9df5edf8c9ea59",
+      "size_bytes": 200
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root__DepSet_hf083a0b8__0.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "93dfef046773100910d1d21fb43ff28ff5bb93f6293c7d22023232bcacf1f6fc",
+      "size_bytes": 1400
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root__DepSet_hf083a0b8__0__Slow.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "4d2f16f0c6123c406a83803b108e652ba4fced652754aef37edfebad01c44126",
+      "size_bytes": 1050
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root__DepSet_hf083a0b8__0__Slow.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "71e01430b9c223413188a36593bee8c5157220dde786b0c223cdd288c31b420a",
+      "size_bytes": 212
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root__DepSet_hf083a0b8__0__Slow.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "c84c0b2b7b008ae888e1b0de35a48ba9faae8787a525be75481b7a83863152e4",
+      "size_bytes": 5200
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root__Slow.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "6a738f617c5c08e644b369d9210ed1a7b5a6ccb134b784a9715296f0c5514a1f",
+      "size_bytes": 844
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root__Slow.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "fa5bf5c8dee0035dfa07a22f08f21469442823f60e71c2ece2d14f027a272147",
+      "size_bytes": 167
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7___024root__Slow.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "3125fcc7b1e508fc92a49d56c17943ea8498788f7714a84f6e25adb7a313e968",
+      "size_bytes": 50768
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7__main.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "71e773937d65de161869666022cff5f4c4fceef28142f0fc9232410bf3916412",
+      "size_bytes": 1087
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7__main.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "a9122368805ffb1c995a72c2dcfffab05429d356e6e71e5cf2326468c5282caa",
+      "size_bytes": 122
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7__main.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "e678ef0374d91c3678ce37e7520b1498da4235fc3f1c65ada702423ded640d5b",
+      "size_bytes": 4896
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7__pch.h",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "7a3faaa663572946349b5e278e88b486cd50449d29801c5d24f3ab1a365c0cff",
+      "size_bytes": 816
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7__pch.h.fast.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "d7a4425ac61150dade53e583c5b5a312d371eb1e7fbd8117f930759161af016f",
+      "size_bytes": 524
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7__pch.h.fast.gch",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "722067e723343e34ffbbe331a04254001376f0ddd2d3179f86c9441cce57c884",
+      "size_bytes": 82582207
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7__pch.h.slow.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "a301a5c2b2092b9d7e9c2f99c30b0fedb13ab1c8341590a213ce0ad0f3e3cd52",
+      "size_bytes": 524
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7__pch.h.slow.gch",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "a9a60c79277e70e0f9ea099cf6813c6cfd62571041bffa03a1a2041467b54e7f",
+      "size_bytes": 81323796
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7__ver.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "456c740bba0a24e33421b39bf6de114a952222c92ea631a0755f9678e65ba68b",
+      "size_bytes": 4668
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7__verFiles.dat",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "67470e39e437b252dccea71198da4684a258e6aa168eab2fb3d6033a6ca455ab",
+      "size_bytes": 9795
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7_classes.mk",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "5380f829e5e83b0ef880b573b0220a5b245849e436ea46107cc0f1f8b64d8601",
+      "size_bytes": 2040
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7_rv_s8_observe_if.h",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "ba4d223fc455b807141657e35b2d09a1eef5bf2d7d2b4529d8acf649c4a6c0b4",
+      "size_bytes": 964
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7_rv_s8_observe_if__DepSet_h4a5808a3__0.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "3f3e62175ce47ba83ed9b5ade3bfbe82bfb2f786fcc55c3fc6dd0e32993288f6",
+      "size_bytes": 470
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7_rv_s8_observe_if__DepSet_h4a5808a3__0.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "a71ee53b2b266165299c3be9d11e2081e15235412bf218d62816bbdc2ec33427",
+      "size_bytes": 191
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7_rv_s8_observe_if__DepSet_h4a5808a3__0.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "28742eee18871792ac0f65049d3b76f12dda2832d4e14b841c11bf3421c4cf6c",
+      "size_bytes": 2144
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7_rv_s8_observe_if__DepSet_h4a5808a3__0__Slow.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "835723cd128354fc61ceb3739a4acc522dce8471f7d1fcf0c8386afd1eb3c0d6",
+      "size_bytes": 703
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7_rv_s8_observe_if__DepSet_h4a5808a3__0__Slow.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "82f5953745886998adba91eea95a182958424e32a33a4884dd959e43bf339afa",
+      "size_bytes": 203
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7_rv_s8_observe_if__DepSet_h4a5808a3__0__Slow.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "e02a66690a857ad009a0367e6a90a79a503570cae6ceb3a49efcc08de39aa54d",
+      "size_bytes": 3792
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7_rv_s8_observe_if__Slow.cpp",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "09bb10d4b16005b189854680b06383c0fc1ba82e237fd96625d39db52c242827",
+      "size_bytes": 865
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7_rv_s8_observe_if__Slow.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "5eae02834847cc0e2bdcc6358fd0ee30600e7acaa1a26b96996a78128af984fe",
+      "size_bytes": 188
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/Vtb_rv_pipe_stage7_rv_s8_observe_if__Slow.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "e1da850028082e9ab2e735a8e6891bdf8d073ce84ea6dfa4488cf53c09d52a82",
+      "size_bytes": 2800
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/pipe",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "9ac993df1a8b14b906cbb8e29dc7d20e9d85b01a5e9b6a6bb306c5350e11dc6e",
+      "size_bytes": 321720
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/verilated.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "5563d6eada32fa1e64dd0087ac2c24a67324baef3c828ba12eb5bc9e3fac9a5a",
+      "size_bytes": 598
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/verilated.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "5386547549f43b1acd54cb7c3abdf2a104d72a452f3e86b08e3590133ba57740",
+      "size_bytes": 223960
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/verilated_threads.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "58e40742732676a43a74c71b41c5f7f2f74fdd58e2bb55832280afbc3d05f2f2",
+      "size_bytes": 365
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/verilated_threads.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "2e212b833be6d655b4a97b54506297cb86039717d9b64538546d2b40e9e5d8c0",
+      "size_bytes": 29928
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/verilated_timing.d",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "19bc573a4e706f27e798b1017a74f02e9774064cc6c1b7232efaa12f435cc184",
+      "size_bytes": 362
+    },
+    {
+      "path": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/pipe/verilated_timing.o",
+      "reason": "rebuildable Verilator generated build/cache output; not a source input or saved-evidence binding",
+      "sha256": "d6142444a7f5e0650a7eacb0fd35aac9a3aeaf4aabdf4abec11c77684170d3a1",
+      "size_bytes": 10880
+    }
+  ],
+  "schema_id": "stage16-9c-sanitized-exclusion-manifest-v1",
+  "scope_prefix": "reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_verilator/build/",
+  "source_package": "reports/stage16_9b_release/release_package_v3"
+}

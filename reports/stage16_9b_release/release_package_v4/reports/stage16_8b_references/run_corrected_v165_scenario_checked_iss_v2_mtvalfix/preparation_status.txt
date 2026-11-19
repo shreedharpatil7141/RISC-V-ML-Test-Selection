@@ -1,0 +1,1 @@
+STAGE16_8B_CORRECTED_ISS_PASS programs=18 terminated=18 scenario_valid=18 failed=0

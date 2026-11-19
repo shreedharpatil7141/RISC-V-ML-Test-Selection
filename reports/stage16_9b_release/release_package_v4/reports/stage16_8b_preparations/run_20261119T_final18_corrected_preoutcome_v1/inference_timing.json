@@ -1,0 +1,16 @@
+{
+  "command_scope": "Frozen predictor-only MATLAB inference; no fitting or outcome access.",
+  "elapsed_seconds": null,
+  "end_utc": "2026-11-19T03:33:59.218708+00:00",
+  "execution_evidence": "MATLAB emitted STAGE16_7B_INFERENCE PASS candidates=18 views=8 bins=277 outcome_fields=0",
+  "failed_attempt_record": "inference_attempt_1_failed.json",
+  "input_sha256": "1f7866aa20d0f038d250dcd635f33f0ceb0d7198a83e7df199e595904a07f6a7",
+  "model_bundle_sha256": "1df3e940351608bfd59e1bdafe7e292ed6077af3995c3aa1b1f5f98c8e83d011",
+  "output_sha256": "fa768c92809cf89db417adf07d1686062a32a4de40bda9810ae7ac9646d85126",
+  "return_code": 0,
+  "schema_id": "stage16.8a-inference-timing-v1",
+  "start_utc": null,
+  "status": "PREDICTOR_ONLY_INFERENCE_COMPLETE",
+  "timing_available": false,
+  "timing_limitation": "Elapsed time is unavailable because the direct MATLAB recovery invocation was not externally timed."
+}

@@ -1,0 +1,1 @@
+cases=18 traces=36 golden_pipeline=18 stage7_existing=0 stage8_seeded=18 traps=6 sync_causes=1,2 irq_causes= csr_commits_both_cores=48 csr_addresses=305,341,342 mret=12 fencei=0 interrupted_div_aborts=0

@@ -1,0 +1,318 @@
+{
+  "actual_cost_remains_pipeline_test_result_cycles": true,
+  "affected_predicted_cycle_target_rows": 1920,
+  "affected_predicted_cycle_trajectories": 640,
+  "changed_selected_sequences": 84,
+  "corrected_all_mode_target_status_counts": {
+    "attained_after_observed_cost_overrun": 696,
+    "attained_within_budget": 2396,
+    "initially_satisfied": 0,
+    "not_attained": 2188,
+    "not_evaluable": 0
+  },
+  "corrected_predicted_target_status_counts": {
+    "attained_after_observed_cost_overrun": 0,
+    "attained_within_budget": 1108,
+    "initially_satisfied": 0,
+    "not_attained": 812,
+    "not_evaluable": 0
+  },
+  "cycle_metrics_unchanged": true,
+  "full_evaluation_runs": 0,
+  "inference_runs": 0,
+  "limitations": [
+    "Host runtime was not measured.",
+    "Coverage and cycle models use earlier-revision training observations; corpus correction followed ISS inspection and corrected RTL was evaluated.",
+    "No policy-level duplicate-image/family-weighted sensitivity was performed.",
+    "No target-success probability calibration is established."
+  ],
+  "matrix_cells": 5280,
+  "model_fits": 0,
+  "original_all_mode_target_status_counts": {
+    "attained_after_observed_cost_overrun": 696,
+    "attained_within_budget": 2382,
+    "initially_satisfied": 0,
+    "not_attained": 2202,
+    "not_evaluable": 0
+  },
+  "original_evaluation_report_artifact_hashes": {
+    "experiment_matrix.json": "5f581a1d361f11d89b63c00d8223299b92691cff9fac4fb78d441c70d60fc9f4",
+    "policy_results.json": "e5b7b61d612f3162668e7733a26950fcadb77918da5cb6d68beff9dd4de90ce2",
+    "policy_runs.json": "96b3fcd7221c32a2642acb1faf165ec9cadbfde982113625345f0aa311733f1f",
+    "predictive_metrics.json": "07f81fc2a96b6944b64c69129b7c12ec0b3466401012f286a2c30ce44ea5ea1e",
+    "provenance.json": "f16ffb2d1f5b4ee870e54d024dd8fe70984b701a96afc0851f589a8fb9caaae2"
+  },
+  "original_predicted_target_status_counts": {
+    "attained_after_observed_cost_overrun": 0,
+    "attained_within_budget": 1094,
+    "initially_satisfied": 0,
+    "not_attained": 826,
+    "not_evaluable": 0
+  },
+  "original_report_sha256": "7d632632f6decd3dec680df4541190274397d3b415c47c039c30b95ce5f733f6",
+  "policy_predicted_mode_outcomes_by_policy_and_seed": [
+    {
+      "corrected": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 120,
+        "initially_satisfied": 0,
+        "not_attained": 72,
+        "not_evaluable": 0
+      },
+      "denominator": 192,
+      "original": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 120,
+        "initially_satisfied": 0,
+        "not_attained": 72,
+        "not_evaluable": 0
+      },
+      "policy": "Random",
+      "seed": 16501
+    },
+    {
+      "corrected": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 136,
+        "initially_satisfied": 0,
+        "not_attained": 56,
+        "not_evaluable": 0
+      },
+      "denominator": 192,
+      "original": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 128,
+        "initially_satisfied": 0,
+        "not_attained": 64,
+        "not_evaluable": 0
+      },
+      "policy": "Random",
+      "seed": 16502
+    },
+    {
+      "corrected": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 132,
+        "initially_satisfied": 0,
+        "not_attained": 60,
+        "not_evaluable": 0
+      },
+      "denominator": 192,
+      "original": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 132,
+        "initially_satisfied": 0,
+        "not_attained": 60,
+        "not_evaluable": 0
+      },
+      "policy": "Random",
+      "seed": 16503
+    },
+    {
+      "corrected": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 64,
+        "initially_satisfied": 0,
+        "not_attained": 128,
+        "not_evaluable": 0
+      },
+      "denominator": 192,
+      "original": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 64,
+        "initially_satisfied": 0,
+        "not_attained": 128,
+        "not_evaluable": 0
+      },
+      "policy": "Static heuristic",
+      "seed": null
+    },
+    {
+      "corrected": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 122,
+        "initially_satisfied": 0,
+        "not_attained": 70,
+        "not_evaluable": 0
+      },
+      "denominator": 192,
+      "original": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 120,
+        "initially_satisfied": 0,
+        "not_attained": 72,
+        "not_evaluable": 0
+      },
+      "policy": "Predicted marginal coverage",
+      "seed": null
+    },
+    {
+      "corrected": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 94,
+        "initially_satisfied": 0,
+        "not_attained": 98,
+        "not_evaluable": 0
+      },
+      "denominator": 192,
+      "original": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 94,
+        "initially_satisfied": 0,
+        "not_attained": 98,
+        "not_evaluable": 0
+      },
+      "policy": "Cost-aware predicted coverage",
+      "seed": null
+    },
+    {
+      "corrected": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 90,
+        "initially_satisfied": 0,
+        "not_attained": 102,
+        "not_evaluable": 0
+      },
+      "denominator": 192,
+      "original": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 88,
+        "initially_satisfied": 0,
+        "not_attained": 104,
+        "not_evaluable": 0
+      },
+      "policy": "Uncertainty-aware",
+      "seed": null
+    },
+    {
+      "corrected": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 122,
+        "initially_satisfied": 0,
+        "not_attained": 70,
+        "not_evaluable": 0
+      },
+      "denominator": 192,
+      "original": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 120,
+        "initially_satisfied": 0,
+        "not_attained": 72,
+        "not_evaluable": 0
+      },
+      "policy": "Hybrid exploration/exploitation",
+      "seed": null
+    },
+    {
+      "corrected": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 64,
+        "initially_satisfied": 0,
+        "not_attained": 128,
+        "not_evaluable": 0
+      },
+      "denominator": 192,
+      "original": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 64,
+        "initially_satisfied": 0,
+        "not_attained": 128,
+        "not_evaluable": 0
+      },
+      "policy": "Full-suite reference",
+      "seed": null
+    },
+    {
+      "corrected": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 164,
+        "initially_satisfied": 0,
+        "not_attained": 28,
+        "not_evaluable": 0
+      },
+      "denominator": 192,
+      "original": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 164,
+        "initially_satisfied": 0,
+        "not_attained": 28,
+        "not_evaluable": 0
+      },
+      "policy": "Greedy actual-label reference",
+      "seed": null
+    }
+  ],
+  "predicted_target_status_by_fraction": [
+    {
+      "corrected": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 436,
+        "initially_satisfied": 0,
+        "not_attained": 204,
+        "not_evaluable": 0
+      },
+      "denominator": 640,
+      "original": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 436,
+        "initially_satisfied": 0,
+        "not_attained": 204,
+        "not_evaluable": 0
+      },
+      "target_fraction": 0.9
+    },
+    {
+      "corrected": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 368,
+        "initially_satisfied": 0,
+        "not_attained": 272,
+        "not_evaluable": 0
+      },
+      "denominator": 640,
+      "original": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 368,
+        "initially_satisfied": 0,
+        "not_attained": 272,
+        "not_evaluable": 0
+      },
+      "target_fraction": 0.95
+    },
+    {
+      "corrected": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 304,
+        "initially_satisfied": 0,
+        "not_attained": 336,
+        "not_evaluable": 0
+      },
+      "denominator": 640,
+      "original": {
+        "attained_after_observed_cost_overrun": 0,
+        "attained_within_budget": 290,
+        "initially_satisfied": 0,
+        "not_attained": 350,
+        "not_evaluable": 0
+      },
+      "target_fraction": 1.0
+    }
+  ],
+  "predicted_target_status_denominator": 1920,
+  "predictive_metrics_copy_sha256": "07f81fc2a96b6944b64c69129b7c12ec0b3466401012f286a2c30ce44ea5ea1e",
+  "qualification_v3_retained": true,
+  "release_readiness": "HOLD_WITH_LIMITATIONS",
+  "remaining_blockers": [
+    "No policy-level duplicate-image or family-weighted sensitivity was performed.",
+    "Cycle prediction diagnostics remain negative R-squared with broad 90% intervals on 18 observations.",
+    "No measured host-runtime savings or calibrated target-success probability is available."
+  ],
+  "repair_successor_of": "reports/stage16_8c_evaluation/run_frozen_final_v7",
+  "schema_id": "stage16.8c-predicted-budget-repair-report-v1",
+  "simulator_reruns": 0,
+  "status": "PASS",
+  "trajectories": 1760,
+  "unaffected_target_rows_reused": 3360,
+  "unaffected_trajectories_reused": 1120,
+  "unchanged_test_count_and_sequential_mode_semantics": true
+}

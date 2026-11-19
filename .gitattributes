@@ -12,3 +12,7 @@ reports/stage14_experiments_corrected/stage14_replay.mat filter=lfs diff=lfs mer
 reports/stage14_experiments_corrected_retry/stage14_replay.mat filter=lfs diff=lfs merge=lfs -text
 # Preserve packaged Stage 11 input images byte-for-byte across Windows checkouts.
 reports/stage15_evidence/program_images/**/*.hex -text
+reports/stage16_9b_release/release_package_v4/reports/stage16_7b_final_models/run_20261118T_final_228_fit_v1_recovered_v4/final_model_bundle.mat filter=lfs diff=lfs merge=lfs -text
+reports/stage16_9b_release/release_package_v4/reports/stage16_7b_final_models/run_20261118T_final_228_fit_v1_recovered_v4/validation_predictions.json filter=lfs diff=lfs merge=lfs -text
+# Preserve Stage 16.9C package bytes and captured whitespace exactly.
+reports/stage16_9b_release/release_package_v4/** -text -whitespace

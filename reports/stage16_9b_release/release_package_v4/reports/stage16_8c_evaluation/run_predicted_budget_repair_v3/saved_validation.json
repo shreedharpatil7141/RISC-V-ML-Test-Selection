@@ -1,0 +1,9 @@
+{
+  "artifact_hashes_verified": 8,
+  "predicted_target_rows_repaired": 1920,
+  "predicted_trajectories_repaired": 640,
+  "status": "PASS",
+  "trajectory_count": 1760,
+  "unaffected_target_rows_semantically_equal": 3360,
+  "unaffected_trajectories_semantically_equal": 1120
+}

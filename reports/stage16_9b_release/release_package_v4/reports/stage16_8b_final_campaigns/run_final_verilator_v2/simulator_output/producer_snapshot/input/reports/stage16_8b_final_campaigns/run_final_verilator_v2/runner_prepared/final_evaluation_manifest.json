@@ -1,0 +1,1462 @@
+{
+  "role": "final_evaluation",
+  "program_count": 18,
+  "identities": [
+    "stage16_final:loop_carried_forwarding:16104100",
+    "stage16_final:loop_carried_forwarding:16104200",
+    "stage16_final:loop_carried_forwarding:16104300",
+    "stage16_final:mixed_width_boundary_control:16114100",
+    "stage16_final:mixed_width_boundary_control:16114200",
+    "stage16_final:mixed_width_boundary_control:16114300",
+    "stage16_final:csr_readonly_suppression:16124100",
+    "stage16_final:csr_readonly_suppression:16124200",
+    "stage16_final:csr_readonly_suppression:16124300",
+    "stage16_final:atomic_reservation_interference:16134100",
+    "stage16_final:atomic_reservation_interference:16134200",
+    "stage16_final:atomic_reservation_interference:16134300",
+    "stage16_final:fetch_boundary_precise_fault:16144100",
+    "stage16_final:fetch_boundary_precise_fault:16144200",
+    "stage16_final:fetch_boundary_precise_fault:16144300",
+    "stage16_final:branch_kill_younger_exception:16154100",
+    "stage16_final:branch_kill_younger_exception:16154200",
+    "stage16_final:branch_kill_younger_exception:16154300"
+  ],
+  "names": [
+    "seed_loop_carried_forwarding_16104100",
+    "seed_loop_carried_forwarding_16104200",
+    "seed_loop_carried_forwarding_16104300",
+    "seed_mixed_width_boundary_control_16114100",
+    "seed_mixed_width_boundary_control_16114200",
+    "seed_mixed_width_boundary_control_16114300",
+    "seed_csr_readonly_suppression_16124100",
+    "seed_csr_readonly_suppression_16124200",
+    "seed_csr_readonly_suppression_16124300",
+    "seed_atomic_reservation_interference_16134100",
+    "seed_atomic_reservation_interference_16134200",
+    "seed_atomic_reservation_interference_16134300",
+    "seed_fetch_boundary_precise_fault_16144100",
+    "seed_fetch_boundary_precise_fault_16144200",
+    "seed_fetch_boundary_precise_fault_16144300",
+    "seed_branch_kill_younger_exception_16154100",
+    "seed_branch_kill_younger_exception_16154200",
+    "seed_branch_kill_younger_exception_16154300"
+  ],
+  "programs": [
+    {
+      "atomic_path": "seed_loop_carried_forwarding_16104100.atomic.tsv",
+      "atomic_sha256": "11e8d9de394f24ceee38fb31139f14c8542fc8949d9d836ab60b13c6e96782d2",
+      "completion_evidence": {
+        "last_retired_record": "I 0000020c ffff2e23 04 ffff2e23 00 00000000 4 0000fffc 53544737",
+        "valid_sentinel_store": true
+      },
+      "completion_limit_cycles": 2000000,
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "cycles": 36,
+      "expected_trap_count": 0,
+      "image_file_sha256": "b5fdaf535998195cc219d4a13bf83ed9284520c40f5d68e0099a40cab666ffa1",
+      "image_payload_sha256": "b365e190f66d1934c95339416def75a79333be12a412cffb1baa2a56dc084842",
+      "interrupt_schedule": [],
+      "logical_id": "stage16_final:loop_carried_forwarding:16104100",
+      "name": "seed_loop_carried_forwarding_16104100",
+      "reference_kind": "independent_ISS_not_RTL_validation",
+      "retired_instructions": 36,
+      "scenario_status": "SCENARIO_PASS",
+      "scenario_validation": {
+        "checks": [
+          {
+            "check": "termination_is_not_scenario_validity",
+            "detail": "completion marker is evaluated separately",
+            "passed": true
+          },
+          {
+            "check": "no_traps",
+            "detail": "observed 0 trap(s)",
+            "passed": true
+          },
+          {
+            "check": "exact_loop_iterations",
+            "detail": "add=6 bne=6 expected=6",
+            "passed": true
+          },
+          {
+            "check": "accumulator_store",
+            "detail": "address=16384 data=243 expected=243",
+            "passed": true
+          },
+          {
+            "check": "loop_counter_exhausted",
+            "detail": "x8=0",
+            "passed": true
+          }
+        ],
+        "expected_traps": [],
+        "failed_checks": [],
+        "family": "loop_carried_forwarding",
+        "frozen_assertion": "exactly n bounded recurrence iterations; no traps; result store at 0x4000 before completion",
+        "observed_traps": [],
+        "status": "SCENARIO_PASS"
+      },
+      "source_sha256": "bb81daabbdd90cf7df69792cf680fa185353f2dc30677169fef0549aa3bb24df",
+      "status": "REFERENCE_SCENARIO_PASS",
+      "termination": {
+        "cause": 0,
+        "completion_store_valid": true,
+        "out_of_bounds_words": 0,
+        "terminal_pc": "ffff2e23"
+      },
+      "termination_status": "TERMINATION_PASS",
+      "trace_path": "seed_loop_carried_forwarding_16104100.trace",
+      "trace_sha256": "ce1434319003dc62f3f3166ab699d1238597e7db11d7b786e6349e7a5c46a668",
+      "trap_count": 0,
+      "trap_path": "seed_loop_carried_forwarding_16104100.trap.tsv",
+      "trap_sha256": "1fe4979fcac8c1aefe0d6cce653e7ba8281242ee49c5b103b2b66140bf8b4136",
+      "traps": [],
+      "unexpected_trap_count": 0,
+      "z_path": "seed_loop_carried_forwarding_16104100.z.tsv",
+      "z_sha256": "5627e6eb760fe7d1a1cf2e4584ecf0e6ac36a152db86d8331014f358fa3672d2"
+    },
+    {
+      "atomic_path": "seed_loop_carried_forwarding_16104200.atomic.tsv",
+      "atomic_sha256": "11e8d9de394f24ceee38fb31139f14c8542fc8949d9d836ab60b13c6e96782d2",
+      "completion_evidence": {
+        "last_retired_record": "I 0000020c ffff2e23 04 ffff2e23 00 00000000 4 0000fffc 53544737",
+        "valid_sentinel_store": true
+      },
+      "completion_limit_cycles": 2000000,
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "cycles": 36,
+      "expected_trap_count": 0,
+      "image_file_sha256": "dd7cfb83a8349e9fd1f19f9c76960fbd09b0bac79f84d82a6cb86b9904bf4869",
+      "image_payload_sha256": "7e7981eaa1e526fdb9fb23595364493fc4007b261e8800293cda5ecf67709cf4",
+      "interrupt_schedule": [],
+      "logical_id": "stage16_final:loop_carried_forwarding:16104200",
+      "name": "seed_loop_carried_forwarding_16104200",
+      "reference_kind": "independent_ISS_not_RTL_validation",
+      "retired_instructions": 36,
+      "scenario_status": "SCENARIO_PASS",
+      "scenario_validation": {
+        "checks": [
+          {
+            "check": "termination_is_not_scenario_validity",
+            "detail": "completion marker is evaluated separately",
+            "passed": true
+          },
+          {
+            "check": "no_traps",
+            "detail": "observed 0 trap(s)",
+            "passed": true
+          },
+          {
+            "check": "exact_loop_iterations",
+            "detail": "add=6 bne=6 expected=6",
+            "passed": true
+          },
+          {
+            "check": "accumulator_store",
+            "detail": "address=16384 data=591 expected=591",
+            "passed": true
+          },
+          {
+            "check": "loop_counter_exhausted",
+            "detail": "x8=0",
+            "passed": true
+          }
+        ],
+        "expected_traps": [],
+        "failed_checks": [],
+        "family": "loop_carried_forwarding",
+        "frozen_assertion": "exactly n bounded recurrence iterations; no traps; result store at 0x4000 before completion",
+        "observed_traps": [],
+        "status": "SCENARIO_PASS"
+      },
+      "source_sha256": "b626e5c92a52805058caeec83a8c12c219236a25f916241b0490530ac0f6122d",
+      "status": "REFERENCE_SCENARIO_PASS",
+      "termination": {
+        "cause": 0,
+        "completion_store_valid": true,
+        "out_of_bounds_words": 0,
+        "terminal_pc": "ffff2e23"
+      },
+      "termination_status": "TERMINATION_PASS",
+      "trace_path": "seed_loop_carried_forwarding_16104200.trace",
+      "trace_sha256": "051e2fcebcf78ba14b521c04818d5354749865899260817e5d2e1502744e5d03",
+      "trap_count": 0,
+      "trap_path": "seed_loop_carried_forwarding_16104200.trap.tsv",
+      "trap_sha256": "1fe4979fcac8c1aefe0d6cce653e7ba8281242ee49c5b103b2b66140bf8b4136",
+      "traps": [],
+      "unexpected_trap_count": 0,
+      "z_path": "seed_loop_carried_forwarding_16104200.z.tsv",
+      "z_sha256": "5627e6eb760fe7d1a1cf2e4584ecf0e6ac36a152db86d8331014f358fa3672d2"
+    },
+    {
+      "atomic_path": "seed_loop_carried_forwarding_16104300.atomic.tsv",
+      "atomic_sha256": "11e8d9de394f24ceee38fb31139f14c8542fc8949d9d836ab60b13c6e96782d2",
+      "completion_evidence": {
+        "last_retired_record": "I 0000020c ffff2e23 04 ffff2e23 00 00000000 4 0000fffc 53544737",
+        "valid_sentinel_store": true
+      },
+      "completion_limit_cycles": 2000000,
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "cycles": 32,
+      "expected_trap_count": 0,
+      "image_file_sha256": "73f225a0e65db81a992db244229e2db66769e3f332369c372bc4edbd43c223ad",
+      "image_payload_sha256": "f8892a87cfc952bb89fdbfaa649e1c5a89b6b6eb68ec9e61295778f2e2be86ea",
+      "interrupt_schedule": [],
+      "logical_id": "stage16_final:loop_carried_forwarding:16104300",
+      "name": "seed_loop_carried_forwarding_16104300",
+      "reference_kind": "independent_ISS_not_RTL_validation",
+      "retired_instructions": 32,
+      "scenario_status": "SCENARIO_PASS",
+      "scenario_validation": {
+        "checks": [
+          {
+            "check": "termination_is_not_scenario_validity",
+            "detail": "completion marker is evaluated separately",
+            "passed": true
+          },
+          {
+            "check": "no_traps",
+            "detail": "observed 0 trap(s)",
+            "passed": true
+          },
+          {
+            "check": "exact_loop_iterations",
+            "detail": "add=5 bne=5 expected=5",
+            "passed": true
+          },
+          {
+            "check": "accumulator_store",
+            "detail": "address=16384 data=425 expected=425",
+            "passed": true
+          },
+          {
+            "check": "loop_counter_exhausted",
+            "detail": "x8=0",
+            "passed": true
+          }
+        ],
+        "expected_traps": [],
+        "failed_checks": [],
+        "family": "loop_carried_forwarding",
+        "frozen_assertion": "exactly n bounded recurrence iterations; no traps; result store at 0x4000 before completion",
+        "observed_traps": [],
+        "status": "SCENARIO_PASS"
+      },
+      "source_sha256": "76914dfdee95c03dbf5da592cdd36afd3fb5afb9066f7330aae8ba0462473205",
+      "status": "REFERENCE_SCENARIO_PASS",
+      "termination": {
+        "cause": 0,
+        "completion_store_valid": true,
+        "out_of_bounds_words": 0,
+        "terminal_pc": "ffff2e23"
+      },
+      "termination_status": "TERMINATION_PASS",
+      "trace_path": "seed_loop_carried_forwarding_16104300.trace",
+      "trace_sha256": "25205a47c366f4afa09acfb50a1505f9f7b96df13b9ac1cf7318bacd7b78960d",
+      "trap_count": 0,
+      "trap_path": "seed_loop_carried_forwarding_16104300.trap.tsv",
+      "trap_sha256": "1fe4979fcac8c1aefe0d6cce653e7ba8281242ee49c5b103b2b66140bf8b4136",
+      "traps": [],
+      "unexpected_trap_count": 0,
+      "z_path": "seed_loop_carried_forwarding_16104300.z.tsv",
+      "z_sha256": "5627e6eb760fe7d1a1cf2e4584ecf0e6ac36a152db86d8331014f358fa3672d2"
+    },
+    {
+      "atomic_path": "seed_mixed_width_boundary_control_16114100.atomic.tsv",
+      "atomic_sha256": "11e8d9de394f24ceee38fb31139f14c8542fc8949d9d836ab60b13c6e96782d2",
+      "completion_evidence": {
+        "last_retired_record": "I 0000020c ffff2e23 04 ffff2e23 00 00000000 4 0000fffc 53544737",
+        "valid_sentinel_store": true
+      },
+      "completion_limit_cycles": 2000000,
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "cycles": 14,
+      "expected_trap_count": 0,
+      "image_file_sha256": "bd171ca80d9e2f23c4f561f698f67ebc4990d91d644ca36d8363935333ca5bd4",
+      "image_payload_sha256": "c261f88feb90d8391320b72515a273ad8ad95640e39e2eac9577462ef572d9ba",
+      "interrupt_schedule": [],
+      "logical_id": "stage16_final:mixed_width_boundary_control:16114100",
+      "name": "seed_mixed_width_boundary_control_16114100",
+      "reference_kind": "independent_ISS_not_RTL_validation",
+      "retired_instructions": 14,
+      "scenario_status": "SCENARIO_PASS",
+      "scenario_validation": {
+        "checks": [
+          {
+            "check": "termination_is_not_scenario_validity",
+            "detail": "completion marker is evaluated separately",
+            "passed": true
+          },
+          {
+            "check": "no_traps_or_gap_fetch",
+            "detail": "traps=0 next-after-entry=252",
+            "passed": true
+          },
+          {
+            "check": "boundary_instruction_retired",
+            "detail": "pc=0xfe retired=True ilen=4",
+            "passed": true
+          },
+          {
+            "check": "compressed_branch_taken",
+            "detail": "branch=0x102 target=0x110 next=272",
+            "passed": true
+          },
+          {
+            "check": "wrong_path_skipped",
+            "detail": "x10 write absent; x9 remains zero",
+            "passed": true
+          }
+        ],
+        "expected_traps": [],
+        "failed_checks": [],
+        "family": "mixed_width_boundary_control",
+        "frozen_assertion": "JAL from 0x10 resolves to 0xfc; C.NOP at 0xfc; 32-bit ADDI occupies [0xfe,0x102); C.BEQZ at 0x102 resolves to 0x110 and is taken for x9=0; no gap fetch/trap",
+        "observed_traps": [],
+        "status": "SCENARIO_PASS"
+      },
+      "source_sha256": "03871a09bdcf73fb495b6e360fbf3f478d332991b0a9f8f28c2c63036af68463",
+      "status": "REFERENCE_SCENARIO_PASS",
+      "termination": {
+        "cause": 0,
+        "completion_store_valid": true,
+        "out_of_bounds_words": 0,
+        "terminal_pc": "ffff2e23"
+      },
+      "termination_status": "TERMINATION_PASS",
+      "trace_path": "seed_mixed_width_boundary_control_16114100.trace",
+      "trace_sha256": "1b4a5e21cc8bb68ae988521663b2972cd87c6697dd691db9670689accd8d20c0",
+      "trap_count": 0,
+      "trap_path": "seed_mixed_width_boundary_control_16114100.trap.tsv",
+      "trap_sha256": "1fe4979fcac8c1aefe0d6cce653e7ba8281242ee49c5b103b2b66140bf8b4136",
+      "traps": [],
+      "unexpected_trap_count": 0,
+      "z_path": "seed_mixed_width_boundary_control_16114100.z.tsv",
+      "z_sha256": "5627e6eb760fe7d1a1cf2e4584ecf0e6ac36a152db86d8331014f358fa3672d2"
+    },
+    {
+      "atomic_path": "seed_mixed_width_boundary_control_16114200.atomic.tsv",
+      "atomic_sha256": "11e8d9de394f24ceee38fb31139f14c8542fc8949d9d836ab60b13c6e96782d2",
+      "completion_evidence": {
+        "last_retired_record": "I 0000020c ffff2e23 04 ffff2e23 00 00000000 4 0000fffc 53544737",
+        "valid_sentinel_store": true
+      },
+      "completion_limit_cycles": 2000000,
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "cycles": 14,
+      "expected_trap_count": 0,
+      "image_file_sha256": "0994a32f26d81cc6f580d615cbc707a31d3a7189e86b6d16e0bb5a8f4270e42b",
+      "image_payload_sha256": "19f9f13d977aca90acdea378e618bdccb6ab7add80d9d6cd82211d675b20d10f",
+      "interrupt_schedule": [],
+      "logical_id": "stage16_final:mixed_width_boundary_control:16114200",
+      "name": "seed_mixed_width_boundary_control_16114200",
+      "reference_kind": "independent_ISS_not_RTL_validation",
+      "retired_instructions": 14,
+      "scenario_status": "SCENARIO_PASS",
+      "scenario_validation": {
+        "checks": [
+          {
+            "check": "termination_is_not_scenario_validity",
+            "detail": "completion marker is evaluated separately",
+            "passed": true
+          },
+          {
+            "check": "no_traps_or_gap_fetch",
+            "detail": "traps=0 next-after-entry=252",
+            "passed": true
+          },
+          {
+            "check": "boundary_instruction_retired",
+            "detail": "pc=0xfe retired=True ilen=4",
+            "passed": true
+          },
+          {
+            "check": "compressed_branch_taken",
+            "detail": "branch=0x102 target=0x110 next=272",
+            "passed": true
+          },
+          {
+            "check": "wrong_path_skipped",
+            "detail": "x10 write absent; x9 remains zero",
+            "passed": true
+          }
+        ],
+        "expected_traps": [],
+        "failed_checks": [],
+        "family": "mixed_width_boundary_control",
+        "frozen_assertion": "JAL from 0x10 resolves to 0xfc; C.NOP at 0xfc; 32-bit ADDI occupies [0xfe,0x102); C.BEQZ at 0x102 resolves to 0x110 and is taken for x9=0; no gap fetch/trap",
+        "observed_traps": [],
+        "status": "SCENARIO_PASS"
+      },
+      "source_sha256": "c51ae58099b212f34191ea86569b9d48fa1c85dea8d5c48d304143901e59ec7d",
+      "status": "REFERENCE_SCENARIO_PASS",
+      "termination": {
+        "cause": 0,
+        "completion_store_valid": true,
+        "out_of_bounds_words": 0,
+        "terminal_pc": "ffff2e23"
+      },
+      "termination_status": "TERMINATION_PASS",
+      "trace_path": "seed_mixed_width_boundary_control_16114200.trace",
+      "trace_sha256": "5fd390dff6ac51a56579ab61eb776d91f27ab90121036a3891a76f1a8015f5a9",
+      "trap_count": 0,
+      "trap_path": "seed_mixed_width_boundary_control_16114200.trap.tsv",
+      "trap_sha256": "1fe4979fcac8c1aefe0d6cce653e7ba8281242ee49c5b103b2b66140bf8b4136",
+      "traps": [],
+      "unexpected_trap_count": 0,
+      "z_path": "seed_mixed_width_boundary_control_16114200.z.tsv",
+      "z_sha256": "5627e6eb760fe7d1a1cf2e4584ecf0e6ac36a152db86d8331014f358fa3672d2"
+    },
+    {
+      "atomic_path": "seed_mixed_width_boundary_control_16114300.atomic.tsv",
+      "atomic_sha256": "11e8d9de394f24ceee38fb31139f14c8542fc8949d9d836ab60b13c6e96782d2",
+      "completion_evidence": {
+        "last_retired_record": "I 0000020c ffff2e23 04 ffff2e23 00 00000000 4 0000fffc 53544737",
+        "valid_sentinel_store": true
+      },
+      "completion_limit_cycles": 2000000,
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "cycles": 14,
+      "expected_trap_count": 0,
+      "image_file_sha256": "6ad75d48123ef4884d534dd79062fcc4d3c0554ad6bea88b2c4dc9b61f719c2a",
+      "image_payload_sha256": "1d7f0ecbf43622b760d22de41f9dc795dba34cf997abcfbb6bdd3f8f9f6b9940",
+      "interrupt_schedule": [],
+      "logical_id": "stage16_final:mixed_width_boundary_control:16114300",
+      "name": "seed_mixed_width_boundary_control_16114300",
+      "reference_kind": "independent_ISS_not_RTL_validation",
+      "retired_instructions": 14,
+      "scenario_status": "SCENARIO_PASS",
+      "scenario_validation": {
+        "checks": [
+          {
+            "check": "termination_is_not_scenario_validity",
+            "detail": "completion marker is evaluated separately",
+            "passed": true
+          },
+          {
+            "check": "no_traps_or_gap_fetch",
+            "detail": "traps=0 next-after-entry=252",
+            "passed": true
+          },
+          {
+            "check": "boundary_instruction_retired",
+            "detail": "pc=0xfe retired=True ilen=4",
+            "passed": true
+          },
+          {
+            "check": "compressed_branch_taken",
+            "detail": "branch=0x102 target=0x110 next=272",
+            "passed": true
+          },
+          {
+            "check": "wrong_path_skipped",
+            "detail": "x10 write absent; x9 remains zero",
+            "passed": true
+          }
+        ],
+        "expected_traps": [],
+        "failed_checks": [],
+        "family": "mixed_width_boundary_control",
+        "frozen_assertion": "JAL from 0x10 resolves to 0xfc; C.NOP at 0xfc; 32-bit ADDI occupies [0xfe,0x102); C.BEQZ at 0x102 resolves to 0x110 and is taken for x9=0; no gap fetch/trap",
+        "observed_traps": [],
+        "status": "SCENARIO_PASS"
+      },
+      "source_sha256": "536f2723640bbae8e1f933532074c3fa4173bd0a1d7d54ad82191cf06a846adc",
+      "status": "REFERENCE_SCENARIO_PASS",
+      "termination": {
+        "cause": 0,
+        "completion_store_valid": true,
+        "out_of_bounds_words": 0,
+        "terminal_pc": "ffff2e23"
+      },
+      "termination_status": "TERMINATION_PASS",
+      "trace_path": "seed_mixed_width_boundary_control_16114300.trace",
+      "trace_sha256": "6e6f4fa2e2fac5e69bc31b3f17699342184a98f455f85d7a54a6c12031f4484b",
+      "trap_count": 0,
+      "trap_path": "seed_mixed_width_boundary_control_16114300.trap.tsv",
+      "trap_sha256": "1fe4979fcac8c1aefe0d6cce653e7ba8281242ee49c5b103b2b66140bf8b4136",
+      "traps": [],
+      "unexpected_trap_count": 0,
+      "z_path": "seed_mixed_width_boundary_control_16114300.z.tsv",
+      "z_sha256": "5627e6eb760fe7d1a1cf2e4584ecf0e6ac36a152db86d8331014f358fa3672d2"
+    },
+    {
+      "atomic_path": "seed_csr_readonly_suppression_16124100.atomic.tsv",
+      "atomic_sha256": "11e8d9de394f24ceee38fb31139f14c8542fc8949d9d836ab60b13c6e96782d2",
+      "completion_evidence": {
+        "last_retired_record": "I 0000020c ffff2e23 04 ffff2e23 00 00000000 4 0000fffc 53544737",
+        "valid_sentinel_store": true
+      },
+      "completion_limit_cycles": 2000000,
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "cycles": 15,
+      "expected_trap_count": 1,
+      "image_file_sha256": "1c75b14a9e90ebf18bb31af404d42caf2e28af0b0620142271093577a4fad425",
+      "image_payload_sha256": "8882612eefe339bbeb161d0c601e07975aee5bf1e344ce5560aa9d27ca45eb9c",
+      "interrupt_schedule": [],
+      "logical_id": "stage16_final:csr_readonly_suppression:16124100",
+      "name": "seed_csr_readonly_suppression_16124100",
+      "reference_kind": "independent_ISS_not_RTL_validation",
+      "retired_instructions": 15,
+      "scenario_status": "SCENARIO_PASS",
+      "scenario_validation": {
+        "checks": [
+          {
+            "check": "termination_is_not_scenario_validity",
+            "detail": "completion marker is evaluated separately",
+            "passed": true
+          },
+          {
+            "check": "one_expected_illegal_instruction_trap",
+            "detail": "observed=([16], [2]) expected=([16], [2])",
+            "passed": true
+          },
+          {
+            "check": "handler_resume",
+            "detail": "mret-next=20 resume=0x14",
+            "passed": true
+          },
+          {
+            "check": "readonly_destination_preserved",
+            "detail": "x9=85 x20=2",
+            "passed": true
+          }
+        ],
+        "expected_traps": [
+          {
+            "fault_pc": "00000010",
+            "mcause": "00000002"
+          }
+        ],
+        "failed_checks": [],
+        "family": "csr_readonly_suppression",
+        "frozen_assertion": "one illegal-instruction trap (mcause=2) at the fixed CSRRW to read-only CSR 0x301; handler resumes at readonly_resume; no other trap",
+        "observed_traps": [
+          {
+            "expected": true,
+            "fault_pc": "00000010",
+            "handler_pc": "00000180",
+            "mcause": "00000002",
+            "mtval": "301414f3",
+            "raw": "301414f3"
+          }
+        ],
+        "status": "SCENARIO_PASS"
+      },
+      "source_sha256": "2622fc10c5ea506cb17be8b479fd4a272bd005e666631159e73a11018b4385b3",
+      "status": "REFERENCE_SCENARIO_PASS",
+      "termination": {
+        "cause": 0,
+        "completion_store_valid": true,
+        "out_of_bounds_words": 0,
+        "terminal_pc": "ffff2e23"
+      },
+      "termination_status": "TERMINATION_PASS",
+      "trace_path": "seed_csr_readonly_suppression_16124100.trace",
+      "trace_sha256": "0d4d80f50f1f8195dc16439e79f55f031b11c6d1377b2aa6c3fdd11296c93d4c",
+      "trap_count": 1,
+      "trap_path": "seed_csr_readonly_suppression_16124100.trap.tsv",
+      "trap_sha256": "4d7d55ea0b37e9f790fda3a7fd90a6e8f703e60d8e0ced4b7ae396e731242842",
+      "traps": [
+        {
+          "fault_pc": "00000010",
+          "handler_pc": "00000180",
+          "mcause": "00000002",
+          "mtval": "301414f3",
+          "raw": "301414f3"
+        }
+      ],
+      "unexpected_trap_count": 0,
+      "z_path": "seed_csr_readonly_suppression_16124100.z.tsv",
+      "z_sha256": "24aa71759ef5035a8f45a98ad23a99ca98e15c5074af57fbf64f7a6277469623"
+    },
+    {
+      "atomic_path": "seed_csr_readonly_suppression_16124200.atomic.tsv",
+      "atomic_sha256": "11e8d9de394f24ceee38fb31139f14c8542fc8949d9d836ab60b13c6e96782d2",
+      "completion_evidence": {
+        "last_retired_record": "I 0000020c ffff2e23 04 ffff2e23 00 00000000 4 0000fffc 53544737",
+        "valid_sentinel_store": true
+      },
+      "completion_limit_cycles": 2000000,
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "cycles": 15,
+      "expected_trap_count": 1,
+      "image_file_sha256": "e3ff93fbf1d0bb37601c7773f23c0337f4fe3e76e4a906f4c4a5cdaeaab3f0e9",
+      "image_payload_sha256": "eccd9d15269bf8ce0add295227b07a459be4a6078e5e3e6a830f48d06cc027ba",
+      "interrupt_schedule": [],
+      "logical_id": "stage16_final:csr_readonly_suppression:16124200",
+      "name": "seed_csr_readonly_suppression_16124200",
+      "reference_kind": "independent_ISS_not_RTL_validation",
+      "retired_instructions": 15,
+      "scenario_status": "SCENARIO_PASS",
+      "scenario_validation": {
+        "checks": [
+          {
+            "check": "termination_is_not_scenario_validity",
+            "detail": "completion marker is evaluated separately",
+            "passed": true
+          },
+          {
+            "check": "one_expected_illegal_instruction_trap",
+            "detail": "observed=([16], [2]) expected=([16], [2])",
+            "passed": true
+          },
+          {
+            "check": "handler_resume",
+            "detail": "mret-next=20 resume=0x14",
+            "passed": true
+          },
+          {
+            "check": "readonly_destination_preserved",
+            "detail": "x9=85 x20=2",
+            "passed": true
+          }
+        ],
+        "expected_traps": [
+          {
+            "fault_pc": "00000010",
+            "mcause": "00000002"
+          }
+        ],
+        "failed_checks": [],
+        "family": "csr_readonly_suppression",
+        "frozen_assertion": "one illegal-instruction trap (mcause=2) at the fixed CSRRW to read-only CSR 0x301; handler resumes at readonly_resume; no other trap",
+        "observed_traps": [
+          {
+            "expected": true,
+            "fault_pc": "00000010",
+            "handler_pc": "00000180",
+            "mcause": "00000002",
+            "mtval": "301414f3",
+            "raw": "301414f3"
+          }
+        ],
+        "status": "SCENARIO_PASS"
+      },
+      "source_sha256": "eb06a92755675b92708116345fa15460967d0efcbab1de3a83d3800bc34cc780",
+      "status": "REFERENCE_SCENARIO_PASS",
+      "termination": {
+        "cause": 0,
+        "completion_store_valid": true,
+        "out_of_bounds_words": 0,
+        "terminal_pc": "ffff2e23"
+      },
+      "termination_status": "TERMINATION_PASS",
+      "trace_path": "seed_csr_readonly_suppression_16124200.trace",
+      "trace_sha256": "9cb8cf0f944a7b66bff264bb27273b1abee8f09c43b3507b3b3f1980efbd8a85",
+      "trap_count": 1,
+      "trap_path": "seed_csr_readonly_suppression_16124200.trap.tsv",
+      "trap_sha256": "4d7d55ea0b37e9f790fda3a7fd90a6e8f703e60d8e0ced4b7ae396e731242842",
+      "traps": [
+        {
+          "fault_pc": "00000010",
+          "handler_pc": "00000180",
+          "mcause": "00000002",
+          "mtval": "301414f3",
+          "raw": "301414f3"
+        }
+      ],
+      "unexpected_trap_count": 0,
+      "z_path": "seed_csr_readonly_suppression_16124200.z.tsv",
+      "z_sha256": "24aa71759ef5035a8f45a98ad23a99ca98e15c5074af57fbf64f7a6277469623"
+    },
+    {
+      "atomic_path": "seed_csr_readonly_suppression_16124300.atomic.tsv",
+      "atomic_sha256": "11e8d9de394f24ceee38fb31139f14c8542fc8949d9d836ab60b13c6e96782d2",
+      "completion_evidence": {
+        "last_retired_record": "I 0000020c ffff2e23 04 ffff2e23 00 00000000 4 0000fffc 53544737",
+        "valid_sentinel_store": true
+      },
+      "completion_limit_cycles": 2000000,
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "cycles": 15,
+      "expected_trap_count": 1,
+      "image_file_sha256": "ca25949a01a4a9f1d2281f847b75a28fdef5406a7488a359d03ddee8ea321846",
+      "image_payload_sha256": "5c811d108d1dc4f97eb9bf1202037c9861a87bd23f6cbb12104472a31090b2ec",
+      "interrupt_schedule": [],
+      "logical_id": "stage16_final:csr_readonly_suppression:16124300",
+      "name": "seed_csr_readonly_suppression_16124300",
+      "reference_kind": "independent_ISS_not_RTL_validation",
+      "retired_instructions": 15,
+      "scenario_status": "SCENARIO_PASS",
+      "scenario_validation": {
+        "checks": [
+          {
+            "check": "termination_is_not_scenario_validity",
+            "detail": "completion marker is evaluated separately",
+            "passed": true
+          },
+          {
+            "check": "one_expected_illegal_instruction_trap",
+            "detail": "observed=([16], [2]) expected=([16], [2])",
+            "passed": true
+          },
+          {
+            "check": "handler_resume",
+            "detail": "mret-next=20 resume=0x14",
+            "passed": true
+          },
+          {
+            "check": "readonly_destination_preserved",
+            "detail": "x9=85 x20=2",
+            "passed": true
+          }
+        ],
+        "expected_traps": [
+          {
+            "fault_pc": "00000010",
+            "mcause": "00000002"
+          }
+        ],
+        "failed_checks": [],
+        "family": "csr_readonly_suppression",
+        "frozen_assertion": "one illegal-instruction trap (mcause=2) at the fixed CSRRW to read-only CSR 0x301; handler resumes at readonly_resume; no other trap",
+        "observed_traps": [
+          {
+            "expected": true,
+            "fault_pc": "00000010",
+            "handler_pc": "00000180",
+            "mcause": "00000002",
+            "mtval": "301414f3",
+            "raw": "301414f3"
+          }
+        ],
+        "status": "SCENARIO_PASS"
+      },
+      "source_sha256": "d342a53913fdbedc1c15da67d86499bae286abf0a9e21deb4e3803a44db0403a",
+      "status": "REFERENCE_SCENARIO_PASS",
+      "termination": {
+        "cause": 0,
+        "completion_store_valid": true,
+        "out_of_bounds_words": 0,
+        "terminal_pc": "ffff2e23"
+      },
+      "termination_status": "TERMINATION_PASS",
+      "trace_path": "seed_csr_readonly_suppression_16124300.trace",
+      "trace_sha256": "e126a04648a6600958633ab6867c5c0f1f3e24b73e8ef0c970c9868f88c56681",
+      "trap_count": 1,
+      "trap_path": "seed_csr_readonly_suppression_16124300.trap.tsv",
+      "trap_sha256": "4d7d55ea0b37e9f790fda3a7fd90a6e8f703e60d8e0ced4b7ae396e731242842",
+      "traps": [
+        {
+          "fault_pc": "00000010",
+          "handler_pc": "00000180",
+          "mcause": "00000002",
+          "mtval": "301414f3",
+          "raw": "301414f3"
+        }
+      ],
+      "unexpected_trap_count": 0,
+      "z_path": "seed_csr_readonly_suppression_16124300.z.tsv",
+      "z_sha256": "24aa71759ef5035a8f45a98ad23a99ca98e15c5074af57fbf64f7a6277469623"
+    },
+    {
+      "atomic_path": "seed_atomic_reservation_interference_16134100.atomic.tsv",
+      "atomic_sha256": "39c46e3df6500b15fe5330b60818479685262bd85a44a84ab95a3a0fdd0374cf",
+      "completion_evidence": {
+        "last_retired_record": "I 0000020c ffff2e23 04 ffff2e23 00 00000000 4 0000fffc 53544737",
+        "valid_sentinel_store": true
+      },
+      "completion_limit_cycles": 2000000,
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "cycles": 16,
+      "expected_trap_count": 0,
+      "image_file_sha256": "eac9cf41c427ebcb7911a901c311712ce4c0a95db2a1759c4a5805418bf06593",
+      "image_payload_sha256": "b1acfe76d5ae21a554b41750b47e213f7da31bfd50a0bd19e2db3f317d09a1d6",
+      "interrupt_schedule": [],
+      "logical_id": "stage16_final:atomic_reservation_interference:16134100",
+      "name": "seed_atomic_reservation_interference_16134100",
+      "reference_kind": "independent_ISS_not_RTL_validation",
+      "retired_instructions": 16,
+      "scenario_status": "SCENARIO_PASS",
+      "scenario_validation": {
+        "checks": [
+          {
+            "check": "termination_is_not_scenario_validity",
+            "detail": "completion marker is evaluated separately",
+            "passed": true
+          },
+          {
+            "check": "no_traps",
+            "detail": "observed 0 trap(s)",
+            "passed": true
+          },
+          {
+            "check": "LR_interference_SC_order",
+            "detail": "pcs=(20, 24, 32)",
+            "passed": true
+          },
+          {
+            "check": "SC_failure_and_loadback",
+            "detail": "x6=1 x7=1 mem4004=1",
+            "passed": true
+          },
+          {
+            "check": "bounded_data_accesses",
+            "detail": "data stores stay in 0x4000..0x4007; sentinel store is at 0xfffc",
+            "passed": true
+          }
+        ],
+        "expected_traps": [],
+        "failed_checks": [],
+        "family": "atomic_reservation_interference",
+        "frozen_assertion": "no traps; LR precedes same-hart SW and SC; SC reports architectural failure; bounded data accesses stay in [0x4000,0x4008)",
+        "observed_traps": [],
+        "status": "SCENARIO_PASS"
+      },
+      "source_sha256": "048c4cc000e0e53c074af8032c161b8f82971bd2be9d3f0c52fdef2d8cdaa8e3",
+      "status": "REFERENCE_SCENARIO_PASS",
+      "termination": {
+        "cause": 0,
+        "completion_store_valid": true,
+        "out_of_bounds_words": 0,
+        "terminal_pc": "ffff2e23"
+      },
+      "termination_status": "TERMINATION_PASS",
+      "trace_path": "seed_atomic_reservation_interference_16134100.trace",
+      "trace_sha256": "d77582ba13f490913ccc34acdcef6c28ab49ed3e11258723fbfa929727400877",
+      "trap_count": 0,
+      "trap_path": "seed_atomic_reservation_interference_16134100.trap.tsv",
+      "trap_sha256": "1fe4979fcac8c1aefe0d6cce653e7ba8281242ee49c5b103b2b66140bf8b4136",
+      "traps": [],
+      "unexpected_trap_count": 0,
+      "z_path": "seed_atomic_reservation_interference_16134100.z.tsv",
+      "z_sha256": "5627e6eb760fe7d1a1cf2e4584ecf0e6ac36a152db86d8331014f358fa3672d2"
+    },
+    {
+      "atomic_path": "seed_atomic_reservation_interference_16134200.atomic.tsv",
+      "atomic_sha256": "2ba716c8d7074ebee6eae92e06d797ae79577aa4cf4c8a50baf088b505f769ec",
+      "completion_evidence": {
+        "last_retired_record": "I 0000020c ffff2e23 04 ffff2e23 00 00000000 4 0000fffc 53544737",
+        "valid_sentinel_store": true
+      },
+      "completion_limit_cycles": 2000000,
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "cycles": 16,
+      "expected_trap_count": 0,
+      "image_file_sha256": "5b6189ba61c255561ea918ab2f85665f5b8df95594d068617b13a3579873f90f",
+      "image_payload_sha256": "307048c03ae653ec16c9564565e58a4f4f62cbca2b5a1b1024237c5cd2060ba6",
+      "interrupt_schedule": [],
+      "logical_id": "stage16_final:atomic_reservation_interference:16134200",
+      "name": "seed_atomic_reservation_interference_16134200",
+      "reference_kind": "independent_ISS_not_RTL_validation",
+      "retired_instructions": 16,
+      "scenario_status": "SCENARIO_PASS",
+      "scenario_validation": {
+        "checks": [
+          {
+            "check": "termination_is_not_scenario_validity",
+            "detail": "completion marker is evaluated separately",
+            "passed": true
+          },
+          {
+            "check": "no_traps",
+            "detail": "observed 0 trap(s)",
+            "passed": true
+          },
+          {
+            "check": "LR_interference_SC_order",
+            "detail": "pcs=(20, 24, 32)",
+            "passed": true
+          },
+          {
+            "check": "SC_failure_and_loadback",
+            "detail": "x6=1 x7=1 mem4004=1",
+            "passed": true
+          },
+          {
+            "check": "bounded_data_accesses",
+            "detail": "data stores stay in 0x4000..0x4007; sentinel store is at 0xfffc",
+            "passed": true
+          }
+        ],
+        "expected_traps": [],
+        "failed_checks": [],
+        "family": "atomic_reservation_interference",
+        "frozen_assertion": "no traps; LR precedes same-hart SW and SC; SC reports architectural failure; bounded data accesses stay in [0x4000,0x4008)",
+        "observed_traps": [],
+        "status": "SCENARIO_PASS"
+      },
+      "source_sha256": "b9b54cd1d56bd8e7c45864734168c769d11f2acecaa2d4351240809d57c0fbfd",
+      "status": "REFERENCE_SCENARIO_PASS",
+      "termination": {
+        "cause": 0,
+        "completion_store_valid": true,
+        "out_of_bounds_words": 0,
+        "terminal_pc": "ffff2e23"
+      },
+      "termination_status": "TERMINATION_PASS",
+      "trace_path": "seed_atomic_reservation_interference_16134200.trace",
+      "trace_sha256": "9bb5cf1404622e0ac32ffd9cff631760ce485b6a2bef0b4ef632aa294974c2a7",
+      "trap_count": 0,
+      "trap_path": "seed_atomic_reservation_interference_16134200.trap.tsv",
+      "trap_sha256": "1fe4979fcac8c1aefe0d6cce653e7ba8281242ee49c5b103b2b66140bf8b4136",
+      "traps": [],
+      "unexpected_trap_count": 0,
+      "z_path": "seed_atomic_reservation_interference_16134200.z.tsv",
+      "z_sha256": "5627e6eb760fe7d1a1cf2e4584ecf0e6ac36a152db86d8331014f358fa3672d2"
+    },
+    {
+      "atomic_path": "seed_atomic_reservation_interference_16134300.atomic.tsv",
+      "atomic_sha256": "2dda0b11f7c5f65ac2f90e0fc5b293518ec52bd1ba1073218cb8553324d90875",
+      "completion_evidence": {
+        "last_retired_record": "I 0000020c ffff2e23 04 ffff2e23 00 00000000 4 0000fffc 53544737",
+        "valid_sentinel_store": true
+      },
+      "completion_limit_cycles": 2000000,
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "cycles": 16,
+      "expected_trap_count": 0,
+      "image_file_sha256": "392a7b97900d36249fceec130ffae5e774902fbe6c2955dabf8a45083d26caad",
+      "image_payload_sha256": "b11b8708f6ed1bcdfdb9010d8628ed2c5d3f457a0b6a918a9a4c44274b7acbf2",
+      "interrupt_schedule": [],
+      "logical_id": "stage16_final:atomic_reservation_interference:16134300",
+      "name": "seed_atomic_reservation_interference_16134300",
+      "reference_kind": "independent_ISS_not_RTL_validation",
+      "retired_instructions": 16,
+      "scenario_status": "SCENARIO_PASS",
+      "scenario_validation": {
+        "checks": [
+          {
+            "check": "termination_is_not_scenario_validity",
+            "detail": "completion marker is evaluated separately",
+            "passed": true
+          },
+          {
+            "check": "no_traps",
+            "detail": "observed 0 trap(s)",
+            "passed": true
+          },
+          {
+            "check": "LR_interference_SC_order",
+            "detail": "pcs=(20, 24, 32)",
+            "passed": true
+          },
+          {
+            "check": "SC_failure_and_loadback",
+            "detail": "x6=1 x7=1 mem4004=1",
+            "passed": true
+          },
+          {
+            "check": "bounded_data_accesses",
+            "detail": "data stores stay in 0x4000..0x4007; sentinel store is at 0xfffc",
+            "passed": true
+          }
+        ],
+        "expected_traps": [],
+        "failed_checks": [],
+        "family": "atomic_reservation_interference",
+        "frozen_assertion": "no traps; LR precedes same-hart SW and SC; SC reports architectural failure; bounded data accesses stay in [0x4000,0x4008)",
+        "observed_traps": [],
+        "status": "SCENARIO_PASS"
+      },
+      "source_sha256": "f57d86910577bce4c35fe15dff182f23fe30337c8af3aeaa7b210a2e7c5a7046",
+      "status": "REFERENCE_SCENARIO_PASS",
+      "termination": {
+        "cause": 0,
+        "completion_store_valid": true,
+        "out_of_bounds_words": 0,
+        "terminal_pc": "ffff2e23"
+      },
+      "termination_status": "TERMINATION_PASS",
+      "trace_path": "seed_atomic_reservation_interference_16134300.trace",
+      "trace_sha256": "d14b98515eb301311e6d99d911dac5faf7b6aeb8d2c8efb24e11a77bfa15c3a6",
+      "trap_count": 0,
+      "trap_path": "seed_atomic_reservation_interference_16134300.trap.tsv",
+      "trap_sha256": "1fe4979fcac8c1aefe0d6cce653e7ba8281242ee49c5b103b2b66140bf8b4136",
+      "traps": [],
+      "unexpected_trap_count": 0,
+      "z_path": "seed_atomic_reservation_interference_16134300.z.tsv",
+      "z_sha256": "5627e6eb760fe7d1a1cf2e4584ecf0e6ac36a152db86d8331014f358fa3672d2"
+    },
+    {
+      "atomic_path": "seed_fetch_boundary_precise_fault_16144100.atomic.tsv",
+      "atomic_sha256": "11e8d9de394f24ceee38fb31139f14c8542fc8949d9d836ab60b13c6e96782d2",
+      "completion_evidence": {
+        "last_retired_record": "I 0000020c ffff2e23 04 ffff2e23 00 00000000 4 0000fffc 53544737",
+        "valid_sentinel_store": true
+      },
+      "completion_limit_cycles": 2000000,
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "cycles": 19,
+      "expected_trap_count": 1,
+      "image_file_sha256": "48d98235c3890c60c7647f7173dbe0b693bb2f7cf6bf363270fe9b2cc35e7bcd",
+      "image_payload_sha256": "2ce84f50af39a9b17e92b904bca098aa7f98d62acd5e92db4aebde00847681b0",
+      "interrupt_schedule": [],
+      "logical_id": "stage16_final:fetch_boundary_precise_fault:16144100",
+      "name": "seed_fetch_boundary_precise_fault_16144100",
+      "reference_kind": "independent_ISS_not_RTL_validation",
+      "retired_instructions": 19,
+      "scenario_status": "SCENARIO_PASS",
+      "scenario_validation": {
+        "checks": [
+          {
+            "check": "termination_is_not_scenario_validity",
+            "detail": "completion marker is evaluated separately",
+            "passed": true
+          },
+          {
+            "check": "one_expected_fetch_access_fault",
+            "detail": "observed=([65534], [1]) expected=([65534], [1])",
+            "passed": true
+          },
+          {
+            "check": "frozen_fault_address",
+            "detail": "mtval=0x10000",
+            "passed": true
+          },
+          {
+            "check": "handler_resume",
+            "detail": "mret-next=36 resume=0x24",
+            "passed": true
+          },
+          {
+            "check": "completion_overwrites_sentinel",
+            "detail": "last mailbox store={'pc': 524, 'raw': 4294913571, 'ilen': 4, 'expanded': 4294913571, 'rd': 0, 'rdval': 0, 'st_size': 4, 'st_addr': 65532, 'st_data': 1398032183}",
+            "passed": true
+          }
+        ],
+        "expected_traps": [
+          {
+            "fault_pc": "0000fffe",
+            "mcause": "00000001"
+          }
+        ],
+        "failed_checks": [],
+        "family": "fetch_boundary_precise_fault",
+        "frozen_assertion": "one instruction access fault (mcause=1) at 0xfffe with mtval=0x10000; handler resumes at fetch_resume; sentinel completion overwrite succeeds",
+        "observed_traps": [
+          {
+            "expected": true,
+            "fault_pc": "0000fffe",
+            "handler_pc": "00000180",
+            "mcause": "00000001",
+            "mtval": "00010000",
+            "raw": "00005357"
+          }
+        ],
+        "status": "SCENARIO_PASS"
+      },
+      "source_sha256": "797a46096435e544741db2bb39a9cfbc410301b506219a9f2eb22c0e5b493a7f",
+      "status": "REFERENCE_SCENARIO_PASS",
+      "termination": {
+        "cause": 0,
+        "completion_store_valid": true,
+        "out_of_bounds_words": 0,
+        "terminal_pc": "ffff2e23"
+      },
+      "termination_status": "TERMINATION_PASS",
+      "trace_path": "seed_fetch_boundary_precise_fault_16144100.trace",
+      "trace_sha256": "1fe83d7526fb7c4a84a3ab30935c0b0d66b4ab9a406376dd67329e84baf2bcb6",
+      "trap_count": 1,
+      "trap_path": "seed_fetch_boundary_precise_fault_16144100.trap.tsv",
+      "trap_sha256": "1173bb4e23fbd5721a0371ae481b43b579af9120e2723ae47f71a8fff1a14d66",
+      "traps": [
+        {
+          "fault_pc": "0000fffe",
+          "handler_pc": "00000180",
+          "mcause": "00000001",
+          "mtval": "00010000",
+          "raw": "00005357"
+        }
+      ],
+      "unexpected_trap_count": 0,
+      "z_path": "seed_fetch_boundary_precise_fault_16144100.z.tsv",
+      "z_sha256": "069c3703e443fa7beaa21bfe8416d820e6da3676a98083d19a362e06ad1eea1a"
+    },
+    {
+      "atomic_path": "seed_fetch_boundary_precise_fault_16144200.atomic.tsv",
+      "atomic_sha256": "11e8d9de394f24ceee38fb31139f14c8542fc8949d9d836ab60b13c6e96782d2",
+      "completion_evidence": {
+        "last_retired_record": "I 0000020c ffff2e23 04 ffff2e23 00 00000000 4 0000fffc 53544737",
+        "valid_sentinel_store": true
+      },
+      "completion_limit_cycles": 2000000,
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "cycles": 19,
+      "expected_trap_count": 1,
+      "image_file_sha256": "48d98235c3890c60c7647f7173dbe0b693bb2f7cf6bf363270fe9b2cc35e7bcd",
+      "image_payload_sha256": "2ce84f50af39a9b17e92b904bca098aa7f98d62acd5e92db4aebde00847681b0",
+      "interrupt_schedule": [],
+      "logical_id": "stage16_final:fetch_boundary_precise_fault:16144200",
+      "name": "seed_fetch_boundary_precise_fault_16144200",
+      "reference_kind": "independent_ISS_not_RTL_validation",
+      "retired_instructions": 19,
+      "scenario_status": "SCENARIO_PASS",
+      "scenario_validation": {
+        "checks": [
+          {
+            "check": "termination_is_not_scenario_validity",
+            "detail": "completion marker is evaluated separately",
+            "passed": true
+          },
+          {
+            "check": "one_expected_fetch_access_fault",
+            "detail": "observed=([65534], [1]) expected=([65534], [1])",
+            "passed": true
+          },
+          {
+            "check": "frozen_fault_address",
+            "detail": "mtval=0x10000",
+            "passed": true
+          },
+          {
+            "check": "handler_resume",
+            "detail": "mret-next=36 resume=0x24",
+            "passed": true
+          },
+          {
+            "check": "completion_overwrites_sentinel",
+            "detail": "last mailbox store={'pc': 524, 'raw': 4294913571, 'ilen': 4, 'expanded': 4294913571, 'rd': 0, 'rdval': 0, 'st_size': 4, 'st_addr': 65532, 'st_data': 1398032183}",
+            "passed": true
+          }
+        ],
+        "expected_traps": [
+          {
+            "fault_pc": "0000fffe",
+            "mcause": "00000001"
+          }
+        ],
+        "failed_checks": [],
+        "family": "fetch_boundary_precise_fault",
+        "frozen_assertion": "one instruction access fault (mcause=1) at 0xfffe with mtval=0x10000; handler resumes at fetch_resume; sentinel completion overwrite succeeds",
+        "observed_traps": [
+          {
+            "expected": true,
+            "fault_pc": "0000fffe",
+            "handler_pc": "00000180",
+            "mcause": "00000001",
+            "mtval": "00010000",
+            "raw": "00005357"
+          }
+        ],
+        "status": "SCENARIO_PASS"
+      },
+      "source_sha256": "797a46096435e544741db2bb39a9cfbc410301b506219a9f2eb22c0e5b493a7f",
+      "status": "REFERENCE_SCENARIO_PASS",
+      "termination": {
+        "cause": 0,
+        "completion_store_valid": true,
+        "out_of_bounds_words": 0,
+        "terminal_pc": "ffff2e23"
+      },
+      "termination_status": "TERMINATION_PASS",
+      "trace_path": "seed_fetch_boundary_precise_fault_16144200.trace",
+      "trace_sha256": "1fe83d7526fb7c4a84a3ab30935c0b0d66b4ab9a406376dd67329e84baf2bcb6",
+      "trap_count": 1,
+      "trap_path": "seed_fetch_boundary_precise_fault_16144200.trap.tsv",
+      "trap_sha256": "1173bb4e23fbd5721a0371ae481b43b579af9120e2723ae47f71a8fff1a14d66",
+      "traps": [
+        {
+          "fault_pc": "0000fffe",
+          "handler_pc": "00000180",
+          "mcause": "00000001",
+          "mtval": "00010000",
+          "raw": "00005357"
+        }
+      ],
+      "unexpected_trap_count": 0,
+      "z_path": "seed_fetch_boundary_precise_fault_16144200.z.tsv",
+      "z_sha256": "069c3703e443fa7beaa21bfe8416d820e6da3676a98083d19a362e06ad1eea1a"
+    },
+    {
+      "atomic_path": "seed_fetch_boundary_precise_fault_16144300.atomic.tsv",
+      "atomic_sha256": "11e8d9de394f24ceee38fb31139f14c8542fc8949d9d836ab60b13c6e96782d2",
+      "completion_evidence": {
+        "last_retired_record": "I 0000020c ffff2e23 04 ffff2e23 00 00000000 4 0000fffc 53544737",
+        "valid_sentinel_store": true
+      },
+      "completion_limit_cycles": 2000000,
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "cycles": 19,
+      "expected_trap_count": 1,
+      "image_file_sha256": "48d98235c3890c60c7647f7173dbe0b693bb2f7cf6bf363270fe9b2cc35e7bcd",
+      "image_payload_sha256": "2ce84f50af39a9b17e92b904bca098aa7f98d62acd5e92db4aebde00847681b0",
+      "interrupt_schedule": [],
+      "logical_id": "stage16_final:fetch_boundary_precise_fault:16144300",
+      "name": "seed_fetch_boundary_precise_fault_16144300",
+      "reference_kind": "independent_ISS_not_RTL_validation",
+      "retired_instructions": 19,
+      "scenario_status": "SCENARIO_PASS",
+      "scenario_validation": {
+        "checks": [
+          {
+            "check": "termination_is_not_scenario_validity",
+            "detail": "completion marker is evaluated separately",
+            "passed": true
+          },
+          {
+            "check": "one_expected_fetch_access_fault",
+            "detail": "observed=([65534], [1]) expected=([65534], [1])",
+            "passed": true
+          },
+          {
+            "check": "frozen_fault_address",
+            "detail": "mtval=0x10000",
+            "passed": true
+          },
+          {
+            "check": "handler_resume",
+            "detail": "mret-next=36 resume=0x24",
+            "passed": true
+          },
+          {
+            "check": "completion_overwrites_sentinel",
+            "detail": "last mailbox store={'pc': 524, 'raw': 4294913571, 'ilen': 4, 'expanded': 4294913571, 'rd': 0, 'rdval': 0, 'st_size': 4, 'st_addr': 65532, 'st_data': 1398032183}",
+            "passed": true
+          }
+        ],
+        "expected_traps": [
+          {
+            "fault_pc": "0000fffe",
+            "mcause": "00000001"
+          }
+        ],
+        "failed_checks": [],
+        "family": "fetch_boundary_precise_fault",
+        "frozen_assertion": "one instruction access fault (mcause=1) at 0xfffe with mtval=0x10000; handler resumes at fetch_resume; sentinel completion overwrite succeeds",
+        "observed_traps": [
+          {
+            "expected": true,
+            "fault_pc": "0000fffe",
+            "handler_pc": "00000180",
+            "mcause": "00000001",
+            "mtval": "00010000",
+            "raw": "00005357"
+          }
+        ],
+        "status": "SCENARIO_PASS"
+      },
+      "source_sha256": "797a46096435e544741db2bb39a9cfbc410301b506219a9f2eb22c0e5b493a7f",
+      "status": "REFERENCE_SCENARIO_PASS",
+      "termination": {
+        "cause": 0,
+        "completion_store_valid": true,
+        "out_of_bounds_words": 0,
+        "terminal_pc": "ffff2e23"
+      },
+      "termination_status": "TERMINATION_PASS",
+      "trace_path": "seed_fetch_boundary_precise_fault_16144300.trace",
+      "trace_sha256": "1fe83d7526fb7c4a84a3ab30935c0b0d66b4ab9a406376dd67329e84baf2bcb6",
+      "trap_count": 1,
+      "trap_path": "seed_fetch_boundary_precise_fault_16144300.trap.tsv",
+      "trap_sha256": "1173bb4e23fbd5721a0371ae481b43b579af9120e2723ae47f71a8fff1a14d66",
+      "traps": [
+        {
+          "fault_pc": "0000fffe",
+          "handler_pc": "00000180",
+          "mcause": "00000001",
+          "mtval": "00010000",
+          "raw": "00005357"
+        }
+      ],
+      "unexpected_trap_count": 0,
+      "z_path": "seed_fetch_boundary_precise_fault_16144300.z.tsv",
+      "z_sha256": "069c3703e443fa7beaa21bfe8416d820e6da3676a98083d19a362e06ad1eea1a"
+    },
+    {
+      "atomic_path": "seed_branch_kill_younger_exception_16154100.atomic.tsv",
+      "atomic_sha256": "11e8d9de394f24ceee38fb31139f14c8542fc8949d9d836ab60b13c6e96782d2",
+      "completion_evidence": {
+        "last_retired_record": "I 0000020c ffff2e23 04 ffff2e23 00 00000000 4 0000fffc 53544737",
+        "valid_sentinel_store": true
+      },
+      "completion_limit_cycles": 2000000,
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "cycles": 10,
+      "expected_trap_count": 0,
+      "image_file_sha256": "7201416acb24839afd97f0fa62b7ea7bad4636d4db4a90c33ed9ce5d7330a70a",
+      "image_payload_sha256": "7af6a0a49ca2c00849defcd04c25e1487391b6075efe81f0730250303a7e6ca6",
+      "interrupt_schedule": [],
+      "logical_id": "stage16_final:branch_kill_younger_exception:16154100",
+      "name": "seed_branch_kill_younger_exception_16154100",
+      "reference_kind": "independent_ISS_not_RTL_validation",
+      "retired_instructions": 10,
+      "scenario_status": "SCENARIO_PASS",
+      "scenario_validation": {
+        "checks": [
+          {
+            "check": "termination_is_not_scenario_validity",
+            "detail": "completion marker is evaluated separately",
+            "passed": true
+          },
+          {
+            "check": "no_traps",
+            "detail": "observed 0 trap(s)",
+            "passed": true
+          },
+          {
+            "check": "taken_branch_kills_younger_load",
+            "detail": "branch=0xc next=24 target=0x18 wrong_path_retired=False",
+            "passed": true
+          },
+          {
+            "check": "target_marker",
+            "detail": "x11=9 expected=9",
+            "passed": true
+          }
+        ],
+        "expected_traps": [],
+        "failed_checks": [],
+        "family": "branch_kill_younger_exception",
+        "frozen_assertion": "BEQ taken; younger misaligned LW has no retired exception; no trap; target marker executes",
+        "observed_traps": [],
+        "status": "SCENARIO_PASS"
+      },
+      "source_sha256": "030519634473abef818f45d5bd1346fb230606d4da3fcbedb8332650c788ccfb",
+      "status": "REFERENCE_SCENARIO_PASS",
+      "termination": {
+        "cause": 0,
+        "completion_store_valid": true,
+        "out_of_bounds_words": 0,
+        "terminal_pc": "ffff2e23"
+      },
+      "termination_status": "TERMINATION_PASS",
+      "trace_path": "seed_branch_kill_younger_exception_16154100.trace",
+      "trace_sha256": "d2f0e3fc6611511e457cc8f046ea8afbb93c2f8916823c535620de1414fb1d17",
+      "trap_count": 0,
+      "trap_path": "seed_branch_kill_younger_exception_16154100.trap.tsv",
+      "trap_sha256": "1fe4979fcac8c1aefe0d6cce653e7ba8281242ee49c5b103b2b66140bf8b4136",
+      "traps": [],
+      "unexpected_trap_count": 0,
+      "z_path": "seed_branch_kill_younger_exception_16154100.z.tsv",
+      "z_sha256": "5627e6eb760fe7d1a1cf2e4584ecf0e6ac36a152db86d8331014f358fa3672d2"
+    },
+    {
+      "atomic_path": "seed_branch_kill_younger_exception_16154200.atomic.tsv",
+      "atomic_sha256": "11e8d9de394f24ceee38fb31139f14c8542fc8949d9d836ab60b13c6e96782d2",
+      "completion_evidence": {
+        "last_retired_record": "I 0000020c ffff2e23 04 ffff2e23 00 00000000 4 0000fffc 53544737",
+        "valid_sentinel_store": true
+      },
+      "completion_limit_cycles": 2000000,
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "cycles": 10,
+      "expected_trap_count": 0,
+      "image_file_sha256": "7201416acb24839afd97f0fa62b7ea7bad4636d4db4a90c33ed9ce5d7330a70a",
+      "image_payload_sha256": "7af6a0a49ca2c00849defcd04c25e1487391b6075efe81f0730250303a7e6ca6",
+      "interrupt_schedule": [],
+      "logical_id": "stage16_final:branch_kill_younger_exception:16154200",
+      "name": "seed_branch_kill_younger_exception_16154200",
+      "reference_kind": "independent_ISS_not_RTL_validation",
+      "retired_instructions": 10,
+      "scenario_status": "SCENARIO_PASS",
+      "scenario_validation": {
+        "checks": [
+          {
+            "check": "termination_is_not_scenario_validity",
+            "detail": "completion marker is evaluated separately",
+            "passed": true
+          },
+          {
+            "check": "no_traps",
+            "detail": "observed 0 trap(s)",
+            "passed": true
+          },
+          {
+            "check": "taken_branch_kills_younger_load",
+            "detail": "branch=0xc next=24 target=0x18 wrong_path_retired=False",
+            "passed": true
+          },
+          {
+            "check": "target_marker",
+            "detail": "x11=9 expected=9",
+            "passed": true
+          }
+        ],
+        "expected_traps": [],
+        "failed_checks": [],
+        "family": "branch_kill_younger_exception",
+        "frozen_assertion": "BEQ taken; younger misaligned LW has no retired exception; no trap; target marker executes",
+        "observed_traps": [],
+        "status": "SCENARIO_PASS"
+      },
+      "source_sha256": "030519634473abef818f45d5bd1346fb230606d4da3fcbedb8332650c788ccfb",
+      "status": "REFERENCE_SCENARIO_PASS",
+      "termination": {
+        "cause": 0,
+        "completion_store_valid": true,
+        "out_of_bounds_words": 0,
+        "terminal_pc": "ffff2e23"
+      },
+      "termination_status": "TERMINATION_PASS",
+      "trace_path": "seed_branch_kill_younger_exception_16154200.trace",
+      "trace_sha256": "d2f0e3fc6611511e457cc8f046ea8afbb93c2f8916823c535620de1414fb1d17",
+      "trap_count": 0,
+      "trap_path": "seed_branch_kill_younger_exception_16154200.trap.tsv",
+      "trap_sha256": "1fe4979fcac8c1aefe0d6cce653e7ba8281242ee49c5b103b2b66140bf8b4136",
+      "traps": [],
+      "unexpected_trap_count": 0,
+      "z_path": "seed_branch_kill_younger_exception_16154200.z.tsv",
+      "z_sha256": "5627e6eb760fe7d1a1cf2e4584ecf0e6ac36a152db86d8331014f358fa3672d2"
+    },
+    {
+      "atomic_path": "seed_branch_kill_younger_exception_16154300.atomic.tsv",
+      "atomic_sha256": "11e8d9de394f24ceee38fb31139f14c8542fc8949d9d836ab60b13c6e96782d2",
+      "completion_evidence": {
+        "last_retired_record": "I 0000020c ffff2e23 04 ffff2e23 00 00000000 4 0000fffc 53544737",
+        "valid_sentinel_store": true
+      },
+      "completion_limit_cycles": 2000000,
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "cycles": 10,
+      "expected_trap_count": 0,
+      "image_file_sha256": "38eeef0f9f7d62534f03566f57e7a7df46394cddd08548991b697c8e5c8a204f",
+      "image_payload_sha256": "6bafe35e9c9826f5e2684c43ea040e3bbcdbc86e66931518742e9ea41f092706",
+      "interrupt_schedule": [],
+      "logical_id": "stage16_final:branch_kill_younger_exception:16154300",
+      "name": "seed_branch_kill_younger_exception_16154300",
+      "reference_kind": "independent_ISS_not_RTL_validation",
+      "retired_instructions": 10,
+      "scenario_status": "SCENARIO_PASS",
+      "scenario_validation": {
+        "checks": [
+          {
+            "check": "termination_is_not_scenario_validity",
+            "detail": "completion marker is evaluated separately",
+            "passed": true
+          },
+          {
+            "check": "no_traps",
+            "detail": "observed 0 trap(s)",
+            "passed": true
+          },
+          {
+            "check": "taken_branch_kills_younger_load",
+            "detail": "branch=0xc next=24 target=0x18 wrong_path_retired=False",
+            "passed": true
+          },
+          {
+            "check": "target_marker",
+            "detail": "x11=6 expected=6",
+            "passed": true
+          }
+        ],
+        "expected_traps": [],
+        "failed_checks": [],
+        "family": "branch_kill_younger_exception",
+        "frozen_assertion": "BEQ taken; younger misaligned LW has no retired exception; no trap; target marker executes",
+        "observed_traps": [],
+        "status": "SCENARIO_PASS"
+      },
+      "source_sha256": "11ab45eb28ba48cd6ea4595b0b7f69279d40eca1fb1ffdca9426f7a896f16bde",
+      "status": "REFERENCE_SCENARIO_PASS",
+      "termination": {
+        "cause": 0,
+        "completion_store_valid": true,
+        "out_of_bounds_words": 0,
+        "terminal_pc": "ffff2e23"
+      },
+      "termination_status": "TERMINATION_PASS",
+      "trace_path": "seed_branch_kill_younger_exception_16154300.trace",
+      "trace_sha256": "5ee98881395296091d489a33401690fd0f28e6e38600455ed3a511eb283b3f52",
+      "trap_count": 0,
+      "trap_path": "seed_branch_kill_younger_exception_16154300.trap.tsv",
+      "trap_sha256": "1fe4979fcac8c1aefe0d6cce653e7ba8281242ee49c5b103b2b66140bf8b4136",
+      "traps": [],
+      "unexpected_trap_count": 0,
+      "z_path": "seed_branch_kill_younger_exception_16154300.z.tsv",
+      "z_sha256": "5627e6eb760fe7d1a1cf2e4584ecf0e6ac36a152db86d8331014f358fa3672d2"
+    }
+  ]
+}

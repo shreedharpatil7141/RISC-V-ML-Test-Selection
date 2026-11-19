@@ -1,0 +1,2511 @@
+[
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 52,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16388,
+        "source": "static memory operands; x2=0x4000",
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 0,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_dependency_redirect_16102100.hex",
+    "image_payload_sha256": "045ee6ee57d76b5b9ca17d8830360ac6b3893e43aa58c588519de97c2b08e071",
+    "image_raw_sha256": "67e8d169aba3b55542a4a4fb2181af6b98f9f159d7009e3abc7b9437e31d28a4",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_dependency_redirect_16102100",
+    "name": "dev_dependency_redirect_16102100",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 52
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "dependency_redirect",
+    "replicate_index": 1,
+    "role": "development",
+    "seed": 370155776,
+    "seed_hex": "16102100",
+    "source_file_sha256": "2af73c6f3a4e6b6469111a8787d1b28e60adea94f54368fab00c5ba777ab257c",
+    "source_path": "stage8_src/dev_dependency_redirect_16102100.s",
+    "source_sha256": "9e42f31fd3339bb65cd4a7138e777b1435b8a9368248160eaee79e794b7ca648",
+    "template": "dependency_redirect",
+    "template_identity": "dependency_redirect"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 52,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16388,
+        "source": "static memory operands; x2=0x4000",
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 0,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_dependency_redirect_16102200.hex",
+    "image_payload_sha256": "ec92c2bf019bcc97aa8fa99a83082428944f8b9ef5dc258fc08b49a497fa7fae",
+    "image_raw_sha256": "a332169468167d623c107cf54d36b0ca5465f43ce129d813f706c37b595602c5",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_dependency_redirect_16102200",
+    "name": "dev_dependency_redirect_16102200",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 52
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "dependency_redirect",
+    "replicate_index": 2,
+    "role": "development",
+    "seed": 370156032,
+    "seed_hex": "16102200",
+    "source_file_sha256": "5405bb9283599c55eac7eceeb8a7eec243613c159c6143d88fd1f10db95099c0",
+    "source_path": "stage8_src/dev_dependency_redirect_16102200.s",
+    "source_sha256": "a3e55e28c96faef1c6debc41aab334ec45c4dfef05720079ae48a97b4fdb8663",
+    "template": "dependency_redirect",
+    "template_identity": "dependency_redirect"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 52,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16388,
+        "source": "static memory operands; x2=0x4000",
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 0,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_dependency_redirect_16102300.hex",
+    "image_payload_sha256": "1c8cc12203c9207f06fadb8506c48f20b80c4b026eaa775cbf72bb5fa87a4e5b",
+    "image_raw_sha256": "4d47ed3b7a189628839ba4389b1fdc50e68da712195e80c21ae36df04d963428",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_dependency_redirect_16102300",
+    "name": "dev_dependency_redirect_16102300",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 52
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "dependency_redirect",
+    "replicate_index": 3,
+    "role": "development",
+    "seed": 370156288,
+    "seed_hex": "16102300",
+    "source_file_sha256": "e01b536621e2ce0aa2ea2b0bd8c14f85afe687e4806e58c1f468bc61afc85ea0",
+    "source_path": "stage8_src/dev_dependency_redirect_16102300.s",
+    "source_sha256": "892e6853c96139312f3de93ec923115d77b6d0b5dd41601bdf8453348905f98c",
+    "template": "dependency_redirect",
+    "template_identity": "dependency_redirect"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 52,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16388,
+        "source": "static memory operands; x2=0x4000",
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 0,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_dependency_redirect_16102400.hex",
+    "image_payload_sha256": "41e85985f58e8759c780aabb6938ed060b04360108614d684c53d18ce3ef63e8",
+    "image_raw_sha256": "fbf644a825374656046aacf823189e787e889b93f2b145ebf8bb343165f75064",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_dependency_redirect_16102400",
+    "name": "dev_dependency_redirect_16102400",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 52
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "dependency_redirect",
+    "replicate_index": 4,
+    "role": "development",
+    "seed": 370156544,
+    "seed_hex": "16102400",
+    "source_file_sha256": "abf3251061fa54e84d59da3afadc31bfffbd05842a2c23c044af994aaa92b487",
+    "source_path": "stage8_src/dev_dependency_redirect_16102400.s",
+    "source_sha256": "5d651e8df92a6eb84b5fc6536ceb2dac8eaa694eeb6b057e424e1c98545a3256",
+    "template": "dependency_redirect",
+    "template_identity": "dependency_redirect"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 48,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16388,
+        "source": "static memory operands; x3=0x4000",
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 1,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_csr_fencei_16112100.hex",
+    "image_payload_sha256": "a4f88ab321e58ac9b213bea8d076bc7bd955f8250abd9abec07a557515bb1296",
+    "image_raw_sha256": "5c9116c6e2036d2e113e65a578c5174699f949455bbb3efbab879148dd85de44",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_csr_fencei_16112100",
+    "name": "dev_csr_fencei_16112100",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 48
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "csr_fencei",
+    "replicate_index": 1,
+    "role": "development",
+    "seed": 370221312,
+    "seed_hex": "16112100",
+    "source_file_sha256": "ab91922d8d1afce3f31ce067757599e92bad281a95946c87398a2e2518cfc7d4",
+    "source_path": "stage8_src/dev_csr_fencei_16112100.s",
+    "source_sha256": "80bcb1d0f7778de1194f2c0b48241d12991b1c7bf3c7ad6f337ebe4acad3274c",
+    "template": "csr_fencei",
+    "template_identity": "csr_fencei"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 48,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16388,
+        "source": "static memory operands; x3=0x4000",
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 1,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_csr_fencei_16112200.hex",
+    "image_payload_sha256": "3cc3aff2bac2e0fc04405cce713d5df9c162b27b1bda6e99173b34d4b6f1486e",
+    "image_raw_sha256": "963274b93c82a3541c88b2ac990ee03fb58c11cc32847f27f83c0c7d99d75987",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_csr_fencei_16112200",
+    "name": "dev_csr_fencei_16112200",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 48
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "csr_fencei",
+    "replicate_index": 2,
+    "role": "development",
+    "seed": 370221568,
+    "seed_hex": "16112200",
+    "source_file_sha256": "c00c4aed5a948af063658528c4dd51eb7affd32d2b4db15d0634dac8f7314247",
+    "source_path": "stage8_src/dev_csr_fencei_16112200.s",
+    "source_sha256": "cc52b7148f4def03581828e2e1087d8316666a394fc77456815e9e0d0fe7eed3",
+    "template": "csr_fencei",
+    "template_identity": "csr_fencei"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 48,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16388,
+        "source": "static memory operands; x3=0x4000",
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 1,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_csr_fencei_16112300.hex",
+    "image_payload_sha256": "bc3341d6211f7daf1dbfcefbbc05682af9d854c17352fa2ec58733fc1e2552a7",
+    "image_raw_sha256": "17d8ff6f6ebd4fa7744b9c07679745a07d4bac407afe44118b6579c199e2f4f7",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_csr_fencei_16112300",
+    "name": "dev_csr_fencei_16112300",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 48
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "csr_fencei",
+    "replicate_index": 3,
+    "role": "development",
+    "seed": 370221824,
+    "seed_hex": "16112300",
+    "source_file_sha256": "5f19b5b640a7f081d8af15606fafe895590afe4a9cd150258adaf332c81f7afa",
+    "source_path": "stage8_src/dev_csr_fencei_16112300.s",
+    "source_sha256": "df40ab26471c81dd2c5c1ef6f14cc6b910cb55fe92763c7523280f7e1af3b626",
+    "template": "csr_fencei",
+    "template_identity": "csr_fencei"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 48,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16388,
+        "source": "static memory operands; x3=0x4000",
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 1,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_csr_fencei_16112400.hex",
+    "image_payload_sha256": "c256a1c18f9dafb400d73107de72f239166b1514c9e772ed1b6dec2ce26df3fc",
+    "image_raw_sha256": "4843be14aec85d4403f9ffdac56de573dea0330c8095bf471e8e18b62655a3bb",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_csr_fencei_16112400",
+    "name": "dev_csr_fencei_16112400",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 48
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "csr_fencei",
+    "replicate_index": 4,
+    "role": "development",
+    "seed": 370222080,
+    "seed_hex": "16112400",
+    "source_file_sha256": "95232cb015df79ecf7a1f26d09c05d3b38e3f189b916c61cebae77a50dc7962b",
+    "source_path": "stage8_src/dev_csr_fencei_16112400.s",
+    "source_sha256": "532fbdd2209ef4431fd2089bd4dc49e26929a5602a6aa2a9aa3f777847491bf9",
+    "template": "csr_fencei",
+    "template_identity": "csr_fencei"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 36,
+        "start": 0
+      },
+      {
+        "end_exclusive": 268,
+        "start": 256
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 2,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_irq_divider_16122100.hex",
+    "image_payload_sha256": "8610bc4a9fdeb31b73742c285ca29c1adad1f9ec2096cdfc5c36ab84492c3793",
+    "image_raw_sha256": "a0ebfa151612967792bce79440435c9f36a863339247ae590aed479ace3b0d3a",
+    "interrupt_schedule": [
+      {
+        "levels": 4,
+        "pc": 256,
+        "trigger": "after_retirement_before_pc",
+        "wait_condition": "dbg_md_busy && !dbg_md_start",
+        "wait_for_divider_completion": true
+      }
+    ],
+    "logical_id": "stage16_dev:dev_irq_divider_16122100",
+    "name": "dev_irq_divider_16122100",
+    "padding_regions": [
+      {
+        "end_exclusive": 256,
+        "kind": "org_gap",
+        "start": 36
+      },
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 268
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "irq_divider",
+    "replicate_index": 1,
+    "role": "development",
+    "seed": 370286848,
+    "seed_hex": "16122100",
+    "source_file_sha256": "c5ac52715cf7d3ddfe704072d69d2f74f442e7c5e7a31bf98d3fcd0ce9870262",
+    "source_path": "stage8_src/dev_irq_divider_16122100.s",
+    "source_sha256": "e34f6732f56dfc3a5565123a65e523c0c22861f51a394d9d42871097494712e9",
+    "template": "irq_divider",
+    "template_identity": "irq_divider"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 36,
+        "start": 0
+      },
+      {
+        "end_exclusive": 268,
+        "start": 256
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 2,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_irq_divider_16122200.hex",
+    "image_payload_sha256": "715108ccfa663f38e6ee90ef90c3825e5ca7b48f9a5cbed3bf997f77b1cf9fb5",
+    "image_raw_sha256": "50ae2b3dddafbc154c3e17618286296bfc687b22ad9c98068b8f03cfbd057ced",
+    "interrupt_schedule": [
+      {
+        "levels": 4,
+        "pc": 256,
+        "trigger": "after_retirement_before_pc",
+        "wait_condition": "dbg_md_busy && !dbg_md_start",
+        "wait_for_divider_completion": true
+      }
+    ],
+    "logical_id": "stage16_dev:dev_irq_divider_16122200",
+    "name": "dev_irq_divider_16122200",
+    "padding_regions": [
+      {
+        "end_exclusive": 256,
+        "kind": "org_gap",
+        "start": 36
+      },
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 268
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "irq_divider",
+    "replicate_index": 2,
+    "role": "development",
+    "seed": 370287104,
+    "seed_hex": "16122200",
+    "source_file_sha256": "bd2118314d9df1520b3247f1e4b3b06fac2255fe8b87ccddab22942b4f7ffa11",
+    "source_path": "stage8_src/dev_irq_divider_16122200.s",
+    "source_sha256": "f0cc8075b7e63ec397deed9a9e969c4073266030f413f6d3b9fa424033caf35a",
+    "template": "irq_divider",
+    "template_identity": "irq_divider"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 36,
+        "start": 0
+      },
+      {
+        "end_exclusive": 268,
+        "start": 256
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 2,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_irq_divider_16122300.hex",
+    "image_payload_sha256": "2d0969fbb6346f8353edaf8483359a8e3025dab2d347d0f53ba0d0c7a11ee541",
+    "image_raw_sha256": "39282345daee332e1b8e5ac41a70a70a8235460f758dbf0562c101a05c50b154",
+    "interrupt_schedule": [
+      {
+        "levels": 4,
+        "pc": 256,
+        "trigger": "after_retirement_before_pc",
+        "wait_condition": "dbg_md_busy && !dbg_md_start",
+        "wait_for_divider_completion": true
+      }
+    ],
+    "logical_id": "stage16_dev:dev_irq_divider_16122300",
+    "name": "dev_irq_divider_16122300",
+    "padding_regions": [
+      {
+        "end_exclusive": 256,
+        "kind": "org_gap",
+        "start": 36
+      },
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 268
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "irq_divider",
+    "replicate_index": 3,
+    "role": "development",
+    "seed": 370287360,
+    "seed_hex": "16122300",
+    "source_file_sha256": "9595945e6e0b9659e02c4fc610325fca014ec013c639db0736a26c315cf1e1d9",
+    "source_path": "stage8_src/dev_irq_divider_16122300.s",
+    "source_sha256": "ee9f9f300ad8490ac809476f8e1999a0f59018cca21f12f335424bf50b894598",
+    "template": "irq_divider",
+    "template_identity": "irq_divider"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 36,
+        "start": 0
+      },
+      {
+        "end_exclusive": 268,
+        "start": 256
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 2,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_irq_divider_16122400.hex",
+    "image_payload_sha256": "8818f0f46ed9dc8460738b28ee58211f01cd642ae34032f11200322cb356f7bf",
+    "image_raw_sha256": "3d3d63b0b9439dc3e2b07099664900bc1fb703716248b596d6c3222cb187aca1",
+    "interrupt_schedule": [
+      {
+        "levels": 4,
+        "pc": 256,
+        "trigger": "after_retirement_before_pc",
+        "wait_condition": "dbg_md_busy && !dbg_md_start",
+        "wait_for_divider_completion": true
+      }
+    ],
+    "logical_id": "stage16_dev:dev_irq_divider_16122400",
+    "name": "dev_irq_divider_16122400",
+    "padding_regions": [
+      {
+        "end_exclusive": 256,
+        "kind": "org_gap",
+        "start": 36
+      },
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 268
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "irq_divider",
+    "replicate_index": 4,
+    "role": "development",
+    "seed": 370287616,
+    "seed_hex": "16122400",
+    "source_file_sha256": "6ae21b6edc5ae5bdcc260631264e84fc7a8c5e93f9cc012d4ae19c3b481860b5",
+    "source_path": "stage8_src/dev_irq_divider_16122400.s",
+    "source_sha256": "b6e721b8137eb254d0a20051670a11ae924ee026739b0c47c84bf5929fad13eb",
+    "template": "irq_divider",
+    "template_identity": "irq_divider"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 44,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16392,
+        "source": "LR.W/SC.W at 0x4000 and SW at 0x4004",
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 3,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_atomic_divider_16132100.hex",
+    "image_payload_sha256": "aa933a65e524c0ea2527a022449f1729a6317e6578a954ff0f64153e7703eee3",
+    "image_raw_sha256": "6aefcf1a97f05efc770727dfb73d8f17dc44b0fb45f6dbef08b4e0d22809a5d5",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_atomic_divider_16132100",
+    "name": "dev_atomic_divider_16132100",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 44
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "atomic_divider",
+    "replicate_index": 1,
+    "role": "development",
+    "seed": 370352384,
+    "seed_hex": "16132100",
+    "source_file_sha256": "e033157ea527ec2dcd1d7efe72a68226df074ed5510573d160f6a927c59559d3",
+    "source_path": "stage8_src/dev_atomic_divider_16132100.s",
+    "source_sha256": "63012e50ea98dd1387b7af815fd4795d3648ece70d9ec6518e6cfb6f13c951b4",
+    "template": "atomic_divider",
+    "template_identity": "atomic_divider"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 44,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16392,
+        "source": "LR.W/SC.W at 0x4000 and SW at 0x4004",
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 3,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_atomic_divider_16132200.hex",
+    "image_payload_sha256": "d74178d9fe52f74e239b4ac3cb8e16cb90e45a7f98ed09b2499a0880d3dcae07",
+    "image_raw_sha256": "a973e08505652f17a0e7a398309e5848f589ff0c78deb32d160ecb3e7fd165dc",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_atomic_divider_16132200",
+    "name": "dev_atomic_divider_16132200",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 44
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "atomic_divider",
+    "replicate_index": 2,
+    "role": "development",
+    "seed": 370352640,
+    "seed_hex": "16132200",
+    "source_file_sha256": "93ccf124e8f1dbf115d17977edcb3ef8ac1024ae16e9cb0151e10710cd0a45ef",
+    "source_path": "stage8_src/dev_atomic_divider_16132200.s",
+    "source_sha256": "cdadd319a04aca761443c80f9c4ec60e533646143561023d680a2350361b7fa8",
+    "template": "atomic_divider",
+    "template_identity": "atomic_divider"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 44,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16392,
+        "source": "LR.W/SC.W at 0x4000 and SW at 0x4004",
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 3,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_atomic_divider_16132300.hex",
+    "image_payload_sha256": "6ac58346f605eddb08874ba746c869b385f2ba2a49decc709ca56e802b74e14c",
+    "image_raw_sha256": "db0fd6672c825bdc4ff95726e5bfe106974c01e58c29f92289ffba5f687259ec",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_atomic_divider_16132300",
+    "name": "dev_atomic_divider_16132300",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 44
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "atomic_divider",
+    "replicate_index": 3,
+    "role": "development",
+    "seed": 370352896,
+    "seed_hex": "16132300",
+    "source_file_sha256": "9b9c9e6044ee9e4279e6a2a110a68c43980a5605c37a03820ad2bd91945cd242",
+    "source_path": "stage8_src/dev_atomic_divider_16132300.s",
+    "source_sha256": "0bf9d3167fa6c77c086acf47a132bf823251781bea4945aa14fe12dcf160f4ac",
+    "template": "atomic_divider",
+    "template_identity": "atomic_divider"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 44,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16392,
+        "source": "LR.W/SC.W at 0x4000 and SW at 0x4004",
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 3,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_atomic_divider_16132400.hex",
+    "image_payload_sha256": "ae985a8d2183449861d74aeae5ff6284e244e19e2cb3183766577eebc999069e",
+    "image_raw_sha256": "81e7fbeb9298cbbdb25b4c9ae12fe84cb81b32184cdd5fc29b33ac51f4ea1603",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_atomic_divider_16132400",
+    "name": "dev_atomic_divider_16132400",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 44
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "atomic_divider",
+    "replicate_index": 4,
+    "role": "development",
+    "seed": 370353152,
+    "seed_hex": "16132400",
+    "source_file_sha256": "b66457dc6ed50096dd2729b9102ba1c18cc717bc47e0e5947f26a3cc7f63cb05",
+    "source_path": "stage8_src/dev_atomic_divider_16132400.s",
+    "source_sha256": "f9f05eef3b203c9ed7a30e43928c131bdc980130c0d96b6fb6cebfd504d94dd0",
+    "template": "atomic_divider",
+    "template_identity": "atomic_divider"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 24,
+        "start": 0
+      },
+      {
+        "end_exclusive": 400,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "faulting_read"
+        ],
+        "end_exclusive": 16389,
+        "source": "encoded misaligned LW offset 1 from x2=0x4000",
+        "start": 16385
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 4,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_fault_restart_16142100.hex",
+    "image_payload_sha256": "467866c6d55edf6768f52efb17b68d1bd24a70dbed7404d211a573b9dec7e4de",
+    "image_raw_sha256": "17fc6718b3b72663476b1e224c2cfa3e253ef642802e41fe39c908ec4c8884ca",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_fault_restart_16142100",
+    "name": "dev_fault_restart_16142100",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 24
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 400
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "fault_restart",
+    "replicate_index": 1,
+    "role": "development",
+    "seed": 370417920,
+    "seed_hex": "16142100",
+    "source_file_sha256": "87667b5a5b9395b70be3e27799abcf51140a79b4dec7725452c96c1ae6d67a75",
+    "source_path": "stage8_src/dev_fault_restart_16142100.s",
+    "source_sha256": "6ecaf5a2bca1677104baf832ec01c903420024e204cf9c0c939503472c963c7c",
+    "template": "fault_restart",
+    "template_identity": "fault_restart"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 24,
+        "start": 0
+      },
+      {
+        "end_exclusive": 400,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "faulting_read"
+        ],
+        "end_exclusive": 16389,
+        "source": "encoded misaligned LW offset 1 from x2=0x4000",
+        "start": 16385
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 4,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_fault_restart_16142200.hex",
+    "image_payload_sha256": "99d892aed0001fffe0be8185a529b042b37be5b2df29206d5df11d2c0c84128c",
+    "image_raw_sha256": "8bbd55066d1d20f5cc963c531780d2af87a88b109bd6810773913e3369b07f6e",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_fault_restart_16142200",
+    "name": "dev_fault_restart_16142200",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 24
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 400
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "fault_restart",
+    "replicate_index": 2,
+    "role": "development",
+    "seed": 370418176,
+    "seed_hex": "16142200",
+    "source_file_sha256": "504349d7dfde71d4b70dcfd9c2a3cf4e6dc315cbcbca0eab4bae8520ef64abe2",
+    "source_path": "stage8_src/dev_fault_restart_16142200.s",
+    "source_sha256": "22eb1d740bf1b9f287ff962f1801014f032b5c2abd2a8ba74970c501a28503db",
+    "template": "fault_restart",
+    "template_identity": "fault_restart"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 24,
+        "start": 0
+      },
+      {
+        "end_exclusive": 400,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "faulting_read"
+        ],
+        "end_exclusive": 16389,
+        "source": "encoded misaligned LW offset 1 from x2=0x4000",
+        "start": 16385
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 4,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_fault_restart_16142300.hex",
+    "image_payload_sha256": "1375198a3128b67eb48e089a69352faff1f3cf1eeb1a8217843e8659fd80d085",
+    "image_raw_sha256": "032dd1252296887af67a92e6632805f15a3a98d18a5c2632a0812c77e91b09e0",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_fault_restart_16142300",
+    "name": "dev_fault_restart_16142300",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 24
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 400
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "fault_restart",
+    "replicate_index": 3,
+    "role": "development",
+    "seed": 370418432,
+    "seed_hex": "16142300",
+    "source_file_sha256": "4851ba52b935ae406708d912cd4e1fe6a853cca89f24655c8e7beca618aee3a9",
+    "source_path": "stage8_src/dev_fault_restart_16142300.s",
+    "source_sha256": "ab8fd139fa63280386732f7ddc1889f8f4d0cc0459df03b35a65c176822ccf3e",
+    "template": "fault_restart",
+    "template_identity": "fault_restart"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 24,
+        "start": 0
+      },
+      {
+        "end_exclusive": 400,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "faulting_read"
+        ],
+        "end_exclusive": 16389,
+        "source": "encoded misaligned LW offset 1 from x2=0x4000",
+        "start": 16385
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "frozen Stage 8 completion mailbox store 0xfffc=0x53544737",
+        "start": 65532
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 4,
+    "family_role": "development_A_known_template_new_seeds",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_fault_restart_16142400.hex",
+    "image_payload_sha256": "9246efe0e2b75e27277f6f7dc7c0b5f01d225aaacb3ef6ca929ef340a9988ddc",
+    "image_raw_sha256": "9d8ccca8f3c1b7e06c4c3bcb835016b72c785e0bc30f163766f64022d8020338",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_fault_restart_16142400",
+    "name": "dev_fault_restart_16142400",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 24
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 400
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "fault_restart",
+    "replicate_index": 4,
+    "role": "development",
+    "seed": 370418688,
+    "seed_hex": "16142400",
+    "source_file_sha256": "85078f9dfa1c79bb2fb44daab960bceb92d589ec3bd29981c1bc8df6d925ddee",
+    "source_path": "stage8_src/dev_fault_restart_16142400.s",
+    "source_sha256": "b6ec7b3ff45b82dc2dac54c1bef821bfaae3e47ee66d3b164a8bd9f5968ad5f3",
+    "template": "fault_restart",
+    "template_identity": "fault_restart"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 48,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16388,
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 0,
+    "family_role": "development_C_mixed_known_scenarios",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_dependency_redirect_plus_load_use_16103100.hex",
+    "image_payload_sha256": "e4719cf33b41019134370a53e22daba7950e879f750b92912dea1f724b4a9996",
+    "image_raw_sha256": "b6b3e10e7693cdfbc41f0acbedc906043740f9ac56cb7aec52910288fa3845db",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_dependency_redirect_plus_load_use_16103100",
+    "name": "dev_dependency_redirect_plus_load_use_16103100",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 48
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "x2=0x4000; x8-x13 temporaries; x0 preserved",
+    "replicate_index": 1,
+    "role": "development",
+    "seed": 370159872,
+    "seed_hex": "16103100",
+    "source_file_sha256": "daf031557ca18d640ed080713ede30541e272fa482936e4044ea04b67d3e2ef2",
+    "source_path": "stage8_src/dev_dependency_redirect_plus_load_use_16103100.s",
+    "source_sha256": "63d298c6ee074e144f2ef776efa2331e7fe3be08396fd09e1790851ad6f278d0",
+    "template": "dependency_redirect_plus_load_use",
+    "template_identity": "dependency_redirect_plus_load_use"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 48,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16388,
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 0,
+    "family_role": "development_C_mixed_known_scenarios",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_dependency_redirect_plus_load_use_16103200.hex",
+    "image_payload_sha256": "146e8e71d260f4a58e80071acf46ff4c65509f35b9ea7e8a82d8c2565c9322d2",
+    "image_raw_sha256": "f52180e1e29efb99c0626cfe70e3d807f849dfffa6d0efdaf5183a28993576a3",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_dependency_redirect_plus_load_use_16103200",
+    "name": "dev_dependency_redirect_plus_load_use_16103200",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 48
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "x2=0x4000; x8-x13 temporaries; x0 preserved",
+    "replicate_index": 2,
+    "role": "development",
+    "seed": 370160128,
+    "seed_hex": "16103200",
+    "source_file_sha256": "699a2c6c8810709444af94ac847cb865ee9b020d93026323ab995a63c4e93719",
+    "source_path": "stage8_src/dev_dependency_redirect_plus_load_use_16103200.s",
+    "source_sha256": "35c19c35c697d10601f4d462eb0a4ab499d0b03530ec8c30a38f6aff55703bfc",
+    "template": "dependency_redirect_plus_load_use",
+    "template_identity": "dependency_redirect_plus_load_use"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 48,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16388,
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 0,
+    "family_role": "development_C_mixed_known_scenarios",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_dependency_redirect_plus_load_use_16103300.hex",
+    "image_payload_sha256": "3adbfe8fb04f13b1f45f6317c5959a38b938fa7a2eabce016a9912f61517d093",
+    "image_raw_sha256": "6a360672c05b1329dd1c578f11347d42a6cd0d03e74386b02ac105ba4a857f2f",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_dependency_redirect_plus_load_use_16103300",
+    "name": "dev_dependency_redirect_plus_load_use_16103300",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 48
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "x2=0x4000; x8-x13 temporaries; x0 preserved",
+    "replicate_index": 3,
+    "role": "development",
+    "seed": 370160384,
+    "seed_hex": "16103300",
+    "source_file_sha256": "4cadfc384b578fba15dbb1b675319c0c9f19a936c88fc05fde303aded933f112",
+    "source_path": "stage8_src/dev_dependency_redirect_plus_load_use_16103300.s",
+    "source_sha256": "908b48ae21303f15de201e12958727c10175e5425f12ff477d1a2b70a630edbe",
+    "template": "dependency_redirect_plus_load_use",
+    "template_identity": "dependency_redirect_plus_load_use"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 54,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16388,
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 1,
+    "family_role": "development_C_mixed_known_scenarios",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_csr_fencei_plus_compressed_redirect_16113100.hex",
+    "image_payload_sha256": "c4fc48888808e2b2527bdc92594d78a448480f42644f8e55ae3267316bceefa6",
+    "image_raw_sha256": "05dfc6308011405c6a9296a63d3492674e1fce6157692ee27391365c17c8dbfb",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_csr_fencei_plus_compressed_redirect_16113100",
+    "name": "dev_csr_fencei_plus_compressed_redirect_16113100",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 54
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "x3=0x4000; x8-x13 temporaries; x0 preserved",
+    "replicate_index": 1,
+    "role": "development",
+    "seed": 370225408,
+    "seed_hex": "16113100",
+    "source_file_sha256": "326eacf3838da6ae19186e420967f0077effeb50ab6cc417b161a500883d4ca8",
+    "source_path": "stage8_src/dev_csr_fencei_plus_compressed_redirect_16113100.s",
+    "source_sha256": "617d38e0acf759f9754c94f977d3fb3361faa5cc22f575fe246fe0b9a70eb9e4",
+    "template": "csr_fencei_plus_compressed_redirect",
+    "template_identity": "csr_fencei_plus_compressed_redirect"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 54,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16388,
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 1,
+    "family_role": "development_C_mixed_known_scenarios",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_csr_fencei_plus_compressed_redirect_16113200.hex",
+    "image_payload_sha256": "cdfd03e0d71c393ce8308f66d2f5db1d19ec8cb48fb28a6fc447a67ab21a1ef5",
+    "image_raw_sha256": "b973059f26e4562554b18ff88d3ea43956ac94003524c3388644e620248cd948",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_csr_fencei_plus_compressed_redirect_16113200",
+    "name": "dev_csr_fencei_plus_compressed_redirect_16113200",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 54
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "x3=0x4000; x8-x13 temporaries; x0 preserved",
+    "replicate_index": 2,
+    "role": "development",
+    "seed": 370225664,
+    "seed_hex": "16113200",
+    "source_file_sha256": "79a5ad09b2c5b1298f12a9131cceb1b59c9ced7eab30a50f1a420d1df91781de",
+    "source_path": "stage8_src/dev_csr_fencei_plus_compressed_redirect_16113200.s",
+    "source_sha256": "1fc90f52bb32a3349a85c3fac6af6135be303053ee01fe5a0978087b6db81eba",
+    "template": "csr_fencei_plus_compressed_redirect",
+    "template_identity": "csr_fencei_plus_compressed_redirect"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 54,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16388,
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 1,
+    "family_role": "development_C_mixed_known_scenarios",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_csr_fencei_plus_compressed_redirect_16113300.hex",
+    "image_payload_sha256": "5876f51ce41886cb619c298430e5c601976c0ff238a72dd79cb5e135d45f8c61",
+    "image_raw_sha256": "7951bdc7045365917d7dc3f774d0a06edc128a5481e2202da9bf2bd2277457b2",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_csr_fencei_plus_compressed_redirect_16113300",
+    "name": "dev_csr_fencei_plus_compressed_redirect_16113300",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 54
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "x3=0x4000; x8-x13 temporaries; x0 preserved",
+    "replicate_index": 3,
+    "role": "development",
+    "seed": 370225920,
+    "seed_hex": "16113300",
+    "source_file_sha256": "bc3f71a892d1d7a8cc8b78699fde5e332d220dfef2b3a7678ba1ec9cc7702c04",
+    "source_path": "stage8_src/dev_csr_fencei_plus_compressed_redirect_16113300.s",
+    "source_sha256": "7b87c425fe1fb4f3e3fa483bc4f29202f9a4aca1b8f5b769f02d5d439fa78074",
+    "template": "csr_fencei_plus_compressed_redirect",
+    "template_identity": "csr_fencei_plus_compressed_redirect"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 52,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16392,
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 2,
+    "family_role": "development_C_mixed_known_scenarios",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_atomic_divider_plus_store_load_16123100.hex",
+    "image_payload_sha256": "b6641b736224f8d62490f3d40ecdcd37026d8ae6e29349a710d92ee3880beee9",
+    "image_raw_sha256": "3c3ec0a90775f906f1dbe84d1763eff16cb8490f06fa35b6e24953f2e310b1b7",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_atomic_divider_plus_store_load_16123100",
+    "name": "dev_atomic_divider_plus_store_load_16123100",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 52
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "x2=0x4000; x3-x12 temporaries; x0 preserved",
+    "replicate_index": 1,
+    "role": "development",
+    "seed": 370290944,
+    "seed_hex": "16123100",
+    "source_file_sha256": "419d933a6b5ecf0c89aa5be5bfd0bc24d339824a240574cb1dec407d00e81b60",
+    "source_path": "stage8_src/dev_atomic_divider_plus_store_load_16123100.s",
+    "source_sha256": "56058bc70b29a71ab37ab510cbdeca557bdae728d0066c99ce37ab13a71e9139",
+    "template": "atomic_divider_plus_store_load",
+    "template_identity": "atomic_divider_plus_store_load"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 52,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16392,
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 2,
+    "family_role": "development_C_mixed_known_scenarios",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_atomic_divider_plus_store_load_16123200.hex",
+    "image_payload_sha256": "01e9c2053740ba9761097873b5de7c1468ff9dc84fec244e2af5fd716e9ee251",
+    "image_raw_sha256": "141dc5474109f9446cd3795bf0720134acc63f8658baabd101480de14a2bbc59",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_atomic_divider_plus_store_load_16123200",
+    "name": "dev_atomic_divider_plus_store_load_16123200",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 52
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "x2=0x4000; x3-x12 temporaries; x0 preserved",
+    "replicate_index": 2,
+    "role": "development",
+    "seed": 370291200,
+    "seed_hex": "16123200",
+    "source_file_sha256": "06dc5f874e15e6809986ee4cdb8cd47e9c809e753c5f2b9405ad2f6a7100a703",
+    "source_path": "stage8_src/dev_atomic_divider_plus_store_load_16123200.s",
+    "source_sha256": "1e6a82ba7845420109a2cd262484fba2e6a7f111ddab67c38da5a68d25e5d44c",
+    "template": "atomic_divider_plus_store_load",
+    "template_identity": "atomic_divider_plus_store_load"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 52,
+        "start": 0
+      },
+      {
+        "end_exclusive": 388,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "read",
+          "write"
+        ],
+        "end_exclusive": 16392,
+        "start": 16384
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 2,
+    "family_role": "development_C_mixed_known_scenarios",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_atomic_divider_plus_store_load_16123300.hex",
+    "image_payload_sha256": "4f57cb4ec58c8fc18feafa39ee1c007b40625636ff55a7201c71c5c99e4ced74",
+    "image_raw_sha256": "e4858f4e6b82c54b7761b4bc14f513f59a0d9fcbc09344d83955b0587aebc9d5",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_atomic_divider_plus_store_load_16123300",
+    "name": "dev_atomic_divider_plus_store_load_16123300",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 52
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 388
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "x2=0x4000; x3-x12 temporaries; x0 preserved",
+    "replicate_index": 3,
+    "role": "development",
+    "seed": 370291456,
+    "seed_hex": "16123300",
+    "source_file_sha256": "613e92936807b642a419becb9136755e7afbbd566e0bb44823b5852c186ac769",
+    "source_path": "stage8_src/dev_atomic_divider_plus_store_load_16123300.s",
+    "source_sha256": "289d506cb08cd4b31dad06e7a53ffdc791c3312798bdd22ae618cc9e6c009325",
+    "template": "atomic_divider_plus_store_load",
+    "template_identity": "atomic_divider_plus_store_load"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 36,
+        "start": 0
+      },
+      {
+        "end_exclusive": 400,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "faulting_read"
+        ],
+        "end_exclusive": 16389,
+        "start": 16385
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 3,
+    "family_role": "development_C_mixed_known_scenarios",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_fault_restart_plus_control_redirect_16133100.hex",
+    "image_payload_sha256": "6c297b9fc60c3423c117396767fa814000297207cc793938f86cd05fc7d3f504",
+    "image_raw_sha256": "7d674b787c1c0f8b7c65a026ae8e5624b97d7a7a1b5bae6dc3537a4988c473ab",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_fault_restart_plus_control_redirect_16133100",
+    "name": "dev_fault_restart_plus_control_redirect_16133100",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 36
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 400
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "x2=0x4000; x1,x4-x7,x20 temporaries; x0 preserved",
+    "replicate_index": 1,
+    "role": "development",
+    "seed": 370356480,
+    "seed_hex": "16133100",
+    "source_file_sha256": "16e7ad331e2ac88c32e0f82682bc48ebe384211521921e091f85d533fc756a48",
+    "source_path": "stage8_src/dev_fault_restart_plus_control_redirect_16133100.s",
+    "source_sha256": "cec0fbbda1598b21a62a330f952aa5ad7719f540edf9e4267df978c9d25354a0",
+    "template": "fault_restart_plus_control_redirect",
+    "template_identity": "fault_restart_plus_control_redirect"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 36,
+        "start": 0
+      },
+      {
+        "end_exclusive": 400,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "faulting_read"
+        ],
+        "end_exclusive": 16389,
+        "start": 16385
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 3,
+    "family_role": "development_C_mixed_known_scenarios",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_fault_restart_plus_control_redirect_16133200.hex",
+    "image_payload_sha256": "12311ba24a496b9a1da5bf9b8e1ccfc9afcd3459fdbe68652fd8d607ee071de4",
+    "image_raw_sha256": "ee1a3a970d2424112bcd8da00b9ca19a1326df8cb53085a25c479613c7b4246e",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_fault_restart_plus_control_redirect_16133200",
+    "name": "dev_fault_restart_plus_control_redirect_16133200",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 36
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 400
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "x2=0x4000; x1,x4-x7,x20 temporaries; x0 preserved",
+    "replicate_index": 2,
+    "role": "development",
+    "seed": 370356736,
+    "seed_hex": "16133200",
+    "source_file_sha256": "9105eb01461b42faedd3a4c296d6f3380c069bae9f616035997e32de41bd6625",
+    "source_path": "stage8_src/dev_fault_restart_plus_control_redirect_16133200.s",
+    "source_sha256": "2a03d9cf687c45e5d91cd96863b063abf8b25efcd0d25293c229711830f00895",
+    "template": "fault_restart_plus_control_redirect",
+    "template_identity": "fault_restart_plus_control_redirect"
+  },
+  {
+    "code_regions": [
+      {
+        "end_exclusive": 36,
+        "start": 0
+      },
+      {
+        "end_exclusive": 400,
+        "start": 384
+      },
+      {
+        "end_exclusive": 532,
+        "start": 512
+      }
+    ],
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "data_regions": [
+      {
+        "access": [
+          "faulting_read"
+        ],
+        "end_exclusive": 16389,
+        "start": 16385
+      },
+      {
+        "access": [
+          "write"
+        ],
+        "end_exclusive": 65536,
+        "source": "completion mailbox",
+        "start": 65532
+      }
+    ],
+    "direct_handler_entry_points": [
+      384
+    ],
+    "entry_address": 0,
+    "family_index": 3,
+    "family_role": "development_C_mixed_known_scenarios",
+    "generator": "Stage16_6B development_corpus.py",
+    "generator_source_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "image_path": "stage8_hex/dev_fault_restart_plus_control_redirect_16133300.hex",
+    "image_payload_sha256": "f9a90921efcb6c605aebf14ef0b6953f55907eecc372a54954c8cd5e37120959",
+    "image_raw_sha256": "277bc649edcb48c57cbafb0ca00dfed4544ba1e17328aa802a61b3f292e49fec",
+    "interrupt_schedule": [],
+    "logical_id": "stage16_dev:dev_fault_restart_plus_control_redirect_16133300",
+    "name": "dev_fault_restart_plus_control_redirect_16133300",
+    "padding_regions": [
+      {
+        "end_exclusive": 384,
+        "kind": "org_gap",
+        "start": 36
+      },
+      {
+        "end_exclusive": 512,
+        "kind": "org_gap",
+        "start": 400
+      }
+    ],
+    "predictor_input": false,
+    "recipe": "x2=0x4000; x1,x4-x7,x20 temporaries; x0 preserved",
+    "replicate_index": 3,
+    "role": "development",
+    "seed": 370356992,
+    "seed_hex": "16133300",
+    "source_file_sha256": "c93750a4978e2a4399efe54b20a44ad8addc47e851ac6b10229cda62d6170e7a",
+    "source_path": "stage8_src/dev_fault_restart_plus_control_redirect_16133300.s",
+    "source_sha256": "a899c45aeb58c317d294b95799f28fcb712a0200fad70fef65a8f1790b189aae",
+    "template": "fault_restart_plus_control_redirect",
+    "template_identity": "fault_restart_plus_control_redirect"
+  }
+]

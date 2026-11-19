@@ -1,0 +1,34 @@
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/AMDDesignTools/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe -debug off tb_rv_core_stage7 -s golden 
+Multi-threading is on. Using 14 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3645] port 'halt_raw_insn' remains unconnected for this instance [C:/RISC-V-ML-Test-Selection/verification/environment/tb_rv_core.sv:41]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package work.rv32_pkg
+Compiling module work.rv_s8_observe_if_default
+Compiling module work.rv32c_decompressor
+Compiling module work.rv_decoder(ENABLE_A=1'b1,ENABLE_...
+Compiling module work.rv_imm_gen
+Compiling module work.rv_control
+Compiling module work.rv_machine_state(ENABLE_A=1'b1,E...
+Compiling module work.rv_regfile
+Compiling module work.rv_alu
+Compiling module work.rv_md_comb
+Compiling module work.rv_a_unit
+Compiling module work.rv_branch_cmp
+Compiling module work.rv_lsu
+Compiling module work.rv_core_single(ENABLE_C=1'b1,ENA...
+Compiling module work.tb_rv_core(ENABLE_A=1'b1,ENABLE_...
+WARNING: [XSIM 43-3373] "C:/RISC-V-ML-Test-Selection/verification/environment/tb_rv_core.sv" Line 248. System function $value$plusargs is used as system task. This system function should have a LHS e.g. x=$value$plusargs().
+WARNING: [XSIM 43-3373] "C:/RISC-V-ML-Test-Selection/verification/environment/tb_rv_core.sv" Line 249. System function $value$plusargs is used as system task. This system function should have a LHS e.g. x=$value$plusargs().
+WARNING: [XSIM 43-3373] "C:/RISC-V-ML-Test-Selection/verification/environment/tb_rv_core.sv" Line 250. System function $value$plusargs is used as system task. This system function should have a LHS e.g. x=$value$plusargs().
+WARNING: [XSIM 43-3373] "C:/RISC-V-ML-Test-Selection/verification/environment/tb_rv_core.sv" Line 251. System function $value$plusargs is used as system task. This system function should have a LHS e.g. x=$value$plusargs().
+WARNING: [XSIM 43-3373] "C:/RISC-V-ML-Test-Selection/verification/environment/tb_rv_core.sv" Line 252. System function $value$plusargs is used as system task. This system function should have a LHS e.g. x=$value$plusargs().
+Compiling module work.tb_rv_core_stage7
+Built simulation snapshot golden

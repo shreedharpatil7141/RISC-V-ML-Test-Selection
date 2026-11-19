@@ -1,0 +1,293 @@
+{
+  "status": "PASS_SAVED_RESULTS_ONLY",
+  "comparison_schema": "stage16.4-paired-recovered-coverage-comparison-v1",
+  "control_recovery_schema": "control recovery_manifest status contract (no schema_id field)",
+  "enriched_recovery_schema": "stage16.4-enriched-coverage-recovery-v1",
+  "control_recovery_manifest_sha256": "a6ff0491a2bc495aed75fdd1b2e4ab1ec669796e4524cece547e7226e4903d17",
+  "control_recovery_provenance_sha256": "92afb706ce546c5bf637d42dab98cac11a75b0e07a6e701a133b31bd1bde7e96",
+  "control_feature_manifest_sha256": "1152afdee9a7f053e3422c45c483a5b09cb15aff369644285a58cf1e1db29a10",
+  "enriched_recovery_manifest_sha256": "e82ef42b5bbbd8a26cb9d0327eb4ba1cd384dac8692d966de959d3f1b6d4a2ee",
+  "enriched_recovery_provenance_sha256": "a84df7efb07b6d617e455189fcb10d478ad1848a0b89ce3051b74d7bfcbe250a",
+  "enriched_continuation_manifest_sha256": "050bf3ce6e1a31058e48d3f03fad963e3bc232e49b6b5aa338b6c8bcded4551b",
+  "enriched_feature_manifest_sha256": "f3dabb25227b0ceb99b2d71291b3932cb78637618cad75b84e6b6923ed008915",
+  "control_original_producer_source_contract_sha256": "34ee390e98b01d14a28d5bfbaf0b3c4e21a9bed5abccc15ad10db0cc792c09fa",
+  "control_recovery_tool_source_contract_sha256": "a3c75fd205dca39abd05e874644fe4968a401e14720224cc859fc6b88cdb9834",
+  "enriched_original_producer_source_contract_sha256": "bb8a317f834138f61ca1a97380c79d2479b6764969d89b2562c7efa9cee248a9",
+  "enriched_recovery_tool_source_contract_sha256": "490465617bb5e76e9017ac7584783ceceba4a00593cdb42aaa2a33647597fdb6",
+  "comparison_tool_path": "s16_4_compare_saved_recoveries.py",
+  "comparison_tool_sha256": "b60d27780b59e76affb04994934f8a48f94d9fa77b66897c3f73591cc3adaa85",
+  "protocol_sha256": "b26cd6a55791bef04a43e83f44f9c1b55ed9b6783dc8eda79f1d0b034d3003b5",
+  "input_contract_sha256": "89938e5ec91e9d37d768c806b8ac5c09212ac62b494d900e0207333ae7d38d3e",
+  "logical_identity_count": 196,
+  "matched_oof_evaluation_keys": 619360,
+  "matched_eligible_evaluation_keys": 391430,
+  "feature_names": {
+    "control": [
+      "program_bytes",
+      "unique_byte_values"
+    ],
+    "enriched": [
+      "program_bytes",
+      "unique_byte_values",
+      "program_zero_byte_ratio",
+      "decoded_instruction_count",
+      "decoded_instruction_bytes",
+      "raw_16bit_instruction_ratio",
+      "raw_32bit_instruction_ratio",
+      "compressed_instruction_ratio",
+      "integer_instruction_count",
+      "m_extension_ratio",
+      "mul_count",
+      "divrem_count",
+      "lr_count",
+      "sc_count",
+      "amo_count",
+      "csr_register_source_count",
+      "csr_immediate_source_count",
+      "fencei_count",
+      "branch_count",
+      "direct_jump_count",
+      "direct_jump_ratio",
+      "indirect_jump_count",
+      "indirect_jump_ratio",
+      "load_count",
+      "load_ratio",
+      "store_count",
+      "store_ratio",
+      "atomic_ratio",
+      "csr_ratio",
+      "branch_ratio",
+      "raw_dependency_pairs_window8",
+      "raw_dependency_pairs_per_instruction",
+      "dependency_chain_max_instructions",
+      "dependency_chain_mean_instructions",
+      "load_to_consumer_dependency_pairs",
+      "m_result_to_consumer_dependency_pairs",
+      "distinct_nonzero_source_registers",
+      "distinct_nonzero_destination_registers",
+      "source_register_references",
+      "x0_source_references",
+      "destination_register_writes",
+      "x0_destination_writes",
+      "direct_control_edges",
+      "control_flow_edge_count",
+      "backward_control_edges",
+      "basic_block_count",
+      "cyclic_scc_count",
+      "largest_cyclic_scc_instructions",
+      "semantic_arithmetic_ratio",
+      "semantic_shift_ratio",
+      "semantic_logic_ratio",
+      "semantic_compare_ratio",
+      "semantic_upper_ratio",
+      "immediate_count",
+      "immediate_negative_ratio",
+      "immediate_zero_ratio",
+      "immediate_abs_mean_normalized",
+      "immediate_abs_lt16_ratio",
+      "immediate_abs_16_255_ratio",
+      "immediate_abs_ge256_ratio",
+      "immediate_even_ratio",
+      "immediate_aligned4_ratio",
+      "immediate_aligned16_ratio",
+      "transition_alu_branch_ratio",
+      "transition_load_alu_ratio",
+      "transition_alu_store_ratio",
+      "transition_csr_csr_ratio",
+      "transition_atomic_alu_ratio",
+      "transition_m_branch_ratio",
+      "transition_branch_branch_ratio",
+      "transition_compressed_to_compressed_ratio"
+    ]
+  },
+  "model_grid": {
+    "coverage_families": [
+      "smoothed_prevalence_constant",
+      "regularized_logistic",
+      "shallow_decision_tree",
+      "small_random_forest"
+    ],
+    "logistic_lambda": [
+      0.001,
+      0.01,
+      0.1
+    ],
+    "tree_max_splits": [
+      4,
+      8
+    ],
+    "forest_trees": 10,
+    "forest_min_leaf": [
+      3,
+      5
+    ],
+    "seed_set": [
+      16101,
+      16102,
+      16103
+    ],
+    "constant_seed": 16101,
+    "calibration_method": "frozen s16_4_fit_calibration",
+    "threshold_method": "frozen s16_4_threshold",
+    "inner_validation_fraction": 0.2,
+    "minimum_fallback_support": 10
+  },
+  "seeds": [
+    16101,
+    16102,
+    16103
+  ],
+  "control_saved_model_validation": {
+    "status": "PASS",
+    "prediction_rows": 619360,
+    "evaluation_rows": 619360,
+    "coverage_replay_models": 2770,
+    "historical_validation_test_target_values_opened": false,
+    "cycle_artifacts_changed": false
+  },
+  "enriched_saved_model_validation": {
+    "status": "PASS",
+    "coverage_replay_models": 2770,
+    "evidence_source": "owner-confirmed result in comparison request; prior successful no-fit finalizer validated the saved feature artifacts",
+    "replay_repeated": false,
+    "bound_feature_manifest_sha256": "f3dabb25227b0ceb99b2d71291b3932cb78637618cad75b84e6b6923ed008915"
+  },
+  "tree_successful_candidate_fits_control": 1448,
+  "tree_successful_candidate_fits_enriched": 1448,
+  "coverage_family_dispatch_failures": 0,
+  "cycle_comparison_reused_byte_for_byte": true,
+  "cycle_comparison_source": "reports/stage16_4_screening_comparisons/run_20261117T_saved_fold_schema_compare/cycle_feature_comparison.csv",
+  "cycle_comparison_source_sha256": "45f3873c6ab897b72b0c9989defcb3d03bad2f4e193f05c29ab760facd1693c5",
+  "previous_cycle_comparison_manifest_sha256": "79e3537601327eefc002c9c830d190bdfdc0c84f2a26777eecb15170b080758d",
+  "original_cycle_artifact_references": [
+    {
+      "feature_set": "frozen_original",
+      "run_dir": "reports/stage16_4_screening_recovered/run_20261116T_prediction_contract_fix_control_recovered",
+      "run_id": "stage16_4_20261116T011242",
+      "run_manifest_sha256": "720a9d1146eb4313945a3755a226c2c5992cb9c712cc31a551a289521242f8c7",
+      "recovery_provenance_sha256": "1c2c116384dde33d5395ed75c69bd56d4dd0dd422de091d8e0b12659af46fcec",
+      "cycle_files": [
+        {
+          "path": "reports/stage16_4_screening_recovered/run_20261116T_prediction_contract_fix_control_recovered/cycle_metrics.csv",
+          "sha256": "596cbbc768735ca554ad5f6ddb462f5781d172d2b4c05e594f4f4dcfae3f8002",
+          "bytes": 2117
+        },
+        {
+          "path": "reports/stage16_4_screening_recovered/run_20261116T_prediction_contract_fix_control_recovered/cycle_oof_predictions.csv",
+          "sha256": "325f49e8c68b42f6501af00cfc15a64bde094e179df60286e96b4a82144229ba",
+          "bytes": 231313
+        },
+        {
+          "path": "reports/stage16_4_screening_recovered/run_20261116T_prediction_contract_fix_control_recovered/cycle_oof_evaluation.csv",
+          "sha256": "6bf3cd8d5719c792bb409352491087eab93b2bbfad5108073b40f41041fe2bbf",
+          "bytes": 250101
+        },
+        {
+          "path": "reports/stage16_4_screening_recovered/run_20261116T_prediction_contract_fix_control_recovered/cycle_calibration_folds.csv",
+          "sha256": "0a4b3fb0edd570e22079c3f5be5d50984054a0997f3280eaa1d5a547407fd30f",
+          "bytes": 87144
+        }
+      ],
+      "cycle_source_hashes": [
+        {
+          "path": "scripts/machine_learning/stage16_4/s16_4_cycle_oof_residuals.m",
+          "sha256": "d225ac2c9af67dd5c65600384da6506e235197e550f5fc1afa7161c1f599b5ca"
+        },
+        {
+          "path": "scripts/machine_learning/stage16_4/s16_4_fit_cycle.m",
+          "sha256": "a0b39ff4f251df80176842d6744e2f129cb0df5565cff40f46bf6bf4b24f497f"
+        },
+        {
+          "path": "scripts/machine_learning/stage16_4/s16_4_predict_cycle.m",
+          "sha256": "a4793c85eb539efff366efcfd020df936a49878f2cdee39d422ed7adab4b054a"
+        },
+        {
+          "path": "scripts/machine_learning/stage16_4/s16_4_preprocess_apply.m",
+          "sha256": "dd788d7b94a6fe44bba3ad887f5556b1cf902f595a203bd2ad97b5efabd27f3c"
+        },
+        {
+          "path": "scripts/machine_learning/stage16_4/s16_4_preprocess_fit.m",
+          "sha256": "7de135f58b4d3ae0327940f76625c83c931f1fd805b6885956192a156aff9a02"
+        },
+        {
+          "path": "scripts/machine_learning/stage16_4/s16_4_screen.m",
+          "sha256": "16f31c3da8d3dc481faf65a914e0c1b07a0da256e6f7679b6117f390a45ca8a9"
+        },
+        {
+          "path": "scripts/machine_learning/stage16_4/s16_4_tune_cycle.m",
+          "sha256": "0b9ce5d757e00bb04e8c999b4e2fa4b3b87e56e0150c2978068d28aea657f420"
+        }
+      ]
+    },
+    {
+      "feature_set": "enriched_v1_4",
+      "run_dir": "reports/stage16_4_screening/run_20261116T_enriched_only",
+      "run_id": "stage16_4_20261116T164715",
+      "run_manifest_sha256": "aa1a778d2c44d1af143032d06025e616bca21efd9da03dbfaa93472aee7908e7",
+      "recovery_provenance_sha256": "",
+      "cycle_files": [
+        {
+          "path": "reports/stage16_4_screening/run_20261116T_enriched_only/cycle_metrics.csv",
+          "sha256": "25a114037f1410bfab97c9e14333cc29c7a1c8a289d596a389bf810ee8e83c35",
+          "bytes": 2125
+        },
+        {
+          "path": "reports/stage16_4_screening/run_20261116T_enriched_only/cycle_oof_predictions.csv",
+          "sha256": "0930b4427b8ab2f0a01f86be5d35cdf1a3b414952e9418d332a508d5b296014f",
+          "bytes": 231179
+        },
+        {
+          "path": "reports/stage16_4_screening/run_20261116T_enriched_only/cycle_oof_evaluation.csv",
+          "sha256": "bb1abc55888dddf1c13d2c4a4cfcb7f800e9c6af5c067dfae5d98049e73607fc",
+          "bytes": 249967
+        },
+        {
+          "path": "reports/stage16_4_screening/run_20261116T_enriched_only/cycle_calibration_folds.csv",
+          "sha256": "0a4b3fb0edd570e22079c3f5be5d50984054a0997f3280eaa1d5a547407fd30f",
+          "bytes": 87144
+        }
+      ],
+      "cycle_source_hashes": [
+        {
+          "path": "scripts/machine_learning/stage16_4/s16_4_cycle_oof_residuals.m",
+          "sha256": "d225ac2c9af67dd5c65600384da6506e235197e550f5fc1afa7161c1f599b5ca"
+        },
+        {
+          "path": "scripts/machine_learning/stage16_4/s16_4_fit_cycle.m",
+          "sha256": "a0b39ff4f251df80176842d6744e2f129cb0df5565cff40f46bf6bf4b24f497f"
+        },
+        {
+          "path": "scripts/machine_learning/stage16_4/s16_4_predict_cycle.m",
+          "sha256": "a4793c85eb539efff366efcfd020df936a49878f2cdee39d422ed7adab4b054a"
+        },
+        {
+          "path": "scripts/machine_learning/stage16_4/s16_4_preprocess_apply.m",
+          "sha256": "dd788d7b94a6fe44bba3ad887f5556b1cf902f595a203bd2ad97b5efabd27f3c"
+        },
+        {
+          "path": "scripts/machine_learning/stage16_4/s16_4_preprocess_fit.m",
+          "sha256": "7de135f58b4d3ae0327940f76625c83c931f1fd805b6885956192a156aff9a02"
+        },
+        {
+          "path": "scripts/machine_learning/stage16_4/s16_4_screen.m",
+          "sha256": "f8e28fe1143f67ac40cd0b341523780f9005be840bd95859a588ad8400840444"
+        },
+        {
+          "path": "scripts/machine_learning/stage16_4/s16_4_tune_cycle.m",
+          "sha256": "0b9ce5d757e00bb04e8c999b4e2fa4b3b87e56e0150c2978068d28aea657f420"
+        }
+      ]
+    }
+  ],
+  "cycle_interval_nominal_level": 0.9,
+  "cycle_prediction_caveat": "historical development results; no prospective guarantee",
+  "historical_validation_test_targets_opened": false,
+  "training_or_replay_performed_by_comparison": false,
+  "comparison_output_hashes": {
+    "coverage_common_bin_macro.csv": "52310efa6df4005021f338275157cfff419af46deabdb961d1e07c5795d2c29a",
+    "coverage_fold_metrics.csv": "0db906da29c61ce93f10825632a439c725e5e74173a4c6447672444343f7684f",
+    "coverage_macro_comparison.csv": "9488a93394d6cbbc88ff5be16d3a05b7311f5262cc08cfef1c2a5279721173e6",
+    "coverage_selection_and_failures.csv": "ac8c9510bef63c4b9ec60967582ef26529478160e735f89941444530aacebcab",
+    "cycle_feature_comparison.csv": "45f3873c6ab897b72b0c9989defcb3d03bad2f4e193f05c29ab760facd1693c5"
+  }
+}

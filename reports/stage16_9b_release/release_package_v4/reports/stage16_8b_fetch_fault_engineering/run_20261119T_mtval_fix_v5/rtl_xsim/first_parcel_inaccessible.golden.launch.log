@@ -1,0 +1,18 @@
+
+****** xsim v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Thu Nov 19 09:57:54 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/golden/xsim_script.tcl
+# xsim {golden} -testplusarg HEX=C:/RISC-V-ML-Test-Selection/reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/images/first_parcel_inaccessible.hex -testplusarg TRACE=C:/RISC-V-ML-Test-Selection/reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_xsim/first_parcel_inaccessible.golden.trace -testplusarg TRAP=C:/RISC-V-ML-Test-Selection/reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_xsim/first_parcel_inaccessible.golden.trap.tsv -testplusarg EXPECT_CAUSE=0 -testplusarg CHECK_GP=0 -testplusarg MCOV=C:/RISC-V-ML-Test-Selection/reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/rtl_xsim/first_parcel_inaccessible.golden.mcov -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+ATOMIC_STATS commits=0 writes=0
+TEST_RESULT: PASS hex=C:/RISC-V-ML-Test-Selection/reports/stage16_8b_fetch_fault_engineering/run_20261119T_mtval_fix_v5/images/first_parcel_inaccessible.hex cause=0 expect=0 gp=0x0 instret=16 cycles=17 oob=0        
+$finish called at time : 200 ns : File "C:/RISC-V-ML-Test-Selection/verification/environment/tb_rv_core.sv" Line 322
+exit
+INFO: [Common 17-206] Exiting xsim at Thu Nov 19 09:57:56 2026...

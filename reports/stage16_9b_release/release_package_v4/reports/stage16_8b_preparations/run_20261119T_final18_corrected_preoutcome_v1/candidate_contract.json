@@ -1,0 +1,4366 @@
+{
+  "applicability": [
+    {
+      "bin_id": "ARCH.OP.LUI",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.AUIPC",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.JAL",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.JALR",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.BEQ",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.BNE",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.BLT",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.BGE",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.BLTU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.BGEU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.LB",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.LH",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.LW",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.LBU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.LHU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.SB",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.SH",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.SW",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.ADDI",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.SLTI",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.SLTIU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.XORI",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.ORI",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.ANDI",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.SLLI",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.SRLI",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.SRAI",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.ADD",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.SUB",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.SLL",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.SLT",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.SLTU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.XOR",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.SRL",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.SRA",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.OR",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.AND",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.FENCE",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.FENCEI",
+      "configurations": [
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.ECALL",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.EBREAK",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.CSRRW",
+      "configurations": [
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.CSRRS",
+      "configurations": [
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.CSRRC",
+      "configurations": [
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.CSRRWI",
+      "configurations": [
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.CSRRSI",
+      "configurations": [
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.CSRRCI",
+      "configurations": [
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.MRET",
+      "configurations": [
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.MUL",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.MULH",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.MULHSU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.MULHU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.DIV",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.DIVU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.REM",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.REMU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.LR.W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.SC.W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.AMOSWAP.W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.AMOADD.W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.AMOXOR.W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.AMOAND.W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.AMOOR.W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.AMOMIN.W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.AMOMAX.W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.AMOMINU.W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.OP.AMOMAXU.W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.EXT.I",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.EXT.M",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.EXT.C",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.EXT.A",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.EXT.Z",
+      "configurations": [
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.EXT.PRIV",
+      "configurations": [
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.FORMAT.COMPRESSED",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.FORMAT.WORD32",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.Z.CSR_ACCESS",
+      "configurations": [
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.Z.CSR_WRITE",
+      "configurations": [
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.Z.FENCEI",
+      "configurations": [
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.Z.CSR_ILLEGAL_FAULT",
+      "configurations": [
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.A.ATOMIC",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.A.AMOADD_W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.A.AMOAND_W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.A.AMOMAX_W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.A.AMOMAXU_W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.A.AMOMIN_W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.A.AMOMINU_W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.A.AMOOR_W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.A.AMOSWAP_W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.A.AMOXOR_W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.A.LR_W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "ARCH.A.SC_W",
+      "configurations": [
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.ATTEMPTED",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.RETIRED",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.FAULTING",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.SQUASHED",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.ATTEMPTED",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.RETIRED",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.FAULTING",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.SQUASH.REDIRECT",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.SQUASH.FAULT",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.ADDI4SPN",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.LW",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.SW",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.NOP",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.ADDI",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.JAL",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.LI",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.ADDI16SP",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.LUI",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.SRLI",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.SRAI",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.ANDI",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.SUB",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.XOR",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.OR",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.AND",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.J",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.BEQZ",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.BNEZ",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.SLLI",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.LWSP",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.JR",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.MV",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.EBREAK",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.JALR",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.ADD",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.FAMILY.SWSP",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.HINT.RETIRED",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.C.NOP.RETIRED",
+      "configurations": [
+        "rv32imc",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.DIV.HALFWORD",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.DIV.METADATA_HOLD_CYCLES",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.SQUASH.REDIRECT",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.SQUASH.FAULT",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.HAZARD.DIV_HOLD",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.ISSUE.MUL",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.COMPLETE.MUL",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.RETIRE.MUL",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.ISSUE.MULH",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.COMPLETE.MULH",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.RETIRE.MULH",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.ISSUE.MULHSU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.COMPLETE.MULHSU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.RETIRE.MULHSU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.ISSUE.MULHU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.COMPLETE.MULHU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.RETIRE.MULHU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.ISSUE.DIV",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.COMPLETE.DIV",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.RETIRE.DIV",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.ISSUE.DIVU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.COMPLETE.DIVU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.RETIRE.DIVU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.ISSUE.REM",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.COMPLETE.REM",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.RETIRE.REM",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.ISSUE.REMU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.COMPLETE.REMU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.RETIRE.REMU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.DIV.ISSUE",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.DIV.COMPLETE",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.DIV.RETIRE",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.DIV.ABORT",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.DIV.RESTART",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.DIV.CONSECUTIVE",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.LOAD_USE.RS1",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.LOAD_USE.RS2",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.FAULT.DIV_START_SUPPRESSED",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.SQUASH.REDIRECT",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.SQUASH.FAULT",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.DIV.WRONG_PATH_SUPPRESSED",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.FWD.RS1.EXMEM",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.FWD.RS1.MEMWB",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.FWD.RS2.EXMEM",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PIPE.M.FWD.RS2.MEMWB",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "A.OP.MUL",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.ISSUE.MUL",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.COMPLETE.MUL",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.RETIRE.MUL",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.OP.MULH",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.ISSUE.MULH",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.COMPLETE.MULH",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.RETIRE.MULH",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.OP.MULHSU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.ISSUE.MULHSU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.COMPLETE.MULHSU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.RETIRE.MULHSU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.OP.MULHU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.ISSUE.MULHU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.COMPLETE.MULHU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.RETIRE.MULHU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.OP.DIV",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.ISSUE.DIV",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.COMPLETE.DIV",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.RETIRE.DIV",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.OP.DIVU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.ISSUE.DIVU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.COMPLETE.DIVU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.RETIRE.DIVU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.OP.REM",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.ISSUE.REM",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.COMPLETE.REM",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.RETIRE.REM",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.OP.REMU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.ISSUE.REMU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.COMPLETE.REMU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.RETIRE.REMU",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RS1.SIGN.NEG",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RS1.SIGN.NONNEG",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RS1.CLASS.ZERO",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RS1.CLASS.POS_ONE",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RS1.CLASS.NEG_ONE",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RS1.CLASS.SMIN",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RS1.CLASS.SMAX",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RS1.CLASS.OTHER",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RS1.CLASS.UMAX",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RS2.SIGN.NEG",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RS2.SIGN.NONNEG",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RS2.CLASS.ZERO",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RS2.CLASS.POS_ONE",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RS2.CLASS.NEG_ONE",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RS2.CLASS.SMIN",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RS2.CLASS.SMAX",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RS2.CLASS.OTHER",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RS2.CLASS.UMAX",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.ALIAS.RD_EQ_RS1",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.ALIAS.RD_EQ_RS2",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.RD.X0",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.CORNER.DIV_ZERO_QUOT",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.CORNER.DIV_ZERO_REM",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.CORNER.SIGNED_OVERFLOW_QUOT",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.CORNER.SIGNED_OVERFLOW_REM",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.CORNER.QUOT_ZERO",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.CORNER.QUOT_ONE",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.CORNER.QUOT_NEGATIVE",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.CORNER.REM_ZERO",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "A.CORNER.REM_NEGATIVE",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.SQUASH.REDIRECT.M",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.SQUASH.FAULT.M",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.FAULT.DIV_START_SUPPRESSED",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.FWD.RS1.EXMEM",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.FWD.RS1.MEMWB",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.FWD.RS2.EXMEM",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.FWD.RS2.MEMWB",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.LOAD_USE.RS1",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.LOAD_USE.RS2",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.DIV.CONSECUTIVE",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.DIV.WRONG_PATH_SUPPRESSED",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.RD.X0",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac"
+      ]
+    },
+    {
+      "bin_id": "P.PIPE_EVENT.00",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.PIPE_EVENT.01",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.PIPE_EVENT.02",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.PIPE_EVENT.03",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.PIPE_EVENT.04",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.PIPE_EVENT.05",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.PIPE_EVENT.06",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.PIPE_EVENT.07",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.PIPE_EVENT.08",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.PIPE_EVENT.09",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.PIPE_EVENT.10",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.PIPE_EVENT.11",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.PIPE_EVENT.12",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.PIPE_EVENT.13",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.PIPE_EVENT.14",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "P.PIPE_EVENT.15",
+      "configurations": [
+        "rv32im",
+        "rv32imc",
+        "rv32ima",
+        "rv32imac",
+        "rv32imac+zicsr+zifencei",
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PRIV.MACHINE_MODE",
+      "configurations": [
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PRIV.MRET",
+      "configurations": [
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PRIV.TRAP.CAUSE.1",
+      "configurations": [
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PRIV.TRAP.CAUSE.2",
+      "configurations": [
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PRIV.TRAP.CAUSE.3",
+      "configurations": [
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PRIV.TRAP.CAUSE.4",
+      "configurations": [
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PRIV.TRAP.CAUSE.5",
+      "configurations": [
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PRIV.TRAP.CAUSE.6",
+      "configurations": [
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PRIV.TRAP.CAUSE.7",
+      "configurations": [
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PRIV.TRAP.CAUSE.11",
+      "configurations": [
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PRIV.IRQ.CAUSE.3",
+      "configurations": [
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PRIV.IRQ.CAUSE.7",
+      "configurations": [
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    },
+    {
+      "bin_id": "PRIV.IRQ.CAUSE.11",
+      "configurations": [
+        "rv32imac+zicsr+zifencei+priv-m"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "feature_values": [
+        532.0,
+        42.0,
+        0.868421052631579,
+        22.0,
+        88.0,
+        0.0,
+        1.0,
+        0.0,
+        22.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        1.0,
+        2.0,
+        0.09090909090909091,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.09090909090909091,
+        0.0,
+        0.13636363636363635,
+        0.045454545454545456,
+        13.0,
+        0.5909090909090909,
+        3.0,
+        1.6363636363636365,
+        0.0,
+        0.0,
+        8.0,
+        9.0,
+        19.0,
+        6.0,
+        18.0,
+        4.0,
+        3.0,
+        22.0,
+        2.0,
+        6.0,
+        2.0,
+        4.0,
+        0.4090909090909091,
+        0.0,
+        0.0,
+        0.0,
+        0.18181818181818182,
+        17.0,
+        0.17647058823529413,
+        0.23529411764705882,
+        0.03829695722636055,
+        0.5294117647058824,
+        0.058823529411764705,
+        0.4117647058823529,
+        0.7647058823529411,
+        0.7058823529411765,
+        0.5294117647058824,
+        0.047619047619047616,
+        0.0,
+        0.047619047619047616,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logical_id": "stage16_final:loop_carried_forwarding:16104100"
+    },
+    {
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "feature_values": [
+        532.0,
+        42.0,
+        0.868421052631579,
+        22.0,
+        88.0,
+        0.0,
+        1.0,
+        0.0,
+        22.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        1.0,
+        2.0,
+        0.09090909090909091,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.09090909090909091,
+        0.0,
+        0.13636363636363635,
+        0.045454545454545456,
+        13.0,
+        0.5909090909090909,
+        3.0,
+        1.6363636363636365,
+        0.0,
+        0.0,
+        8.0,
+        9.0,
+        19.0,
+        6.0,
+        18.0,
+        4.0,
+        3.0,
+        22.0,
+        2.0,
+        6.0,
+        2.0,
+        4.0,
+        0.4090909090909091,
+        0.0,
+        0.0,
+        0.0,
+        0.18181818181818182,
+        17.0,
+        0.17647058823529413,
+        0.23529411764705882,
+        0.03829695881508729,
+        0.5294117647058824,
+        0.058823529411764705,
+        0.4117647058823529,
+        0.7647058823529411,
+        0.7058823529411765,
+        0.5294117647058824,
+        0.047619047619047616,
+        0.0,
+        0.047619047619047616,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logical_id": "stage16_final:loop_carried_forwarding:16104200"
+    },
+    {
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "feature_values": [
+        532.0,
+        40.0,
+        0.868421052631579,
+        22.0,
+        88.0,
+        0.0,
+        1.0,
+        0.0,
+        22.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        1.0,
+        2.0,
+        0.09090909090909091,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.09090909090909091,
+        0.0,
+        0.13636363636363635,
+        0.045454545454545456,
+        13.0,
+        0.5909090909090909,
+        3.0,
+        1.6363636363636365,
+        0.0,
+        0.0,
+        8.0,
+        9.0,
+        19.0,
+        6.0,
+        18.0,
+        4.0,
+        3.0,
+        22.0,
+        2.0,
+        6.0,
+        2.0,
+        4.0,
+        0.4090909090909091,
+        0.0,
+        0.0,
+        0.0,
+        0.18181818181818182,
+        17.0,
+        0.17647058823529413,
+        0.23529411764705882,
+        0.038296958541168886,
+        0.5294117647058824,
+        0.058823529411764705,
+        0.4117647058823529,
+        0.7647058823529411,
+        0.7058823529411765,
+        0.5294117647058824,
+        0.047619047619047616,
+        0.0,
+        0.047619047619047616,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logical_id": "stage16_final:loop_carried_forwarding:16104300"
+    },
+    {
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "feature_values": [
+        532.0,
+        34.0,
+        0.8853383458646616,
+        21.0,
+        80.0,
+        0.09523809523809523,
+        0.9047619047619048,
+        0.09523809523809523,
+        20.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        1.0,
+        3.0,
+        0.14285714285714285,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.047619047619047616,
+        0.0,
+        0.14285714285714285,
+        0.047619047619047616,
+        9.0,
+        0.42857142857142855,
+        3.0,
+        1.5238095238095237,
+        0.0,
+        0.0,
+        6.0,
+        9.0,
+        15.0,
+        6.0,
+        17.0,
+        5.0,
+        4.0,
+        20.0,
+        1.0,
+        7.0,
+        1.0,
+        1.0,
+        0.38095238095238093,
+        0.0,
+        0.0,
+        0.0,
+        0.14285714285714285,
+        16.0,
+        0.0625,
+        0.25,
+        0.04069004155462608,
+        0.5,
+        0.1875,
+        0.3125,
+        0.875,
+        0.8125,
+        0.5625,
+        0.05,
+        0.0,
+        0.05,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logical_id": "stage16_final:mixed_width_boundary_control:16114100"
+    },
+    {
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "feature_values": [
+        532.0,
+        36.0,
+        0.8834586466165414,
+        21.0,
+        80.0,
+        0.09523809523809523,
+        0.9047619047619048,
+        0.09523809523809523,
+        20.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        1.0,
+        3.0,
+        0.14285714285714285,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.047619047619047616,
+        0.0,
+        0.14285714285714285,
+        0.047619047619047616,
+        9.0,
+        0.42857142857142855,
+        3.0,
+        1.5238095238095237,
+        0.0,
+        0.0,
+        6.0,
+        9.0,
+        15.0,
+        6.0,
+        17.0,
+        5.0,
+        4.0,
+        20.0,
+        1.0,
+        7.0,
+        1.0,
+        1.0,
+        0.38095238095238093,
+        0.0,
+        0.0,
+        0.0,
+        0.14285714285714285,
+        16.0,
+        0.0625,
+        0.25,
+        0.040690040797926486,
+        0.5,
+        0.1875,
+        0.3125,
+        0.875,
+        0.75,
+        0.5,
+        0.05,
+        0.0,
+        0.05,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logical_id": "stage16_final:mixed_width_boundary_control:16114200"
+    },
+    {
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "feature_values": [
+        532.0,
+        34.0,
+        0.8853383458646616,
+        21.0,
+        80.0,
+        0.09523809523809523,
+        0.9047619047619048,
+        0.09523809523809523,
+        20.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        1.0,
+        3.0,
+        0.14285714285714285,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.047619047619047616,
+        0.0,
+        0.14285714285714285,
+        0.047619047619047616,
+        9.0,
+        0.42857142857142855,
+        3.0,
+        1.5238095238095237,
+        0.0,
+        0.0,
+        6.0,
+        9.0,
+        15.0,
+        6.0,
+        17.0,
+        5.0,
+        4.0,
+        20.0,
+        1.0,
+        7.0,
+        1.0,
+        1.0,
+        0.38095238095238093,
+        0.0,
+        0.0,
+        0.0,
+        0.14285714285714285,
+        16.0,
+        0.0625,
+        0.25,
+        0.04069003969198093,
+        0.5625,
+        0.125,
+        0.3125,
+        0.75,
+        0.6875,
+        0.5,
+        0.05,
+        0.0,
+        0.05,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logical_id": "stage16_final:mixed_width_boundary_control:16114300"
+    },
+    {
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "feature_values": [
+        532.0,
+        36.0,
+        0.8928571428571429,
+        17.0,
+        68.0,
+        0.0,
+        1.0,
+        0.0,
+        17.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.11764705882352941,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.058823529411764705,
+        0.0,
+        0.23529411764705882,
+        0.0,
+        7.0,
+        0.4117647058823529,
+        3.0,
+        1.4705882352941178,
+        0.0,
+        0.0,
+        5.0,
+        8.0,
+        12.0,
+        5.0,
+        15.0,
+        4.0,
+        2.0,
+        16.0,
+        1.0,
+        4.0,
+        1.0,
+        1.0,
+        0.35294117647058826,
+        0.0,
+        0.0,
+        0.0,
+        0.17647058823529413,
+        12.0,
+        0.08333333333333333,
+        0.16666666666666666,
+        0.05425337151003381,
+        0.3333333333333333,
+        0.25,
+        0.4166666666666667,
+        0.8333333333333334,
+        0.75,
+        0.4166666666666667,
+        0.0,
+        0.0,
+        0.0625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logical_id": "stage16_final:csr_readonly_suppression:16124100"
+    },
+    {
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "feature_values": [
+        532.0,
+        34.0,
+        0.8947368421052632,
+        17.0,
+        68.0,
+        0.0,
+        1.0,
+        0.0,
+        17.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.11764705882352941,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.058823529411764705,
+        0.0,
+        0.23529411764705882,
+        0.0,
+        7.0,
+        0.4117647058823529,
+        3.0,
+        1.4705882352941178,
+        0.0,
+        0.0,
+        5.0,
+        8.0,
+        12.0,
+        5.0,
+        15.0,
+        4.0,
+        2.0,
+        16.0,
+        1.0,
+        4.0,
+        1.0,
+        1.0,
+        0.35294117647058826,
+        0.0,
+        0.0,
+        0.0,
+        0.17647058823529413,
+        12.0,
+        0.08333333333333333,
+        0.16666666666666666,
+        0.05425337073393166,
+        0.3333333333333333,
+        0.25,
+        0.4166666666666667,
+        0.8333333333333334,
+        0.75,
+        0.5,
+        0.0,
+        0.0,
+        0.0625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logical_id": "stage16_final:csr_readonly_suppression:16124200"
+    },
+    {
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "feature_values": [
+        532.0,
+        35.0,
+        0.8928571428571429,
+        17.0,
+        68.0,
+        0.0,
+        1.0,
+        0.0,
+        17.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.11764705882352941,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.058823529411764705,
+        0.0,
+        0.23529411764705882,
+        0.0,
+        7.0,
+        0.4117647058823529,
+        3.0,
+        1.4705882352941178,
+        0.0,
+        0.0,
+        5.0,
+        8.0,
+        12.0,
+        5.0,
+        15.0,
+        4.0,
+        2.0,
+        16.0,
+        1.0,
+        4.0,
+        1.0,
+        1.0,
+        0.35294117647058826,
+        0.0,
+        0.0,
+        0.0,
+        0.17647058823529413,
+        12.0,
+        0.08333333333333333,
+        0.16666666666666666,
+        0.054253370772736766,
+        0.3333333333333333,
+        0.25,
+        0.4166666666666667,
+        0.75,
+        0.6666666666666666,
+        0.4166666666666667,
+        0.0,
+        0.0,
+        0.0625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logical_id": "stage16_final:csr_readonly_suppression:16124300"
+    },
+    {
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "feature_values": [
+        532.0,
+        39.0,
+        0.8665413533834586,
+        22.0,
+        88.0,
+        0.0,
+        1.0,
+        0.0,
+        20.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.09090909090909091,
+        0.0,
+        0.0,
+        1.0,
+        0.045454545454545456,
+        4.0,
+        0.18181818181818182,
+        0.09090909090909091,
+        0.13636363636363635,
+        0.0,
+        16.0,
+        0.7272727272727273,
+        5.0,
+        1.9090909090909092,
+        0.0,
+        0.0,
+        9.0,
+        11.0,
+        20.0,
+        4.0,
+        17.0,
+        4.0,
+        2.0,
+        21.0,
+        1.0,
+        4.0,
+        1.0,
+        1.0,
+        0.22727272727272727,
+        0.0,
+        0.0,
+        0.0,
+        0.18181818181818182,
+        16.0,
+        0.0625,
+        0.25,
+        0.040690516732865945,
+        0.5,
+        0.0625,
+        0.4375,
+        0.9375,
+        0.875,
+        0.5625,
+        0.0,
+        0.0,
+        0.09523809523809523,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logical_id": "stage16_final:atomic_reservation_interference:16134100"
+    },
+    {
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "feature_values": [
+        532.0,
+        39.0,
+        0.8665413533834586,
+        22.0,
+        88.0,
+        0.0,
+        1.0,
+        0.0,
+        20.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.09090909090909091,
+        0.0,
+        0.0,
+        1.0,
+        0.045454545454545456,
+        4.0,
+        0.18181818181818182,
+        0.09090909090909091,
+        0.13636363636363635,
+        0.0,
+        16.0,
+        0.7272727272727273,
+        5.0,
+        1.9090909090909092,
+        0.0,
+        0.0,
+        9.0,
+        11.0,
+        20.0,
+        4.0,
+        17.0,
+        4.0,
+        2.0,
+        21.0,
+        1.0,
+        4.0,
+        1.0,
+        1.0,
+        0.22727272727272727,
+        0.0,
+        0.0,
+        0.0,
+        0.18181818181818182,
+        16.0,
+        0.0625,
+        0.25,
+        0.040690516791073605,
+        0.5,
+        0.0625,
+        0.4375,
+        0.9375,
+        0.9375,
+        0.5625,
+        0.0,
+        0.0,
+        0.09523809523809523,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logical_id": "stage16_final:atomic_reservation_interference:16134200"
+    },
+    {
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "feature_values": [
+        532.0,
+        39.0,
+        0.8665413533834586,
+        22.0,
+        88.0,
+        0.0,
+        1.0,
+        0.0,
+        20.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.09090909090909091,
+        0.0,
+        0.0,
+        1.0,
+        0.045454545454545456,
+        4.0,
+        0.18181818181818182,
+        0.09090909090909091,
+        0.13636363636363635,
+        0.0,
+        16.0,
+        0.7272727272727273,
+        5.0,
+        1.9090909090909092,
+        0.0,
+        0.0,
+        9.0,
+        11.0,
+        20.0,
+        4.0,
+        17.0,
+        4.0,
+        2.0,
+        21.0,
+        1.0,
+        4.0,
+        1.0,
+        1.0,
+        0.22727272727272727,
+        0.0,
+        0.0,
+        0.0,
+        0.18181818181818182,
+        16.0,
+        0.0625,
+        0.25,
+        0.04069051853730343,
+        0.5,
+        0.0625,
+        0.4375,
+        0.8125,
+        0.8125,
+        0.5625,
+        0.0,
+        0.0,
+        0.09523809523809523,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logical_id": "stage16_final:atomic_reservation_interference:16134300"
+    },
+    {
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "feature_values": [
+        532.0,
+        35.0,
+        0.8759398496240601,
+        14.0,
+        56.0,
+        0.0,
+        1.0,
+        0.0,
+        14.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.07142857142857142,
+        0.0,
+        0.0,
+        1.0,
+        0.07142857142857142,
+        0.0,
+        0.21428571428571427,
+        0.0,
+        8.0,
+        0.5714285714285714,
+        3.0,
+        1.7142857142857142,
+        0.0,
+        0.0,
+        5.0,
+        6.0,
+        10.0,
+        2.0,
+        12.0,
+        3.0,
+        0.0,
+        12.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        0.2857142857142857,
+        0.0,
+        0.0,
+        0.0,
+        0.2857142857142857,
+        10.0,
+        0.2,
+        0.2,
+        0.06511622522957623,
+        0.4,
+        0.1,
+        0.5,
+        0.9,
+        0.8,
+        0.6,
+        0.0,
+        0.0,
+        0.07692307692307693,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logical_id": "stage16_final:fetch_boundary_precise_fault:16144100"
+    },
+    {
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "feature_values": [
+        532.0,
+        35.0,
+        0.8759398496240601,
+        14.0,
+        56.0,
+        0.0,
+        1.0,
+        0.0,
+        14.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.07142857142857142,
+        0.0,
+        0.0,
+        1.0,
+        0.07142857142857142,
+        0.0,
+        0.21428571428571427,
+        0.0,
+        8.0,
+        0.5714285714285714,
+        3.0,
+        1.7142857142857142,
+        0.0,
+        0.0,
+        5.0,
+        6.0,
+        10.0,
+        2.0,
+        12.0,
+        3.0,
+        0.0,
+        12.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        0.2857142857142857,
+        0.0,
+        0.0,
+        0.0,
+        0.2857142857142857,
+        10.0,
+        0.2,
+        0.2,
+        0.06511622522957623,
+        0.4,
+        0.1,
+        0.5,
+        0.9,
+        0.8,
+        0.6,
+        0.0,
+        0.0,
+        0.07692307692307693,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logical_id": "stage16_final:fetch_boundary_precise_fault:16144200"
+    },
+    {
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "feature_values": [
+        532.0,
+        35.0,
+        0.8759398496240601,
+        14.0,
+        56.0,
+        0.0,
+        1.0,
+        0.0,
+        14.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.07142857142857142,
+        0.0,
+        0.0,
+        1.0,
+        0.07142857142857142,
+        0.0,
+        0.21428571428571427,
+        0.0,
+        8.0,
+        0.5714285714285714,
+        3.0,
+        1.7142857142857142,
+        0.0,
+        0.0,
+        5.0,
+        6.0,
+        10.0,
+        2.0,
+        12.0,
+        3.0,
+        0.0,
+        12.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        0.2857142857142857,
+        0.0,
+        0.0,
+        0.0,
+        0.2857142857142857,
+        10.0,
+        0.2,
+        0.2,
+        0.06511622522957623,
+        0.4,
+        0.1,
+        0.5,
+        0.9,
+        0.8,
+        0.6,
+        0.0,
+        0.0,
+        0.07692307692307693,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logical_id": "stage16_final:fetch_boundary_precise_fault:16144300"
+    },
+    {
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "feature_values": [
+        532.0,
+        36.0,
+        0.8947368421052632,
+        18.0,
+        72.0,
+        0.0,
+        1.0,
+        0.0,
+        18.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        1.0,
+        2.0,
+        0.1111111111111111,
+        0.0,
+        0.0,
+        1.0,
+        0.05555555555555555,
+        1.0,
+        0.05555555555555555,
+        0.0,
+        0.16666666666666666,
+        0.05555555555555555,
+        7.0,
+        0.3888888888888889,
+        3.0,
+        1.4444444444444444,
+        0.0,
+        0.0,
+        5.0,
+        9.0,
+        14.0,
+        7.0,
+        15.0,
+        4.0,
+        3.0,
+        18.0,
+        1.0,
+        6.0,
+        1.0,
+        1.0,
+        0.3333333333333333,
+        0.0,
+        0.0,
+        0.0,
+        0.16666666666666666,
+        14.0,
+        0.07142857142857142,
+        0.21428571428571427,
+        0.046502903037305386,
+        0.5714285714285714,
+        0.0,
+        0.42857142857142855,
+        0.7142857142857143,
+        0.7142857142857143,
+        0.5,
+        0.058823529411764705,
+        0.058823529411764705,
+        0.058823529411764705,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logical_id": "stage16_final:branch_kill_younger_exception:16154100"
+    },
+    {
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "feature_values": [
+        532.0,
+        36.0,
+        0.8947368421052632,
+        18.0,
+        72.0,
+        0.0,
+        1.0,
+        0.0,
+        18.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        1.0,
+        2.0,
+        0.1111111111111111,
+        0.0,
+        0.0,
+        1.0,
+        0.05555555555555555,
+        1.0,
+        0.05555555555555555,
+        0.0,
+        0.16666666666666666,
+        0.05555555555555555,
+        7.0,
+        0.3888888888888889,
+        3.0,
+        1.4444444444444444,
+        0.0,
+        0.0,
+        5.0,
+        9.0,
+        14.0,
+        7.0,
+        15.0,
+        4.0,
+        3.0,
+        18.0,
+        1.0,
+        6.0,
+        1.0,
+        1.0,
+        0.3333333333333333,
+        0.0,
+        0.0,
+        0.0,
+        0.16666666666666666,
+        14.0,
+        0.07142857142857142,
+        0.21428571428571427,
+        0.046502903037305386,
+        0.5714285714285714,
+        0.0,
+        0.42857142857142855,
+        0.7142857142857143,
+        0.7142857142857143,
+        0.5,
+        0.058823529411764705,
+        0.058823529411764705,
+        0.058823529411764705,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logical_id": "stage16_final:branch_kill_younger_exception:16154200"
+    },
+    {
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "feature_values": [
+        532.0,
+        38.0,
+        0.8928571428571429,
+        18.0,
+        72.0,
+        0.0,
+        1.0,
+        0.0,
+        18.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0,
+        1.0,
+        2.0,
+        0.1111111111111111,
+        0.0,
+        0.0,
+        1.0,
+        0.05555555555555555,
+        1.0,
+        0.05555555555555555,
+        0.0,
+        0.16666666666666666,
+        0.05555555555555555,
+        7.0,
+        0.3888888888888889,
+        3.0,
+        1.4444444444444444,
+        0.0,
+        0.0,
+        5.0,
+        9.0,
+        14.0,
+        7.0,
+        15.0,
+        4.0,
+        3.0,
+        18.0,
+        1.0,
+        6.0,
+        1.0,
+        1.0,
+        0.3333333333333333,
+        0.0,
+        0.0,
+        0.0,
+        0.16666666666666666,
+        14.0,
+        0.07142857142857142,
+        0.21428571428571427,
+        0.04650290430124317,
+        0.5,
+        0.07142857142857142,
+        0.42857142857142855,
+        0.8571428571428571,
+        0.7142857142857143,
+        0.5,
+        0.058823529411764705,
+        0.058823529411764705,
+        0.058823529411764705,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logical_id": "stage16_final:branch_kill_younger_exception:16154300"
+    }
+  ],
+  "feature_pairs": [
+    {
+      "cost_feature_set": "control",
+      "coverage_feature_set": "control",
+      "role": "primary"
+    },
+    {
+      "cost_feature_set": "enriched",
+      "coverage_feature_set": "enriched",
+      "role": "primary"
+    },
+    {
+      "cost_feature_set": "enriched",
+      "coverage_feature_set": "control",
+      "role": "diagnostic_only"
+    },
+    {
+      "cost_feature_set": "control",
+      "coverage_feature_set": "enriched",
+      "role": "diagnostic_only"
+    }
+  ],
+  "reachable_bins": [
+    "A.ALIAS.RD_EQ_RS1",
+    "A.ALIAS.RD_EQ_RS2",
+    "A.C.FAMILY.ADD",
+    "A.C.FAMILY.ADDI",
+    "A.C.FAMILY.ADDI16SP",
+    "A.C.FAMILY.ADDI4SPN",
+    "A.C.FAMILY.AND",
+    "A.C.FAMILY.ANDI",
+    "A.C.FAMILY.BEQZ",
+    "A.C.FAMILY.BNEZ",
+    "A.C.FAMILY.EBREAK",
+    "A.C.FAMILY.J",
+    "A.C.FAMILY.JAL",
+    "A.C.FAMILY.JALR",
+    "A.C.FAMILY.JR",
+    "A.C.FAMILY.LI",
+    "A.C.FAMILY.LUI",
+    "A.C.FAMILY.LW",
+    "A.C.FAMILY.LWSP",
+    "A.C.FAMILY.MV",
+    "A.C.FAMILY.NOP",
+    "A.C.FAMILY.OR",
+    "A.C.FAMILY.SLLI",
+    "A.C.FAMILY.SRAI",
+    "A.C.FAMILY.SRLI",
+    "A.C.FAMILY.SUB",
+    "A.C.FAMILY.SW",
+    "A.C.FAMILY.SWSP",
+    "A.C.FAMILY.XOR",
+    "A.C.HINT.RETIRED",
+    "A.C.NOP.RETIRED",
+    "A.CORNER.DIV_ZERO_QUOT",
+    "A.CORNER.DIV_ZERO_REM",
+    "A.CORNER.QUOT_NEGATIVE",
+    "A.CORNER.QUOT_ONE",
+    "A.CORNER.QUOT_ZERO",
+    "A.CORNER.REM_NEGATIVE",
+    "A.CORNER.REM_ZERO",
+    "A.CORNER.SIGNED_OVERFLOW_QUOT",
+    "A.CORNER.SIGNED_OVERFLOW_REM",
+    "A.OP.DIV",
+    "A.OP.DIVU",
+    "A.OP.MUL",
+    "A.OP.MULH",
+    "A.OP.MULHSU",
+    "A.OP.MULHU",
+    "A.OP.REM",
+    "A.OP.REMU",
+    "A.RD.X0",
+    "A.RS1.CLASS.NEG_ONE",
+    "A.RS1.CLASS.OTHER",
+    "A.RS1.CLASS.POS_ONE",
+    "A.RS1.CLASS.SMAX",
+    "A.RS1.CLASS.SMIN",
+    "A.RS1.CLASS.UMAX",
+    "A.RS1.CLASS.ZERO",
+    "A.RS1.SIGN.NEG",
+    "A.RS1.SIGN.NONNEG",
+    "A.RS2.CLASS.NEG_ONE",
+    "A.RS2.CLASS.OTHER",
+    "A.RS2.CLASS.POS_ONE",
+    "A.RS2.CLASS.SMAX",
+    "A.RS2.CLASS.SMIN",
+    "A.RS2.CLASS.UMAX",
+    "A.RS2.CLASS.ZERO",
+    "A.RS2.SIGN.NEG",
+    "A.RS2.SIGN.NONNEG",
+    "ARCH.A.AMOADD_W",
+    "ARCH.A.AMOAND_W",
+    "ARCH.A.AMOMAXU_W",
+    "ARCH.A.AMOMAX_W",
+    "ARCH.A.AMOMINU_W",
+    "ARCH.A.AMOMIN_W",
+    "ARCH.A.AMOOR_W",
+    "ARCH.A.AMOSWAP_W",
+    "ARCH.A.AMOXOR_W",
+    "ARCH.A.ATOMIC",
+    "ARCH.A.LR_W",
+    "ARCH.A.SC_W",
+    "ARCH.EXT.A",
+    "ARCH.EXT.C",
+    "ARCH.EXT.I",
+    "ARCH.EXT.M",
+    "ARCH.EXT.PRIV",
+    "ARCH.EXT.Z",
+    "ARCH.FORMAT.COMPRESSED",
+    "ARCH.FORMAT.WORD32",
+    "ARCH.OP.ADD",
+    "ARCH.OP.ADDI",
+    "ARCH.OP.AMOADD.W",
+    "ARCH.OP.AMOAND.W",
+    "ARCH.OP.AMOMAX.W",
+    "ARCH.OP.AMOMAXU.W",
+    "ARCH.OP.AMOMIN.W",
+    "ARCH.OP.AMOMINU.W",
+    "ARCH.OP.AMOOR.W",
+    "ARCH.OP.AMOSWAP.W",
+    "ARCH.OP.AMOXOR.W",
+    "ARCH.OP.AND",
+    "ARCH.OP.ANDI",
+    "ARCH.OP.AUIPC",
+    "ARCH.OP.BEQ",
+    "ARCH.OP.BGE",
+    "ARCH.OP.BGEU",
+    "ARCH.OP.BLT",
+    "ARCH.OP.BLTU",
+    "ARCH.OP.BNE",
+    "ARCH.OP.CSRRC",
+    "ARCH.OP.CSRRCI",
+    "ARCH.OP.CSRRS",
+    "ARCH.OP.CSRRSI",
+    "ARCH.OP.CSRRW",
+    "ARCH.OP.CSRRWI",
+    "ARCH.OP.DIV",
+    "ARCH.OP.DIVU",
+    "ARCH.OP.EBREAK",
+    "ARCH.OP.ECALL",
+    "ARCH.OP.FENCE",
+    "ARCH.OP.FENCEI",
+    "ARCH.OP.JAL",
+    "ARCH.OP.JALR",
+    "ARCH.OP.LB",
+    "ARCH.OP.LBU",
+    "ARCH.OP.LH",
+    "ARCH.OP.LHU",
+    "ARCH.OP.LR.W",
+    "ARCH.OP.LUI",
+    "ARCH.OP.LW",
+    "ARCH.OP.MRET",
+    "ARCH.OP.MUL",
+    "ARCH.OP.MULH",
+    "ARCH.OP.MULHSU",
+    "ARCH.OP.MULHU",
+    "ARCH.OP.OR",
+    "ARCH.OP.ORI",
+    "ARCH.OP.REM",
+    "ARCH.OP.REMU",
+    "ARCH.OP.SB",
+    "ARCH.OP.SC.W",
+    "ARCH.OP.SH",
+    "ARCH.OP.SLL",
+    "ARCH.OP.SLLI",
+    "ARCH.OP.SLT",
+    "ARCH.OP.SLTI",
+    "ARCH.OP.SLTIU",
+    "ARCH.OP.SLTU",
+    "ARCH.OP.SRA",
+    "ARCH.OP.SRAI",
+    "ARCH.OP.SRL",
+    "ARCH.OP.SRLI",
+    "ARCH.OP.SUB",
+    "ARCH.OP.SW",
+    "ARCH.OP.XOR",
+    "ARCH.OP.XORI",
+    "ARCH.Z.CSR_ACCESS",
+    "ARCH.Z.CSR_ILLEGAL_FAULT",
+    "ARCH.Z.CSR_WRITE",
+    "ARCH.Z.FENCEI",
+    "P.ATTEMPTED",
+    "P.COMPLETE.DIV",
+    "P.COMPLETE.DIVU",
+    "P.COMPLETE.MUL",
+    "P.COMPLETE.MULH",
+    "P.COMPLETE.MULHSU",
+    "P.COMPLETE.MULHU",
+    "P.COMPLETE.REM",
+    "P.COMPLETE.REMU",
+    "P.DIV.CONSECUTIVE",
+    "P.DIV.HALFWORD",
+    "P.DIV.METADATA_HOLD_CYCLES",
+    "P.DIV.WRONG_PATH_SUPPRESSED",
+    "P.FAULT.DIV_START_SUPPRESSED",
+    "P.FAULTING",
+    "P.FWD.RS1.EXMEM",
+    "P.FWD.RS1.MEMWB",
+    "P.FWD.RS2.EXMEM",
+    "P.FWD.RS2.MEMWB",
+    "P.ISSUE.DIV",
+    "P.ISSUE.DIVU",
+    "P.ISSUE.MUL",
+    "P.ISSUE.MULH",
+    "P.ISSUE.MULHSU",
+    "P.ISSUE.MULHU",
+    "P.ISSUE.REM",
+    "P.ISSUE.REMU",
+    "P.LOAD_USE.RS1",
+    "P.LOAD_USE.RS2",
+    "P.PIPE_EVENT.00",
+    "P.PIPE_EVENT.01",
+    "P.PIPE_EVENT.02",
+    "P.PIPE_EVENT.03",
+    "P.PIPE_EVENT.04",
+    "P.PIPE_EVENT.05",
+    "P.PIPE_EVENT.06",
+    "P.PIPE_EVENT.07",
+    "P.PIPE_EVENT.08",
+    "P.PIPE_EVENT.09",
+    "P.PIPE_EVENT.10",
+    "P.PIPE_EVENT.11",
+    "P.PIPE_EVENT.12",
+    "P.PIPE_EVENT.13",
+    "P.PIPE_EVENT.14",
+    "P.PIPE_EVENT.15",
+    "P.RD.X0",
+    "P.RETIRE.DIV",
+    "P.RETIRE.DIVU",
+    "P.RETIRE.MUL",
+    "P.RETIRE.MULH",
+    "P.RETIRE.MULHSU",
+    "P.RETIRE.MULHU",
+    "P.RETIRE.REM",
+    "P.RETIRE.REMU",
+    "P.RETIRED",
+    "P.SQUASH.FAULT",
+    "P.SQUASH.FAULT.M",
+    "P.SQUASH.REDIRECT",
+    "P.SQUASH.REDIRECT.M",
+    "PIPE.ATTEMPTED",
+    "PIPE.DIV.ABORT",
+    "PIPE.DIV.COMPLETE",
+    "PIPE.DIV.CONSECUTIVE",
+    "PIPE.DIV.ISSUE",
+    "PIPE.DIV.RESTART",
+    "PIPE.DIV.RETIRE",
+    "PIPE.FAULTING",
+    "PIPE.HAZARD.DIV_HOLD",
+    "PIPE.M.COMPLETE.DIV",
+    "PIPE.M.COMPLETE.DIVU",
+    "PIPE.M.COMPLETE.MUL",
+    "PIPE.M.COMPLETE.MULH",
+    "PIPE.M.COMPLETE.MULHSU",
+    "PIPE.M.COMPLETE.MULHU",
+    "PIPE.M.COMPLETE.REM",
+    "PIPE.M.COMPLETE.REMU",
+    "PIPE.M.DIV.WRONG_PATH_SUPPRESSED",
+    "PIPE.M.FAULT.DIV_START_SUPPRESSED",
+    "PIPE.M.FWD.RS1.EXMEM",
+    "PIPE.M.FWD.RS1.MEMWB",
+    "PIPE.M.FWD.RS2.EXMEM",
+    "PIPE.M.FWD.RS2.MEMWB",
+    "PIPE.M.ISSUE.DIV",
+    "PIPE.M.ISSUE.DIVU",
+    "PIPE.M.ISSUE.MUL",
+    "PIPE.M.ISSUE.MULH",
+    "PIPE.M.ISSUE.MULHSU",
+    "PIPE.M.ISSUE.MULHU",
+    "PIPE.M.ISSUE.REM",
+    "PIPE.M.ISSUE.REMU",
+    "PIPE.M.LOAD_USE.RS1",
+    "PIPE.M.LOAD_USE.RS2",
+    "PIPE.M.RETIRE.DIV",
+    "PIPE.M.RETIRE.DIVU",
+    "PIPE.M.RETIRE.MUL",
+    "PIPE.M.RETIRE.MULH",
+    "PIPE.M.RETIRE.MULHSU",
+    "PIPE.M.RETIRE.MULHU",
+    "PIPE.M.RETIRE.REM",
+    "PIPE.M.RETIRE.REMU",
+    "PIPE.M.SQUASH.FAULT",
+    "PIPE.M.SQUASH.REDIRECT",
+    "PIPE.RETIRED",
+    "PIPE.SQUASH.FAULT",
+    "PIPE.SQUASH.REDIRECT",
+    "PIPE.SQUASHED",
+    "PRIV.IRQ.CAUSE.11",
+    "PRIV.IRQ.CAUSE.3",
+    "PRIV.IRQ.CAUSE.7",
+    "PRIV.MACHINE_MODE",
+    "PRIV.MRET",
+    "PRIV.TRAP.CAUSE.1",
+    "PRIV.TRAP.CAUSE.11",
+    "PRIV.TRAP.CAUSE.2",
+    "PRIV.TRAP.CAUSE.3",
+    "PRIV.TRAP.CAUSE.4",
+    "PRIV.TRAP.CAUSE.5",
+    "PRIV.TRAP.CAUSE.6",
+    "PRIV.TRAP.CAUSE.7"
+  ],
+  "schema_id": "stage16.8a-predictor-candidate-contract-v1",
+  "source_contract": {
+    "kind": "frozen validation applicability dictionary only",
+    "outcome_values_copied": false,
+    "source_path": "validation_candidate_contract.json",
+    "source_sha256": "a2fb7abfb29d22d119e0a23a4f879fa6f0973daae767f1705e923462505dfa25"
+  }
+}

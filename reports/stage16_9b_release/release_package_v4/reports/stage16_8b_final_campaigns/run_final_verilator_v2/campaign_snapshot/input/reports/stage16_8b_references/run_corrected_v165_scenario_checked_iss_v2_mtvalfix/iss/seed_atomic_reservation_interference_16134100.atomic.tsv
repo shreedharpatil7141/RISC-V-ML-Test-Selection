@@ -1,0 +1,3 @@
+kind	pc	raw	address	width	rd	value
+20	268509743	lr.w	0	0	4	2	0	16384	0	0		-1	-1	16384
+32	407970607	sc.w	0	0	6	2	5	16384	26	4		1	-1	-1

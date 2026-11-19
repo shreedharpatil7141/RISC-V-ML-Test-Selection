@@ -1,0 +1,173 @@
+{
+  "cases": [
+    {
+      "checks": {
+        "faulting_instruction_not_retired": "PASS",
+        "handler_entry": 384,
+        "handler_return": "PASS",
+        "mcause": 1,
+        "mepc": 65534,
+        "mtval": 65536,
+        "original_pc_as_mtval_mutation_rejected": "PASS"
+      },
+      "completion": "PASS",
+      "image": "images/split_second_parcel.hex",
+      "image_sha256": "b088b0ac1cb17040ea49bb3264ca30d614a88c25df59e273db498fcd0ce258f5",
+      "name": "split_second_parcel",
+      "retired": 21,
+      "source": "tests/directed/rv32imac_fetch_fault/split_second_parcel.s",
+      "source_sha256": "5132ea25d9b66a6bc27cbeb46c720ea95db5f81fd0458188324f0e3054c2231c",
+      "termination": "PASS",
+      "trace_sha256": "22096007b788948dfea80d5d69ac5553bb6616d02f3dd5281989039d9ab62b73",
+      "trap_events": [
+        [
+          65534,
+          21335,
+          1,
+          65536,
+          384
+        ]
+      ],
+      "trap_sha256": "1173bb4e23fbd5721a0371ae481b43b579af9120e2723ae47f71a8fff1a14d66"
+    },
+    {
+      "checks": {
+        "handler_entry": 384,
+        "handler_return": "PASS",
+        "mcause": 1,
+        "mepc": 65536,
+        "mtval": 65536
+      },
+      "completion": "PASS",
+      "image": "images/first_parcel_inaccessible.hex",
+      "image_sha256": "ebe84cdadc2aa79c2ffc1888ab995af81f25a4529df33302a78f2215345c01f7",
+      "name": "first_parcel_inaccessible",
+      "retired": 16,
+      "source": "tests/directed/rv32imac_fetch_fault/first_parcel_inaccessible.s",
+      "source_sha256": "7a64ddb6de116da132f6765bae4317b2a08fa694bd6c3672f173389235eb8eff",
+      "termination": "PASS",
+      "trace_sha256": "6e448fdcc80693fb125472834e5d4e0cda04061789895515fda3bb6dfcc98ca1",
+      "trap_events": [
+        [
+          65536,
+          0,
+          1,
+          65536,
+          384
+        ]
+      ],
+      "trap_sha256": "15664ea6b2f4722fb9124180b6ce30ca9640b985c778725958dbed9529d23807"
+    },
+    {
+      "checks": {
+        "handler_entry": 384,
+        "handler_return": "PASS",
+        "last_compressed_instruction_retired": "PASS",
+        "mcause": 1,
+        "mepc": 65536,
+        "mtval": 65536
+      },
+      "completion": "PASS",
+      "image": "images/last_compressed_parcel.hex",
+      "image_sha256": "b337837d424e7bea5c6149b91cee5014937cf291d2c8a6ae61e5e9e80e1004f9",
+      "name": "last_compressed_parcel",
+      "retired": 18,
+      "source": "tests/directed/rv32imac_fetch_fault/last_compressed_parcel.s",
+      "source_sha256": "bdcc031732c9051a2fb213fabf8e4f768b3907292fb06a30f8c0bf84b50cd4dd",
+      "termination": "PASS",
+      "trace_sha256": "3dc05cd3e466f5af93b6f33b3ccd0166cce8787f36fe701fd8b8328b76deae10",
+      "trap_events": [
+        [
+          65536,
+          0,
+          1,
+          65536,
+          384
+        ]
+      ],
+      "trap_sha256": "15664ea6b2f4722fb9124180b6ce30ca9640b985c778725958dbed9529d23807"
+    },
+    {
+      "checks": {
+        "crossing_instruction_retired": "PASS",
+        "no_trap": "PASS",
+        "x8": 37
+      },
+      "completion": "PASS",
+      "image": "images/valid_cross_word_32bit.hex",
+      "image_sha256": "d5a5e8ecae9e38d32a47b21e53c132b2d6da70d5084520e03de2045ccaa45923",
+      "name": "valid_cross_word_32bit",
+      "retired": 10,
+      "source": "tests/directed/rv32imac_fetch_fault/valid_cross_word_32bit.s",
+      "source_sha256": "586b1884f6f7496783015506185bbbb5503773214e052f9d78be120a67f37c46",
+      "termination": "PASS",
+      "trace_sha256": "3e8cdaea6688113eccb8a8cc5f84f79c908c1afafb901d8389939f4fb5d49b59",
+      "trap_events": [],
+      "trap_sha256": "1fe4979fcac8c1aefe0d6cce653e7ba8281242ee49c5b103b2b66140bf8b4136"
+    },
+    {
+      "checks": {
+        "older_redirect_retired": "PASS",
+        "younger_fault_killed": "PASS"
+      },
+      "completion": "PASS",
+      "image": "images/redirect_kills_younger_fetch_fault.hex",
+      "image_sha256": "769ac00c171f2fbbaa4a94bed00be111bd409ff22c402f19ce7c8846d3c1aeb6",
+      "name": "redirect_kills_younger_fetch_fault",
+      "retired": 10,
+      "source": "tests/directed/rv32imac_fetch_fault/redirect_kills_younger_fetch_fault.s",
+      "source_sha256": "a68e0996d25077461030368e36f61f67b3561be701766c9598714d679c3ffb53",
+      "termination": "PASS",
+      "trace_sha256": "508b697699d4484c05addbb03fa90c10be1ef77f89a6d073e1ef85294c69d1f0",
+      "trap_events": [],
+      "trap_sha256": "1fe4979fcac8c1aefe0d6cce653e7ba8281242ee49c5b103b2b66140bf8b4136"
+    },
+    {
+      "checks": {
+        "divider_result_across_stall": "PASS",
+        "faulting_instruction_not_retired": "PASS",
+        "handler_entry": 384,
+        "handler_return": "PASS",
+        "mcause": 1,
+        "mepc": 65534,
+        "mtval": 65536,
+        "original_pc_as_mtval_mutation_rejected": "PASS"
+      },
+      "completion": "PASS",
+      "image": "images/stall_retains_second_parcel_fault.hex",
+      "image_sha256": "d74c787772425f5aaaaf061d5d465424755f7372cdb8a1b2e045bc835d9fc22e",
+      "name": "stall_retains_second_parcel_fault",
+      "retired": 20,
+      "source": "tests/directed/rv32imac_fetch_fault/stall_retains_second_parcel_fault.s",
+      "source_sha256": "8117dd4d677589e01a2a99e8c3cef9bb11d2cf670fa35c1ee5be92403ac8c9d2",
+      "termination": "PASS",
+      "trace_sha256": "4ea5f13d0fddb089b62c1f61096032d2690b46db1d2abc0b4b3fbb88c2e75d7d",
+      "trap_events": [
+        [
+          65534,
+          21335,
+          1,
+          65536,
+          384
+        ]
+      ],
+      "trap_sha256": "1173bb4e23fbd5721a0371ae481b43b579af9120e2723ae47f71a8fff1a14d66"
+    }
+  ],
+  "corrected_mtval_contract": "split second parcel reports pc+2; mepc remains pc",
+  "schema_id": "stage16.8b.fetch-fault-engineering-v1",
+  "source_hashes": {
+    "scripts/simulation/run_fetch_fault_engineering.py": "8ddcccf03a150effe919a40a93092da6113a95388e00f3c2a1524f646ff38d30",
+    "scripts/simulation/rv32a_model.py": "baea833ab46049a3889161a347a73a3c38bfbf7502b5bca830fadaa4f353fc06",
+    "scripts/simulation/rv32c_asm.py": "707a4e1382d42934161f9eb270244b1331feafbaf1a25ba4a0114ff5879d07ab",
+    "scripts/simulation/rv32c_model.py": "dc8c9b3b42396e969e7c92ac3f1471b6edcd5228a8b1eb9cde98b5aad7776569",
+    "scripts/simulation/rv32imc_iss.py": "625e1067330ea20a8542e8bbd0a2b32ee79dc4fbbbc7ce0b22b8fbfe9668a055",
+    "tests/directed/rv32imac_fetch_fault/first_parcel_inaccessible.s": "7a64ddb6de116da132f6765bae4317b2a08fa694bd6c3672f173389235eb8eff",
+    "tests/directed/rv32imac_fetch_fault/last_compressed_parcel.s": "bdcc031732c9051a2fb213fabf8e4f768b3907292fb06a30f8c0bf84b50cd4dd",
+    "tests/directed/rv32imac_fetch_fault/redirect_kills_younger_fetch_fault.s": "a68e0996d25077461030368e36f61f67b3561be701766c9598714d679c3ffb53",
+    "tests/directed/rv32imac_fetch_fault/split_second_parcel.s": "5132ea25d9b66a6bc27cbeb46c720ea95db5f81fd0458188324f0e3054c2231c",
+    "tests/directed/rv32imac_fetch_fault/stall_retains_second_parcel_fault.s": "8117dd4d677589e01a2a99e8c3cef9bb11d2cf670fa35c1ee5be92403ac8c9d2",
+    "tests/directed/rv32imac_fetch_fault/valid_cross_word_32bit.s": "586b1884f6f7496783015506185bbbb5503773214e052f9d78be120a67f37c46"
+  },
+  "status": "ISS_FIXTURES_PASS"
+}

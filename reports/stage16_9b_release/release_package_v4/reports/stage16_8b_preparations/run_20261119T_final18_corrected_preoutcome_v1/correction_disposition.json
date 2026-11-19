@@ -1,0 +1,58 @@
+{
+  "affected_programs": [
+    {
+      "completion_store_valid": true,
+      "cycles": 13,
+      "interpretation": "termination only; intended mixed-width scenario was not reached",
+      "logical_id": "stage16_final:mixed_width_boundary_control:16114100",
+      "retired_instructions": 13,
+      "trap_count": 1,
+      "unexpected_trap": {
+        "fault_pc": "00000010",
+        "mcause": "00000002",
+        "mtval": "00000000",
+        "raw": "00000000",
+        "target": "00000180"
+      }
+    },
+    {
+      "completion_store_valid": true,
+      "cycles": 13,
+      "interpretation": "termination only; intended mixed-width scenario was not reached",
+      "logical_id": "stage16_final:mixed_width_boundary_control:16114200",
+      "retired_instructions": 13,
+      "trap_count": 1,
+      "unexpected_trap": {
+        "fault_pc": "00000010",
+        "mcause": "00000002",
+        "mtval": "00000000",
+        "raw": "00000000",
+        "target": "00000180"
+      }
+    },
+    {
+      "completion_store_valid": true,
+      "cycles": 13,
+      "interpretation": "termination only; intended mixed-width scenario was not reached",
+      "logical_id": "stage16_final:mixed_width_boundary_control:16114300",
+      "retired_instructions": 13,
+      "trap_count": 1,
+      "unexpected_trap": {
+        "fault_pc": "00000010",
+        "mcause": "00000002",
+        "mtval": "00000000",
+        "raw": "00000000",
+        "target": "00000180"
+      }
+    }
+  ],
+  "finding": "All three mixed-width programs sequentially executed zero-filled memory at PC 0x10 and trapped before 0xfc. The later completion stores show termination, not intended-scenario validity.",
+  "inspection_timing": "post-ISS inspection; successor protocol frozen before corrected-program execution and before final RTL outcomes; not completely outcome-blind",
+  "original_iss_directory": "reports/stage16_8b_references/run_20261119T_final18_iss_v1",
+  "original_iss_manifest_sha256": "8d251263a51d71ddda299abc38c4b3044c0ad2faaddb76e372d54c0e73aa8429",
+  "original_manifest_preserved": true,
+  "original_preparation": "reports/stage16_8a_preparations/run_20261118T_final18_preoutcome_v9",
+  "original_protocol_sha256": "93f9cd9bb82cb8099c79fd48d39db398ba048b6be67dfd8bb0866c0c757d5cae",
+  "schema_id": "stage16.8b-original-iss-correction-disposition-v1",
+  "status": "ORIGINAL_ISS_QUALIFIED_SCENARIO_INVALID"
+}

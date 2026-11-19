@@ -1,0 +1,19 @@
+{
+  "schema_id": "stage16.9a-implementation-record-update-v1",
+  "status": "QUALIFICATION_ADDED_NO_RECOMPUTATION",
+  "implementation_file": "scripts/machine_learning/stage16_9a/audit.py",
+  "implementation_sha256": "01cd4a791d87409eb0917c63d2835918d246bf405d0a462523a967231f72b9d2",
+  "prior_audit_directory": "reports/stage16_9a_audits/run_final_results_v2",
+  "qualification_directory": "reports/stage16_9a_audits/run_final_results_v3",
+  "qualification_addendum_sha256": "82ef8581183ae4676a33ceca4c48fc8c216251b14870a34cbc7177e7689de5c2",
+  "qualification_record_sha256": "6ba7119352062ddaaef857f83e4d14bcd87f7665887870fc4370f8e6e052e3ce",
+  "authoritative_v7_directory": "reports/stage16_8c_evaluation/run_frozen_final_v7",
+  "authoritative_v7_report_sha256": "7d632632f6decd3dec680df4541190274397d3b415c47c039c30b95ce5f733f6",
+  "authoritative_v7_was_modified": false,
+  "audit_outcome_recomputation_after_defect_discovery": false,
+  "simulator_runs": 0,
+  "inference_runs": 0,
+  "model_fits": 0,
+  "full_evaluation_runs": 0,
+  "release_packaging": false
+}

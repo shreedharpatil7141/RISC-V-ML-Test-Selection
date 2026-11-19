@@ -1,0 +1,1109 @@
+{
+  "amendment_status": "PROSPECTIVE_FETCH_RECIPE_CORRECTION_FROZEN_BEFORE_REGENERATION_OR_OUTCOME_ACCESS",
+  "budgets": {
+    "predicted_cycles": {
+      "formula": "fraction times sum of finite positive policy-visible predicted cycles over the fold-contained candidate pool",
+      "fractions": [
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "future_actual_cost_used": false,
+      "initial_set_costs_count": true
+    },
+    "sequential_observed_cycles": {
+      "base": "median observed cycle cost from authorized training identities in the outer-training complement, same simulator; exclude outer-fold identities",
+      "initial_set_costs_count": true,
+      "multipliers": [
+        5,
+        10,
+        20
+      ],
+      "overrun": "record actual overrun; stop selecting after cumulative spend reaches/exceeds budget; no hard-budget guarantee",
+      "reveal": "cost only after selected execution"
+    },
+    "test_count": {
+      "initial_set_counts": true,
+      "rationale": "fixed operational suite-size ladder",
+      "values": [
+        5,
+        10,
+        20,
+        40
+      ]
+    }
+  },
+  "development_amendment": {
+    "common_contract": {
+      "bounds": "fixed data window [0x4000,0x4008), explicit misaligned fault at [0x4001,0x4005), sentinel at 0xfffc; no data-derived targets/unbounded pre-sentinel loop",
+      "clobber": "only listed temporaries; no ABI preservation claimed",
+      "completion": "store 0x53544737 to 0x0000fffc followed by valid JAL x0,0 tail",
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "direct_handler_entry": "0x180",
+      "entry": "0x000",
+      "irq": "No C-mixture IRQ. Known irq_divider schedule follows scenario: after retirement-before-PC 0x100, level 4, waits dbg_md_busy && !dbg_md_start",
+      "limit_cycles": 2000000,
+      "relocation": "all control labels assembler-relocated; fault MEPC +4 only for fixed 32-bit LW"
+    },
+    "data_region_access_encoding": "rw maps to explicit read and write; faulting_read denotes the intended misaligned read that traps",
+    "execution_sources": {
+      "scripts/machine_learning/stage16_6b/development_observations.py": "0f1556c1f2073b3ffdfe285530f110b69c6739069d4eace5d9c69a1b024e57bd",
+      "scripts/machine_learning/stage16_6b/export_development_observations.cmd": "9b403aa1a617f67dc3ce80ce0b0a7b1611b32735773681232d155b747e4d5cd6",
+      "scripts/machine_learning/stage16_6b/run_development_verilator.cmd": "43e5e73d6cbb684cd6b53ef783106af8d3b0e70407cff75b90789385fba9d374",
+      "scripts/machine_learning/stage16_6b/run_development_xsim.cmd": "166e6a9a13a30df06ec97c3fadf7e25058c33ae9869e60d79b0b6f019d3043e8",
+      "scripts/machine_learning/stage16_6b/test_development_corpus.py": "edf5b5c1021709f2389578a3802cb8bf5155148286f79fb271153b38436f40ce",
+      "scripts/simulation/run_stage7_enabled.py": "6d40c227df8eff8f59e5f98a70184cc2bbbcd36d7697f04a9aba4df2ef06c507"
+    },
+    "generator_dependencies": {
+      "scripts/machine_learning/stage16/static_features.py": "126cc4d8c48063ea249a4856abd29a311dd74911a94fad4f1edddceb71c029ab",
+      "scripts/machine_learning/stage16_6a/pilot_corpus.py": "5ee75e32e92433f838a1afcd973e0d7c1734060fd75b85a3f59a2cd40095e7b9",
+      "scripts/simulation/rv32c_asm.py": "707a4e1382d42934161f9eb270244b1331feafbaf1a25ba4a0114ff5879d07ab",
+      "scripts/simulation/rv32imc_iss.py": "b22147ef494fc5fd5a70c7e41dd61e02054bcb755460aaa56a232d87621551ad",
+      "scripts/simulation/stage8_scenarios.py": "d311bd600f2723ff8a786ac38a32ed55c3fbe9b3637fdd9cb196b94b3b4b31b6"
+    },
+    "generator_sha256": "ed80dda2cfc7a11571d6803b5d19dc08b1e6079990088f21b4e0dc44fbc48fa5",
+    "grouping": "unchanged: same preregistered family, normalized source SHA, exact image SHA, or equal-length Hamming <= ceil(2% length); transitive; same cross-simulator logical identity; cross-role component retained and marked contaminated, no outcome-based replacement",
+    "hash_validation": "SHA-256 of exact raw bytes",
+    "immutable_source_snapshot": "documentation/machine_learning/stage16/protocol_v1_3_12/source_snapshot/development_corpus.py",
+    "operand_derivation": "a,b from random.Random(seed): randrange(5,90), randrange(2,13); no outcome-based choice",
+    "ordered_family_arrays": {
+      "A_known": [
+        "dependency_redirect",
+        "csr_fencei",
+        "irq_divider",
+        "atomic_divider",
+        "fault_restart"
+      ],
+      "C_mixtures": [
+        "dependency_redirect_plus_load_use",
+        "csr_fencei_plus_compressed_redirect",
+        "atomic_divider_plus_store_load",
+        "fault_restart_plus_control_redirect"
+      ],
+      "indexing": "family_index zero-based in array order; replicate_index one-based"
+    },
+    "python_runtime": "CPython 3.11.x; generation fails closed outside this runtime",
+    "recipes": {
+      "atomic_divider_plus_store_load": {
+        "control": "direct JAL to completion",
+        "handler": "MRET; no IRQ/fault overlap",
+        "interaction": "LR.W -> ADD -> SC.W -> SW -> LW -> dependent ADD -> DIV",
+        "invariant": "LR precedes SC; SC status x6=0; loaded x9=x5; divisor b in [2,12]",
+        "layout": "entry 0x000; handler 0x180; completion 0x200; words 0x4000/0x4004",
+        "registers": "x2=0x4000; x3-x12 temporaries; x0 preserved"
+      },
+      "csr_fencei_plus_compressed_redirect": {
+        "control": "assembler-relocated C.BEQZ and direct JAL",
+        "handler": "MRET; no expected trap",
+        "interaction": "CSR 0x800 write/read -> SW -> FENCE.I -> LW -> explicit C.BEQZ",
+        "invariant": "CSR readback=a&31; C.BEQZ skips x9=99; FENCE.I retires",
+        "layout": "entry 0x000; handler 0x180; completion 0x200; aligned word 0x4000",
+        "registers": "x3=0x4000; x8-x13 temporaries; x0 preserved"
+      },
+      "dependency_redirect_plus_load_use": {
+        "control": "label-relocated direct BNE and JAL x0",
+        "handler": "MRET; no expected trap",
+        "interaction": "seeded arithmetic -> SW -> LW -> dependent ADD -> taken BNE",
+        "invariant": "x9=a+b; x10=x9; x11=2*(a+b); BNE taken",
+        "layout": "entry 0x000; handler 0x180; completion 0x200; aligned word 0x4000",
+        "registers": "x2=0x4000; x8-x13 temporaries; x0 preserved"
+      },
+      "fault_restart_plus_control_redirect": {
+        "control": "handler advances MEPC exactly 4 over fixed-width LW; label-relocated BEQ/JAL",
+        "handler": "read MEPC; add 4; write MEPC; MRET",
+        "interaction": "one precise misaligned LW -> repair MEPC -> MRET -> taken BEQ -> direct JAL",
+        "invariant": "one cause-4 trap at 0x4001; BEQ taken; x7=a+b",
+        "layout": "entry 0x000; handler 0x180; completion 0x200; fault read 0x4001",
+        "registers": "x2=0x4000; x1,x4-x7 and handler x20 scratch; x0 preserved"
+      }
+    },
+    "scope": "development corpus recipes only; no change to final families, target metrics, model grids, budgets, policies, historical files or v1.4 schema",
+    "seed_contract": {
+      "A_family_base_hex": "0x16102000",
+      "C_family_base_hex": "0x16103000",
+      "arithmetic": "seed = family_base + family_index*0x10000 + replicate_index*0x100",
+      "counts": {
+        "A_known": 20,
+        "C_mixtures": 12,
+        "replicates_per_A": 4,
+        "replicates_per_C": 3,
+        "total": 32
+      },
+      "integer": "unsigned 32-bit; reject overflow and seed/logical_id collisions"
+    },
+    "status": "FROZEN_BEFORE_DEVELOPMENT_GENERATION",
+    "timing": "Specified after engineering pilot feedback and before development generation/outcome inspection."
+  },
+  "execution_boundary": {
+    "historical_oof_candidate_pools": "strictly within one outer fold",
+    "historical_validation_test_targets": "forbidden",
+    "selection_and_evaluation": "Python",
+    "training": "MATLAB; no fitting in this amendment's Python replay layer"
+  },
+  "feature_cost_combinations": {
+    "primary": [
+      [
+        "control",
+        "control"
+      ],
+      [
+        "enriched",
+        "enriched"
+      ]
+    ],
+    "secondary_diagnostic_only": [
+      [
+        "control",
+        "enriched"
+      ],
+      [
+        "enriched",
+        "control"
+      ]
+    ],
+    "selection": "report all declared combinations; no retrospective winner selection"
+  },
+  "field_change_log": [
+    "Add exact decoder semantic taxonomy and auxiliary static schema/formula without changing frozen predictors.",
+    "Fix hybrid lambda at 0.5 and define max normalization, zero handling, and per-reveal recomputation.",
+    "Replace unsupported policy tuning grids with fixed alpha/lambda and declared deterministic seeds.",
+    "Define test-count, predicted-cycle, and sequential observed-cycle schedules and initial-cost accounting.",
+    "Declare primary and diagnostic coverage/cost feature combinations.",
+    "Define empty/nonempty starts, selected-only reveal, unknown observation and target aggregation behavior.",
+    "Specify constant-fallback ambiguity and missing-probability handling.",
+    "Freeze Stage 16.6B development mixture recipes, operand and seed rules, register/data/control/handler/completion contracts, ordered families, and generator/dependency hashes. Final protocol settings unchanged.",
+    "v1.3.1 implementation correction: rename the IRQ event-list local so deterministic schedule expansion is callable; no recipe or corpus-plan change.",
+    "v1.3.2 implementation correction: validate the explicit parent-seal chain across implementation revisions.",
+    "v1.3.3 implementation correction: export exact IRQ/padding metadata and validate ISS mcycle against the frozen limit; add z-event sidecars.",
+    "v1.3.4 execution contract: seal simulator runner, exporter, test, and owner command wrappers; include identity/case-list/manifest hashes and strict snapshot validation.",
+    "v1.3.5 protocol construction correction: execution_sources is explicitly serialized and validated before development preparation.",
+    "v1.3.6 validation correction: repair the test CSV reader; no corpus or recipe behavior changed.",
+    "v1.3.7 validation correction: compare assembled bytes by address and validate the full sealed ancestry generically.",
+    "v1.3.8 validation correction: align source/image comparison using byte-address maps; generator behavior unchanged.",
+    "v1.3.9 validation correction: compare emitted instruction/data bytes by address while allowing zero-filled image gaps.",
+    "v1.3.10 metadata correction: emit general development access role and preserve exact planned role in family_role.",
+    "v1.3.11 metadata/determinism correction: expand read/write access labels and require CPython 3.11.x for seeded operand generation.",
+    "v1.3.12 provenance correction: fail closed on any generator dependency or execution-source hash mismatch before preparation begins.",
+    "v1.6.0: prospective final-evaluation recipe and generation amendment; no model or policy changes",
+    "v1.6.1 correction before final image generation: project the 77-column v1.4 export to the exact 71 static predictors consumed by the frozen bundle; known_configuration indicator columns are excluded because configuration is a separate inference input. This does not change the v1.4 export or fitted bundle.",
+    "v1.6.2: correct the fetch-boundary sentinel upper-halfword encoding before regeneration; prior pre-outcome static attempt retained and superseded."
+  ],
+  "generator_revision_history": [
+    {
+      "reason": "The initial generator used the name schedule for a local IRQ event list, shadowing the function that expands the frozen family/seed schedule. The failure occurred before output creation or program generation. This revision renames the local variable; recipe behavior is unchanged.",
+      "version": "1.3.1"
+    },
+    {
+      "reason": "Validate the full v1.3.2 -> v1.3.1 -> v1.3 -> v1.2 ancestry instead of incorrectly expecting v1.2 as the direct parent. Preparation again stopped before output creation; recipe behavior unchanged.",
+      "version": "1.3.2"
+    },
+    {
+      "reason": "Complete metadata for known-family IRQ schedules and assembler-derived .org padding; record actual ISS mcycle count and CSR/trap sidecar hashes. Existing v1.3.2 output retained and not overwritten; no recipe semantics changed.",
+      "version": "1.3.3"
+    },
+    {
+      "reason": "Final development preparation contract adds exact case-list and manifest hashes, pins runner/exporter source hashes, and binds the 32-case simulator selection and saved-run export path. Prior preparation directories remain immutable.",
+      "version": "1.3.4"
+    },
+    {
+      "reason": "The v1.3.4 manifest omitted execution_sources after property assignment failed. No generation was attempted under v1.3.4. v1.3.5 explicitly adds and seals runner, exporter, tests, and command wrapper hashes.",
+      "version": "1.3.5"
+    },
+    {
+      "reason": "Correct a preparation test to use Python csv.DictReader; the v1.3.5 prepared artifacts were retained unchanged. The test had errored before completing its image-alignment assertions.",
+      "version": "1.3.6"
+    },
+    {
+      "reason": "Correct the deterministic source/image test to compare the assembler address map with the packed image bytes; replace numbered parent checks with explicit sealed-chain traversal to frozen v1.2. v1.3.6 outputs remain unchanged.",
+      "version": "1.3.7"
+    },
+    {
+      "reason": "Correct the source/image alignment test to compare the assembler address map directly with the parsed address map; byte payload is word-token ordered. Earlier v1.3.7 artifacts are retained unchanged.",
+      "version": "1.3.8"
+    },
+    {
+      "reason": "Correct the test to compare emitted bytes against parsed byte-address memory, including assembler omission of zero-filled .org gaps. v1.3.8 artifacts remain unchanged.",
+      "version": "1.3.9"
+    },
+    {
+      "reason": "Separate access role development from frozen family role development_A_known_template_new_seeds or development_C_mixed_known_scenarios in emitted metadata. The v1.3.9 outputs remain unchanged.",
+      "version": "1.3.10"
+    },
+    {
+      "reason": "Use explicit read/write access labels in mixture data metadata and pin the random.Random/seed schedule to CPython 3.11.x. v1.3.10 artifacts remain unchanged.",
+      "version": "1.3.11"
+    },
+    {
+      "reason": "Verify every sealed generator dependency and execution source against current raw bytes before deterministic generation or ISS reference preparation. v1.3.11 output remains unchanged.",
+      "version": "1.3.12"
+    }
+  ],
+  "hashes": {
+    "configuration_hashes": "This protocol JSON is sealed by the adjacent protocol.sha256; later changes require a new protocol version and amendment record.",
+    "inputs": {
+      "reports/stage10_dataset/bin_dictionary.csv": "f502500387ed33afc187d3ce6912d560a1f4ba29835441c62c1007dfb85b35ee",
+      "reports/stage10_dataset/coverage_labels.csv": "1e77719743258418acac1ea51d673e446fa00838db4751d6fb53eb7adbe662f5",
+      "reports/stage10_dataset/duplicate_audit.csv": "adf08ff702f3938e63d7131162a3d3474a2bc16c01eb7f6935fd09d2489260b9",
+      "reports/stage10_dataset/execution_costs.csv": "4c2c4214543416e202a61c0da77100a21079a96866dccd06071f10f556cf6915",
+      "reports/stage10_dataset/features.csv": "a853afd45eabdc21189a519c2b442a3dfc056e70222b9804d9d99ff792523c81",
+      "reports/stage10_dataset/manifest.json": "c7e0d95926d5eca79f686201c85440945069c56b7a528c3f0574a1e840f646f9",
+      "reports/stage10_dataset/split_assignments.csv": "be1b66d0154a42e13e77fc1fb1368f568a8785edcdc2633b7dabaf148bfccf6f",
+      "reports/stage15_evidence/program_image_map.csv": "a7a13a0f3ac539ba6dee25665a0eff3d4e5ffcceb3047c22456e5fcb306e215b"
+    },
+    "protocol_sources": {
+      "documentation/machine_learning/stage16/PROTOCOL.md": "b5f621dc743c7629af8f8c78ed3d583437e8f67e787becbb0ea4ff21b51750d8",
+      "scripts/machine_learning/stage16_protocol.py": "5e2bac528bad7351c781f1b78c4579a230ac2d1b3ed566d550f121bf23df8f27",
+      "scripts/machine_learning/test_stage16_protocol.py": "f14e348eaa8774c6b61b1c47402d38f36dacc29725cec2d5912a52ede5bb1de4"
+    },
+    "sources": {
+      "scripts/dataset/stage10_dataset.py": "ef66f708ad8244c1bfa8214c1e5725cba853b1ec117d33410726be83e9d7803f",
+      "scripts/machine_learning/stage11_run.m": "5e6ab3d114ac190c3d4b1d5e22705dfdfd57ef8fbab7a28e6a39574acf722051",
+      "scripts/machine_learning/stage12_run.m": "a3016f6c7acabd77c3b3650085ebe991e0089772eed7644011cea0f3c882cc91",
+      "scripts/machine_learning/stage13_run.m": "3f1357dda147cbb1bdb5f719db68ba7bdab6bef8fb11f81472af28a297def5f2",
+      "scripts/machine_learning/stage14_run.m": "94716703aa53e0e62dfdb08aba7f59c7b74a4b472085bac7ca38c3a763f79c39",
+      "scripts/simulation/prepare_stage8.py": "308d12657e97e9b6573869e3ab1206811af7c9f4bd4aee91950fc7c4e772c3de",
+      "scripts/simulation/run_stage7_enabled.py": "c1ae71081cf9350553a56965f28f2424c7fcc38103ccdcfb19dc1fd06bdb142c",
+      "scripts/simulation/run_stage8_enabled.py": "859441046e3a8298b2e94d852d3ddb6b349495bc26d0e3e370c95321f7f5f073",
+      "scripts/simulation/stage8_scenarios.py": "9512ba4d6c469f76279c29e0f4f4ae673f6cd679cf845b2fba63c1412ae797ee"
+    }
+  },
+  "initial_state": {
+    "cross_fold_pooling": false,
+    "empty_start": "no initially selected candidates or coverage",
+    "initial_costs_count": true,
+    "initial_observations": "evaluator reveals after selection and before adaptive ranking; initial candidates removed from later pool",
+    "nonempty_start": "two lexicographically lowest IDs from the within-fold candidate pool, fixed without labels/outcomes and same across views"
+  },
+  "parent_protocol": {
+    "path": "documentation/machine_learning/stage16/protocol_v1_6_1/protocol.json",
+    "sha256": "ec9dbf2a636a4639c74a00962e186ad65fcb2c9e3da1b5c7dd6e3ac0414ca30d"
+  },
+  "policies": {
+    "actual_label_reference": "evaluator-only experimental comparator; not deployable and not claimed to be an upper bound",
+    "hybrid": {
+      "exploitation": "sum of policy-visible coverage probabilities over currently uncovered applicable bins",
+      "exploration": "sum of normalized Bernoulli entropy -p*log2(p)-(1-p)*log2(1-p) over currently uncovered applicable bins",
+      "forbidden_inputs": [
+        "unknown candidate labels",
+        "actual future costs",
+        "full-pool observed union"
+      ],
+      "normalization": "divide each candidate component by the maximum component over the current unselected pool; if maximum is zero, all normalized values for that component are zero",
+      "recompute_after_reveal": true,
+      "score": "0.5*normalized_exploration + 0.5*normalized_exploitation",
+      "units": "entropy in bits before normalization; unitless [0,1] components and score afterward"
+    },
+    "names": [
+      "Random",
+      "Static heuristic",
+      "Predicted marginal coverage",
+      "Cost-aware predicted coverage",
+      "Uncertainty-aware",
+      "Hybrid exploration/exploitation",
+      "Full-suite reference",
+      "Greedy actual-label reference"
+    ],
+    "parameters": {
+      "cost_alpha": 1.0,
+      "hybrid_lambda": 0.5,
+      "random_seeds": [
+        16501,
+        16502,
+        16503
+      ],
+      "tuning": "none; fixed before prospective outcomes; no outer-OOF selection"
+    },
+    "tie_break": "descending score then ascending logical_id; random uses seeded shuffle of ascending IDs",
+    "uncertainty": {
+      "constant_fallback": "use entropy of its finite reported probability and retain fallback status",
+      "definition": "Bernoulli probability ambiguity only; not calibrated epistemic uncertainty or model disagreement",
+      "missing_or_abstaining_probability": "NotEvaluable; never impute"
+    }
+  },
+  "protocol_id": "stage16.2-ml-evaluation-v1.6.2",
+  "screening": {
+    "calibration": "Platt logistic calibration fitted only on inner validation when at least 10 examples and at least 5 positives and negatives; otherwise identity with status not_calibrated. Threshold grid [0.25, 0.5, 0.75], maximize balanced accuracy, ties closest to 0.5 then lower threshold.",
+    "cost_grid": {
+      "ridge_lambda": [
+        0.001,
+        0.01,
+        0.1
+      ],
+      "tree_max_splits": [
+        4,
+        8
+      ],
+      "tree_min_leaf": [
+        5,
+        10
+      ]
+    },
+    "cost_models": [
+      "median",
+      "regularized_ridge",
+      "shallow_regression_tree"
+    ],
+    "coverage_grid": {
+      "forest_min_leaf": [
+        3,
+        5
+      ],
+      "forest_trees": 10,
+      "logistic_lambda": [
+        0.001,
+        0.01,
+        0.1
+      ],
+      "seed_set": [
+        16101,
+        16102,
+        16103
+      ],
+      "tree_max_splits": [
+        4,
+        8
+      ]
+    },
+    "coverage_models": [
+      "smoothed_prevalence_constant",
+      "regularized_logistic",
+      "shallow_decision_tree",
+      "small_random_forest"
+    ],
+    "feature_comparison": {
+      "comparison_rule": "Fit both feature sets independently under identical grouped outer folds, simulator-specific targets, inner selections, calibration, thresholds, and model grids. Report paired out-of-fold metrics by simulator and model procedure; do not select a winning feature set using outer-fold outcomes. This is exploratory historical development evidence.",
+      "paired_feature_sets": {
+        "byte_configuration_control": {
+          "categorical_source": "feature_provenance.configuration",
+          "numeric_predictors": [
+            "program_bytes",
+            "unique_byte_values"
+          ],
+          "predictors": [
+            "program_bytes",
+            "unique_byte_values",
+            "configuration"
+          ]
+        },
+        "static_v1_4_enriched": {
+          "configuration_encoding": "fit one-hot levels in each relevant training partition; do not directly use the six precomputed configuration indicator columns; remove constant encoded columns using training data only",
+          "configuration_indicator_count": 6,
+          "configuration_indicators_in_export": [
+            "configuration_rv32im",
+            "configuration_rv32ima",
+            "configuration_rv32imac",
+            "configuration_rv32imac_zicsr_zifencei",
+            "configuration_rv32imac_zicsr_zifencei_priv_m",
+            "configuration_rv32imc"
+          ],
+          "feature_set_semantics": "71 non-configuration v1.4 predictors plus the training-partition encoding of the known configuration source; transformed design width can vary by fold",
+          "model_configuration_source": "feature_provenance.configuration",
+          "numeric_static_predictor_count": 71,
+          "numeric_static_predictors": [
+            "program_bytes",
+            "unique_byte_values",
+            "program_zero_byte_ratio",
+            "decoded_instruction_count",
+            "decoded_instruction_bytes",
+            "raw_16bit_instruction_ratio",
+            "raw_32bit_instruction_ratio",
+            "compressed_instruction_ratio",
+            "integer_instruction_count",
+            "m_extension_ratio",
+            "mul_count",
+            "divrem_count",
+            "lr_count",
+            "sc_count",
+            "amo_count",
+            "csr_register_source_count",
+            "csr_immediate_source_count",
+            "fencei_count",
+            "branch_count",
+            "direct_jump_count",
+            "direct_jump_ratio",
+            "indirect_jump_count",
+            "indirect_jump_ratio",
+            "load_count",
+            "load_ratio",
+            "store_count",
+            "store_ratio",
+            "atomic_ratio",
+            "csr_ratio",
+            "branch_ratio",
+            "raw_dependency_pairs_window8",
+            "raw_dependency_pairs_per_instruction",
+            "dependency_chain_max_instructions",
+            "dependency_chain_mean_instructions",
+            "load_to_consumer_dependency_pairs",
+            "m_result_to_consumer_dependency_pairs",
+            "distinct_nonzero_source_registers",
+            "distinct_nonzero_destination_registers",
+            "source_register_references",
+            "x0_source_references",
+            "destination_register_writes",
+            "x0_destination_writes",
+            "direct_control_edges",
+            "control_flow_edge_count",
+            "backward_control_edges",
+            "basic_block_count",
+            "cyclic_scc_count",
+            "largest_cyclic_scc_instructions",
+            "semantic_arithmetic_ratio",
+            "semantic_shift_ratio",
+            "semantic_logic_ratio",
+            "semantic_compare_ratio",
+            "semantic_upper_ratio",
+            "immediate_count",
+            "immediate_negative_ratio",
+            "immediate_zero_ratio",
+            "immediate_abs_mean_normalized",
+            "immediate_abs_lt16_ratio",
+            "immediate_abs_16_255_ratio",
+            "immediate_abs_ge256_ratio",
+            "immediate_even_ratio",
+            "immediate_aligned4_ratio",
+            "immediate_aligned16_ratio",
+            "transition_alu_branch_ratio",
+            "transition_load_alu_ratio",
+            "transition_alu_store_ratio",
+            "transition_csr_csr_ratio",
+            "transition_atomic_alu_ratio",
+            "transition_m_branch_ratio",
+            "transition_branch_branch_ratio",
+            "transition_compressed_to_compressed_ratio"
+          ],
+          "schema_predictor_allowlist": [
+            "program_bytes",
+            "unique_byte_values",
+            "program_zero_byte_ratio",
+            "decoded_instruction_count",
+            "decoded_instruction_bytes",
+            "raw_16bit_instruction_ratio",
+            "raw_32bit_instruction_ratio",
+            "compressed_instruction_ratio",
+            "integer_instruction_count",
+            "m_extension_ratio",
+            "mul_count",
+            "divrem_count",
+            "lr_count",
+            "sc_count",
+            "amo_count",
+            "csr_register_source_count",
+            "csr_immediate_source_count",
+            "fencei_count",
+            "branch_count",
+            "direct_jump_count",
+            "direct_jump_ratio",
+            "indirect_jump_count",
+            "indirect_jump_ratio",
+            "load_count",
+            "load_ratio",
+            "store_count",
+            "store_ratio",
+            "atomic_ratio",
+            "csr_ratio",
+            "branch_ratio",
+            "raw_dependency_pairs_window8",
+            "raw_dependency_pairs_per_instruction",
+            "dependency_chain_max_instructions",
+            "dependency_chain_mean_instructions",
+            "load_to_consumer_dependency_pairs",
+            "m_result_to_consumer_dependency_pairs",
+            "distinct_nonzero_source_registers",
+            "distinct_nonzero_destination_registers",
+            "source_register_references",
+            "x0_source_references",
+            "destination_register_writes",
+            "x0_destination_writes",
+            "direct_control_edges",
+            "control_flow_edge_count",
+            "backward_control_edges",
+            "basic_block_count",
+            "cyclic_scc_count",
+            "largest_cyclic_scc_instructions",
+            "semantic_arithmetic_ratio",
+            "semantic_shift_ratio",
+            "semantic_logic_ratio",
+            "semantic_compare_ratio",
+            "semantic_upper_ratio",
+            "immediate_count",
+            "immediate_negative_ratio",
+            "immediate_zero_ratio",
+            "immediate_abs_mean_normalized",
+            "immediate_abs_lt16_ratio",
+            "immediate_abs_16_255_ratio",
+            "immediate_abs_ge256_ratio",
+            "immediate_even_ratio",
+            "immediate_aligned4_ratio",
+            "immediate_aligned16_ratio",
+            "transition_alu_branch_ratio",
+            "transition_load_alu_ratio",
+            "transition_alu_store_ratio",
+            "transition_csr_csr_ratio",
+            "transition_atomic_alu_ratio",
+            "transition_m_branch_ratio",
+            "transition_branch_branch_ratio",
+            "transition_compressed_to_compressed_ratio",
+            "configuration_rv32im",
+            "configuration_rv32ima",
+            "configuration_rv32imac",
+            "configuration_rv32imac_zicsr_zifencei",
+            "configuration_rv32imac_zicsr_zifencei_priv_m",
+            "configuration_rv32imc"
+          ],
+          "schema_predictor_count": 77
+        }
+      },
+      "same_inner_grouped_selection_and_candidate_grids": true,
+      "same_outer_folds_seeds_and_authorized_rows": true
+    },
+    "inner_selection": "Within each outer-training partition, sort groups by SHA-256('stage16.2-inner-v1|' + outer_fold_index + '|' + group_id); reserve the first max(1, ceil(20 percent of group count)) groups for inner validation, provided at least 2 fitting groups remain. All preprocessing, hyperparameter selection, calibration, and thresholds use only the remaining outer-training groups. Outer-fold labels are accessed only once for scoring.",
+    "missing_prediction": "Reject the policy run if any applicable, supported target lacks a finite prediction. Never impute missing predictions as zero. Unsupported/inapplicable targets are masked with explicit state.",
+    "model_features": [
+      "program_bytes",
+      "unique_byte_values",
+      "configuration"
+    ],
+    "model_selection_scope": "Per simulator/bin for coverage; per simulator for cost. No pooled simulator fit. No evaluation-label-based choice.",
+    "outer_evaluation": "Five deterministic group folds over the 196 historical training logical tests only. Sort group IDs by SHA-256('stage16.2-outer-v1|' + group_id); in that order place each whole group in the currently least-populated fold, ties by fold index. Balance logical-test counts only; labels do not influence assignment.",
+    "rare_fallback": "No row-level resampling. If an inner fold has fewer than 5 positives or 5 negatives, skip fitted-model calibration/threshold selection for that fold. If pooled inner validation lacks either class or training support is < 10 observations, use smoothed prevalence and mark insufficient_support. If an outer fit contains one class, use smoothed constant probabilities.",
+    "selection_rule": "Per simulator and bin, select lowest mean inner-validation Brier among candidates with both classes; tie order is smoothed baseline, logistic, tree, forest, then lexicographic hyperparameter tuple. Cost model selection is per simulator by inner-validation MAE; ties median, ridge, tree.",
+    "toolbox_functions_confirmed_in_existing_source": [
+      "fitctree",
+      "fitcnb",
+      "TreeBagger",
+      "fitrtree"
+    ],
+    "toolbox_functions_not_assumed": [
+      "fitclinear",
+      "fitcensemble",
+      "fitrlinear",
+      "bayesopt",
+      "fitPosterior"
+    ]
+  },
+  "stage16_7a_acquisition": {
+    "acquisition": {
+      "batch_size": 1,
+      "full_pool_round_limit": 32,
+      "initial_reveal": "none; only a selected candidate is revealed before the next round",
+      "ordering": "apply the Stage 16.5 random policy once per simulator/feature-set view to ascending logical IDs; select a seeded no-replacement permutation prefix; outcomes do not alter this policy order",
+      "policy_name": "random",
+      "policy_seed": 16701,
+      "retraining": "refit and regenerate candidate predictions after each individual reveal; no batched future labels enter a fit",
+      "smoke": {
+        "coverage_bin_rule": "for the bounded MATLAB fit, use the lexicographically first reachable bin applicable to the fixed smoke configuration with at least 10 observed historical training labels and both classes in each simulator; select using only authorized Stage 10 training labels, record bin before development outcome access",
+        "feature_sets": [
+          "control",
+          "enriched"
+        ],
+        "logical_ids": [
+          "stage16_dev:dev_dependency_redirect_16102100",
+          "stage16_dev:dev_csr_fencei_16112100",
+          "stage16_dev:dev_irq_divider_16122100",
+          "stage16_dev:dev_atomic_divider_16132100",
+          "stage16_dev:dev_fault_restart_16142100",
+          "stage16_dev:dev_dependency_redirect_plus_load_use_16103100",
+          "stage16_dev:dev_csr_fencei_plus_compressed_redirect_16113100",
+          "stage16_dev:dev_atomic_divider_plus_store_load_16123100",
+          "stage16_dev:dev_fault_restart_plus_control_redirect_16133100"
+        ],
+        "maximum_acquisition_rounds": 2,
+        "selection_rule": "replicate_index=1 in each ordered v1.3.12 A_known and C_mixtures family array; fixed before outcome access",
+        "simulators": [
+          "xsim",
+          "verilator"
+        ]
+      }
+    },
+    "boundaries": {
+      "fresh_execution_adapter": "separate opt-in command may pass only selected identities to the existing runner; disabled and not invoked in Stage 16.7A smoke",
+      "learner_selector_access": "candidate static metadata and predictions are policy-visible; development labels/costs are accessible only through reveal_selected after selection; unselected reads are denied and audited",
+      "offline_replay": "uses the two validated saved observation exports; reports replay of saved evidence and never calls it a new simulator execution",
+      "simulator_join": "separate acquisition ledger per simulator; reject duplicate IDs, cross-simulator outcome joins, and feature-set/model mismatch"
+    },
+    "budgets_and_stopping": {
+      "effective_max": "min(configured test-count budget, remaining candidates, 32)",
+      "full_test_count_ladder": [
+        5,
+        10,
+        20,
+        40
+      ],
+      "initial_set_counts": true,
+      "observed_cycle_accounting": "record selected simulator's actual cycles only after selected-only reveal; retain overrun and budget_exhaustion explicitly; no hard-budget guarantee",
+      "round_stop": [
+        "candidate_pool_exhausted",
+        "configured_test_count_budget_reached",
+        "smoke_two_round_limit",
+        "fatal_contract_or_hash_error"
+      ]
+    },
+    "fit": {
+      "calibration_and_threshold": "reuse s16_4_fit_calibration, s16_4_apply_calibration, and s16_4_threshold; calibration and threshold use only inner-validation predictions/labels in currently permitted historical/acquired population; insufficient support retains frozen identity-calibration/fallback statuses",
+      "cost": "no future development cost is passed to learner or selector; simulator-specific observed cycles are revealed only after selection and counted exactly; the smoke uses test-count budget only",
+      "coverage_model_selection": "Stage 16.4 inner_selected procedure and frozen four-family candidate grid, parameter order, seed set, Brier selection and tie rule; one grouped inner split per round, no outer five-fold screening",
+      "environment": "MATLAB R2025a; Python controls replay, selected-only reveal, serialization, and access audit; Python performs no fitting",
+      "feature_sets": "control and enriched v1.4 use the exact Stage 16.4 production loader, feature order, configuration encoding, train-only missingness handling and preprocessing helpers",
+      "rng": "Stage 16.4 frozen seeds [16101,16102,16103] for candidate model fitting; policy permutation seed 16701; record RNG/source/input contracts at each round",
+      "uncertainty": "log forest disagreement only when the selected fitted model supports it; also log frozen Stage 16.5 Bernoulli probability ambiguity as ambiguity, never calibrated epistemic uncertainty; missing/abstaining predictions remain unavailable"
+    },
+    "grouping_and_roles": {
+      "forbidden_fit_roles": [
+        "historical_validation",
+        "historical_test",
+        "development_unselected",
+        "final_evaluation"
+      ],
+      "inner_partition": "keep every transitive component together; sort component IDs by SHA-256('stage16.2-inner-v1|' + 1 + '|' + component_id), reserve first max(1,ceil(0.20*component_count)) components for inner validation if at least two fit components remain",
+      "known_family_overlap": "20 known-family development identities remain marked cross-role contaminated and are eligible only as acquired development rows; they are not independent evaluation observations",
+      "mixture_groups": "12 mixture identities remain grouped by frozen transitive components; no row-wise split within a component",
+      "permitted_fit_roles": [
+        "historical_train",
+        "development_acquired_by_prior_round"
+      ],
+      "source": "frozen transitive exact/near-duplicate audit in the v1.3.12 development output, joined to Stage 10 group assignments"
+    },
+    "performance_claims": "none; no independent probe population; acquisition-pool traces are descriptive only",
+    "population": {
+      "development_acquisition_pool": "exact 32 identities in the frozen v1.3.12 development manifest; XSim and Verilator observations remain separate and counterpart IDs are paired by exact logical identity",
+      "evaluation_probe": "none; learning curves and smoke outputs are descriptive acquisition-pool records only, never held-out improvement",
+      "historical_initial_training": "exact 196 Stage 10 split=train identities only; only authorized training coverage labels and simulator-specific cycle targets; no validation/test values",
+      "initial_development_labeled_subset": [],
+      "pool_initial_state": "empty; historical training labels initialize model fitting but do not count as development-pool coverage"
+    },
+    "scope": "acquired-only development integration and bounded offline replay; no final-evaluation access, no RTL execution, no full policy experiment",
+    "source_compatibility": {
+      "dispatch": "Stage 16.7A input validation accepts the documented Stage 16.6 source successor only when its raw bytes match the sealed v1.3.12 execution_sources digest; every other Stage 16.4 input, source, protocol, export and schema hash remains exact. The original v1.1 hash and protocol are unchanged.",
+      "legacy_check": {
+        "historical_expected_sha256": "c1ae71081cf9350553a56965f28f2424c7fcc38103ccdcfb19dc1fd06bdb142c",
+        "path": "scripts/simulation/run_stage7_enabled.py",
+        "protocol": "documentation/machine_learning/stage16/protocol_v1_1/protocol.json"
+      },
+      "outcome_access_at_amendment": "none; failed attempt stopped in historical training preflight before development export parsing",
+      "reason": "The Stage 16.4 protocol predates the guarded Stage 16.6 development runner update. The runner update is separately sealed by v1.3.12 and does not alter Stage 16.4 dataset bytes or model helpers.",
+      "status": "FROZEN_PRE_OUTCOME_ACCESS",
+      "successor_check": {
+        "exact_raw_sha256": "6d40c227df8eff8f59e5f98a70184cc2bbbcd36d7697f04a9aba4df2ef06c507",
+        "path": "scripts/simulation/run_stage7_enabled.py",
+        "protocol": "documentation/machine_learning/stage16/protocol_v1_3_12/protocol.json",
+        "protocol_sha256": "3eee1108f5c8d91b7bbb390a18cdadc9f05c6783fda8206a8a41724d29ba26b7"
+      }
+    },
+    "timing": "specified after saved development outputs were validated and before outcome values are read by this acquisition implementation",
+    "validated_input_raw_sha256": {
+      "development_manifest": "934c51b906ce6d4d6103a4b989af5ce83503068f44ee377cfecd14f3c4ba8777",
+      "duplicate_group_audit": "7fef24188e135fefbbd367f278e1c1b9e1d96f98a5834773e02ce20bc2a453c8",
+      "pre_execution_metadata": "96a470aa22dfb4e0588ea25645aaeed1b0815dbb081dd4fa188d70f3b6f5c222",
+      "static_auxiliary_features": "4d81dbd91b13263443d2562ccfb99085453b3db2d69403f9b3c9b03e6670973a",
+      "verilator_observation_export": "7dcae23a7842e66adf2e8e8bd52850bc85c9c850e27cda1b061e6ec6570673df",
+      "xsim_observation_export": "55aaa2acd72b9974225a78a5dafd54ee8a59f0b9f7f9613d9d166d6d5bd0cc71"
+    }
+  },
+  "stage16_7b_final_freeze": {
+    "field_change_log": [
+      "Define final model fit as 196 historical training plus all 32 authorized development identities, separate from Stage 16.7A round-specific acquired fits; explicitly exclude pilots, historical validation/test, and final evaluation.",
+      "Freeze full-union transitive-group inner selection, fallback, calibration, threshold, and final refit rules using existing Stage 16.4 helpers and grids.",
+      "Freeze per-simulator coverage/cost bundles for all four declared control/enriched feature combinations and mark two as primary, two diagnostic.",
+      "Define predictor-only input/output schemas, abstention and applicability eligibility, uncertainty labels, static/adaptive order freezing, and the pre-outcome model freeze gate.",
+      "Pin current authorized training/development inputs, corrected Stage 16.4 comparison reference, and production helper source bytes; final-evaluation data remain absent."
+    ],
+    "final_outcome_access_gate": {
+      "access_order": "Static predictions/orders are saved and sealed before final outcomes. Adaptive outcomes are revealed only through a selected-identity gate, logged before those labels/costs enter a later update. Final-pool union is evaluator-only.",
+      "final_evaluation_data": "None generated or read in this amendment or bounded tests.",
+      "refuse": [
+        "missing or invalid freeze seal",
+        "model/input/source hash mismatch",
+        "incomplete applicable prediction keys",
+        "duplicate or misaligned identities/bins",
+        "unexplained nonfinite/out-of-range probabilities",
+        "unselected outcome read",
+        "attempt to fit or tune after final access"
+      ],
+      "required_before_access": "A sealed final bundle manifest must bind protocol v1.5.0, exact bundle/model/preprocessing/calibration/threshold/cost-radius/policy/initial-state/budget/source/input hashes and a complete keyed inference validation PASS."
+    },
+    "fit_tasks": {
+      "cost": "Separate per-simulator, per-feature-set cycle model; feature sets control and enriched_v1_4.",
+      "coverage": "Separate per-simulator, per-feature-set selected inner model for every reachable dictionary target; feature sets control and enriched_v1_4; exactly 277 reachable targets, with explicit inapplicable/unsupported/unavailable/abstention states.",
+      "declared_policy_pairs": {
+        "primary": [
+          [
+            "control",
+            "control"
+          ],
+          [
+            "enriched",
+            "enriched"
+          ]
+        ],
+        "secondary_diagnostic_only": [
+          [
+            "control",
+            "enriched"
+          ],
+          [
+            "enriched",
+            "control"
+          ]
+        ],
+        "selection": "report all declared combinations; no retrospective winner selection"
+      },
+      "no_posthoc_pair_selection": true,
+      "simulators": [
+        "xsim",
+        "verilator"
+      ]
+    },
+    "grouped_selection": {
+      "algorithm": "s16_4_inner_groups over the union's transitive component IDs; SHA-256('stage16.2-inner-v1|' + 1 + '|' + component_id), sorted ascending; reserve first max(1,ceil(0.20*component_count)) whole components if at least two fitting components remain.",
+      "calibration": "Use s16_4 Platt calibration only on inner-validation predictions/labels when n>=10 and both classes have >=5; otherwise retain explicit identity calibration status. Final selected model is then refit on all allowed observed labels. Never refit calibration using final-evaluation outcomes.",
+      "cost_model_selection": "Frozen s16_4_tune_cycle: minimize inner-validation MAE; ties follow family/grid order median, regularized_ridge lambda [0.001,0.01,0.1], shallow_regression_tree max_splits [4,8] × min_leaf [5,10]. All seeds 16101.",
+      "cost_rare_support": "Fit only finite positive observed cycles. No targets means explicit cost abstention; median is the fallback for ridge support<2 or tree support below min_leaf using the production helper.",
+      "coverage_grid": {
+        "constant_seed": 16101,
+        "regularized_logistic_lambda": [
+          0.001,
+          0.01,
+          0.1
+        ],
+        "shallow_decision_tree_max_splits": [
+          4,
+          8
+        ],
+        "small_random_forest_min_leaf": [
+          3,
+          5
+        ],
+        "small_random_forest_seeds": [
+          16101,
+          16102,
+          16103
+        ],
+        "small_random_forest_trees": 10
+      },
+      "coverage_model_selection": "Frozen s16_4_tune_coverage: lowest inner-validation Brier; fixed family order smoothed_prevalence_constant, regularized_logistic, shallow_decision_tree, small_random_forest; ties retain first family/grid candidate; numerical-only recoverable errors per s16_4_is_recoverable_fit_error, all dispatch/configuration/data/toolbox errors fatal.",
+      "coverage_rare_support": "If no observed applicable labels, explicit abstention. If fewer than 10 full-population observed applicable labels, fewer than two inner-fit labels, empty inner validation, or single-class inner validation, use s16_4 smoothed prevalence fallback. Nonconstant family fit with single-class fit labels uses s16_4 single-class smoothed constant. No zero-fill for missing/unavailable labels.",
+      "cycle_interval": "Use s16_4_cycle_oof_residuals on inner-fit groups only with four deterministic transitive-group folds (SHA-256('stage16.4-cycle-cal-v1|' + group_id), size-balanced in sorted order), then s16_4_conformal_radius at nominal 0.90, rank min(n,ceil((n+1)*0.90)). Require >=5 groups and residuals; otherwise interval unavailable. Empirical intervals have no guarantee beyond documented exchangeability/support assumptions.",
+      "no_row_split": true,
+      "preprocessing": "Fit numeric median imputation, all-missing/constant removal, mean/standard-deviation scaling, and sorted configuration one-hot levels on inner-fit components only for selection; refit on the full authorized target population for deployment. Missing values remain missing until the production preprocessor handles them; no execution-derived inputs.",
+      "seed_contract": "Coverage candidate seeds [16101,16102,16103], constant seed 16101; cycle seed 16101; RNG generator twister. Record actual deterministic state and exact helper/source hashes.",
+      "threshold": "Use s16_4 threshold grid [0.25,0.5,0.75], maximize inner-validation balanced accuracy, ties nearest 0.5 then lower threshold; default 0.5 with explicit status when class support is insufficient."
+    },
+    "inference_and_eligibility": {
+      "adaptive_selection": "Freeze scorer/update algorithm and settings; calculate scores from pre-reveal predictions and revealed history; recompute only after selected outcomes are revealed.",
+      "applicability": "Emit one keyed row for every candidate × simulator × declared coverage/cost feature pair × each of 277 reachable bins. Inapplicable rows are explicit and unscored. Applicable finite probability in [0,1] is eligible. Abstention/unavailable probability is null and ineligible; never zero-imputed. Report matched eligibility and abstention counts.",
+      "cost": "Emit predicted cycles only with valid status; 90% empirical interval only when the grouped residual radius is supported. Future actual cycles are never selection or feasibility inputs. Overruns are recorded after selected outcome reveal.",
+      "full_pool_union": "Evaluator-only; forbidden in ranking, initialization, model fitting, or policy feasibility.",
+      "input_schema": "stage16.7b-predictor-input-v1: logical_id for joins only, known configuration, exact frozen feature schema/order and numeric static values or null missingness; no labels, coverage, ISS/reference trace, observed cycle, simulator result, or future outcome fields.",
+      "static_selection": "Persist prediction table and deterministic orders before evaluator outcome access.",
+      "target_success_probability": "Unvalidated and not exported; no success-probability claim without a separate preregistered and tested method.",
+      "uncertainty": "Forest disagreement only when the selected saved forest supports it; Bernoulli probability ambiguity remains a separate heuristic. Unsupported uncertainty is explicit and follows Stage 16.5 fixed policy eligibility rule; no calibrated epistemic claim."
+    },
+    "population": {
+      "cross_role_lineage": "Keep all transitive components intact. The audited 228-row union has 77 components, including four components shared by historical-train and development roles; those members are training inputs after development-label authorization, never independent evaluation cases.",
+      "development": {
+        "include_all": true,
+        "logical_identities": 32,
+        "role": "validated Stage 16.6B development observations"
+      },
+      "engineering_pilots": {
+        "include_in_fit": false,
+        "include_in_scored_evaluation": false,
+        "logical_identities": 8
+      },
+      "final_evaluation": {
+        "include_in_fit": false,
+        "outcome_access_until_freeze": "forbidden"
+      },
+      "final_fit_union": {
+        "per_simulator": true,
+        "unique_logical_identities": 228
+      },
+      "historical_test": {
+        "include_in_fit": false,
+        "outcome_access": "forbidden"
+      },
+      "historical_train": {
+        "logical_identities": 196,
+        "role": "Stage 10 split=train only"
+      },
+      "historical_validation": {
+        "include_in_fit": false,
+        "outcome_access": "forbidden"
+      },
+      "round_specific_acquired_model": "Stage 16.7A protocol v1.4.1 acquired-only model; distinct from the final 228-identity fit."
+    },
+    "source_and_input_hashes": {
+      "raw_sha256_inputs": {
+        "documentation/machine_learning/stage16/static_features_v1_4/schema.json": "d1048c125b33840b185158955a06b642db9bba28d1445249e7fde55c189163b7",
+        "reports/stage10_dataset/bin_dictionary.csv": "0b682f324dfcce80a20a53ba07acd2d1f4f1084d11ff2c6813b15c5c7c81b536",
+        "reports/stage10_dataset/coverage_labels.csv": "237f70896dfd3a410a4e0ebad78e68288d9352f36bd206d997713a22fb11d8ab",
+        "reports/stage10_dataset/execution_costs.csv": "dbdd75c30378ad99702eb5a42d97c0a71a298ac9f66c6148ac5fc727e0f4a5a8",
+        "reports/stage10_dataset/features.csv": "d1b8dd4876c5cd7537158e44ce7bbe176ea0c0edfd31f7f52d7f03ac240e1050",
+        "reports/stage10_dataset/manifest.json": "2fe6d918073892743b30013d671f64a40a8a1c744ea31c5611919eeea94253f0",
+        "reports/stage10_dataset/split_assignments.csv": "f78176631ed275ddc154144de0d18826b738cb2f5f22ee6487d46d42543be123",
+        "reports/stage16_3_static_features_v1_4/feature_provenance.csv": "8803b73d65ae72a81788d5657f6e4db2a2018c2ea5f13379ae37cce368955ac0",
+        "reports/stage16_3_static_features_v1_4/feature_validity.csv": "b39d2e356da661995a9be5ef591ff502e7adab30c6bb8b7c4ac5c838828e151e",
+        "reports/stage16_3_static_features_v1_4/features.csv": "4bc914d5e2e6fa1cba88ec9171413348426533b2dbe9a1b48435b32e17fe9467",
+        "reports/stage16_3_static_features_v1_4/manifest.json": "4e9db3c05206c9f889eca40cab11a965dd00e6ffd5a6a23a775da4d291166d3a",
+        "reports/stage16_4_screening_comparisons/run_20261118T_corrected_four_family_saved_compare_v4/comparison_manifest.json": "1021a73342c9fe5ca12f243dad99949a42d78e69549da58692b212406a8b6b4e",
+        "reports/stage16_6b_development/run_20261118T_dev32_v1_3_12/development_manifest.json": "934c51b906ce6d4d6103a4b989af5ce83503068f44ee377cfecd14f3c4ba8777",
+        "reports/stage16_6b_development/run_20261118T_dev32_v1_3_12/duplicate_group_audit.json": "7fef24188e135fefbbd367f278e1c1b9e1d96f98a5834773e02ce20bc2a453c8",
+        "reports/stage16_6b_development/run_20261118T_dev32_v1_3_12/iss_reference_manifest.json": "8cf3e09d6f3fb017c7270dea8d0f3bad9958f860ff371a0aa9e9c04d4fd62cc6",
+        "reports/stage16_6b_development/run_20261118T_dev32_v1_3_12/pre_execution_metadata.json": "96a470aa22dfb4e0588ea25645aaeed1b0815dbb081dd4fa188d70f3b6f5c222",
+        "reports/stage16_6b_development/run_20261118T_dev32_v1_3_12/static_auxiliary_features.json": "4d81dbd91b13263443d2562ccfb99085453b3db2d69403f9b3c9b03e6670973a",
+        "reports/stage16_6b_development_observations/run_20261118T_dev32_v1_3_12_verilator.json": "7dcae23a7842e66adf2e8e8bd52850bc85c9c850e27cda1b061e6ec6570673df",
+        "reports/stage16_6b_development_observations/run_20261118T_dev32_v1_3_12_xsim.json": "55aaa2acd72b9974225a78a5dafd54ee8a59f0b9f7f9613d9d166d6d5bd0cc71"
+      },
+      "raw_sha256_production_helpers": {
+        "scripts/machine_learning/stage16/static_features.py": "126cc4d8c48063ea249a4856abd29a311dd74911a94fad4f1edddceb71c029ab",
+        "scripts/machine_learning/stage16_4/s16_4_apply_calibration.m": "080e253bad5f965c553e52896c5c5cf4ab717702137463895b93bdd075ee013b",
+        "scripts/machine_learning/stage16_4/s16_4_conformal_radius.m": "917cac97fa1927f1779088b4b7dbc62d4b7039e89b58a073b150332337e57165",
+        "scripts/machine_learning/stage16_4/s16_4_coverage_model_settings.m": "c3c06fb8233d53f4ac6a29247bfa82df7c1d7648e2e9d2c5b807d6c1b8c3af5b",
+        "scripts/machine_learning/stage16_4/s16_4_cycle_oof_residuals.m": "d225ac2c9af67dd5c65600384da6506e235197e550f5fc1afa7161c1f599b5ca",
+        "scripts/machine_learning/stage16_4/s16_4_fit_calibration.m": "026b300cc6e34e0dc42b21844a18fafa838d85007bdc219bd9d8e33423bce7da",
+        "scripts/machine_learning/stage16_4/s16_4_fit_coverage.m": "932b2d2db7b77aee2279395d6c0ac7d5432e6a64d5a4f1f8c0cffc3301e847ad",
+        "scripts/machine_learning/stage16_4/s16_4_fit_cycle.m": "dae9f462f3c365c22568e899a164732918e74cfb8f5e903e8e60d28ca9176fe4",
+        "scripts/machine_learning/stage16_4/s16_4_inner_groups.m": "b3e018e596890ccdbc362ca986243c5ae07a367871e64552bc78a55723e7a34e",
+        "scripts/machine_learning/stage16_4/s16_4_is_recoverable_fit_error.m": "e3ce1460d2b5181199bbd596966de4484e70c2cdc01dd48a20ee0f71819ce5e0",
+        "scripts/machine_learning/stage16_4/s16_4_predict_coverage.m": "b5cb6906af5d7848ae61942c056721a460487dc1d962196468dff645c0ecbc9a",
+        "scripts/machine_learning/stage16_4/s16_4_predict_cycle.m": "a4793c85eb539efff366efcfd020df936a49878f2cdee39d422ed7adab4b054a",
+        "scripts/machine_learning/stage16_4/s16_4_prediction_uncertainty.m": "4e9571c3190462275299a5debe1d0320a27da9bdb2941edc2246041e82598f93",
+        "scripts/machine_learning/stage16_4/s16_4_preprocess_apply.m": "dd788d7b94a6fe44bba3ad887f5556b1cf902f595a203bd2ad97b5efabd27f3c",
+        "scripts/machine_learning/stage16_4/s16_4_preprocess_fit.m": "7de135f58b4d3ae0327940f76625c83c931f1fd805b6885956192a156aff9a02",
+        "scripts/machine_learning/stage16_4/s16_4_probability_ambiguity.m": "a7c7dc18e69344fb324188eb94331227cb83c3b365d6b5170bda876b2943850c",
+        "scripts/machine_learning/stage16_4/s16_4_threshold.m": "c6d31ae000a5e4dd77b3b83bf8e7759ace9f94cad7ae7795ca459290a45da3fd",
+        "scripts/machine_learning/stage16_4/s16_4_tune_coverage.m": "d1a1db34176a878da365d0dc64533590fd8370153cdac9eebd459fc6efc4c058",
+        "scripts/machine_learning/stage16_4/s16_4_tune_cycle.m": "32ffda7a5f5b64a28f8bbf2c8d8401acc6f720a5e97ebfb75061aca446d5ec6f",
+        "scripts/machine_learning/stage16_7a/acquired_replay.py": "fd03f89f5d6190b734bf46bd26fb749673fca53f52d38ec3edca19f8b87c8af3",
+        "scripts/machine_learning/stage16_7a/s16_7a_load_training.m": "cf2eb524ce916546a81a72f43dc52b429c11d3ab88ed79dd3ba3afdc21eab8c6",
+        "scripts/machine_learning/stage16_7a/stage16_7a_protocol_check.py": "ff9e720627167125da82bac15e8a9797dfd37e45403ba03173e8de16f3081874",
+        "scripts/simulation/stage9_coverage.py": "e617aaad021d5e5f436efddae8b8e0b7ededd79b2b24b63c2e2b6635d9223973"
+      }
+    },
+    "status": "FROZEN_BEFORE_PRODUCTION_FINAL_FITTING"
+  },
+  "static_heuristic": {
+    "decoder": "configuration-aware stage16.static_features.extract_static",
+    "encoding_diagnostics": {
+      "categories": [
+        "compressed_16",
+        "standard_32"
+      ],
+      "counted_as_semantic_classes": false
+    },
+    "formula": "number of distinct decoded semantic opcode classes + 0.01*min(CFG-reachable decoded static instruction count,100)",
+    "incomplete_decode": "score decoded classes/count only; mark partial_decode and retain decoder diagnostics",
+    "inputs": "Stage 15 image-map raw hash plus Stage 10 canonical payload hash/length and exact configuration",
+    "missing_or_zero_decodes": "score null, status unavailable, explicit reason; no proxy/imputation",
+    "schema": "separate auxiliary export; frozen 77-predictor schema unchanged",
+    "taxonomy": [
+      "add",
+      "sub",
+      "sll",
+      "slt",
+      "sltu",
+      "xor",
+      "srl",
+      "sra",
+      "or",
+      "and",
+      "addi",
+      "slli",
+      "slti",
+      "sltiu",
+      "xori",
+      "srli",
+      "srai",
+      "ori",
+      "andi",
+      "load",
+      "store",
+      "branch",
+      "direct_jump",
+      "indirect_jump",
+      "lui",
+      "auipc",
+      "mul",
+      "mulh",
+      "mulhsu",
+      "mulhu",
+      "div",
+      "divu",
+      "rem",
+      "remu",
+      "amoadd",
+      "amoswap",
+      "lr",
+      "sc",
+      "amoxor",
+      "amoor",
+      "amoand",
+      "amomin",
+      "amomax",
+      "amominu",
+      "amomaxu",
+      "fence",
+      "fencei",
+      "system",
+      "csr_imm",
+      "csr_reg",
+      "hint"
+    ]
+  },
+  "status": "FROZEN_FOR_PROSPECTIVE_DEVELOPMENT_ACQUISITION",
+  "targets": {
+    "absolute_coverage_denominator": 277,
+    "fractions": [
+      0.9,
+      0.95,
+      1.0
+    ],
+    "initially_satisfied": "retain as an explicit status and count in all denominators",
+    "not_attained": "retain in aggregate denominators",
+    "pool_union_visibility": "evaluator only; never ranking input",
+    "required_bins": "ceil(fraction * evaluator-only observed union size)",
+    "unknown_observations": "evaluable status reported separately; never treated as zero"
+  },
+  "version": "1.6.2",
+  "stage16_8a_prospective_evaluation": {
+    "status": "FROZEN_BEFORE_PROGRAM_GENERATION_OUTCOMES_NOT_GENERATED",
+    "timing": "Specified after historical development/model inspection and after the Stage 16.7B model freeze; before generating any of the 18 final program images, reference preparations, simulator outcomes, or labels.",
+    "holdout_claim": "The six exact assembly template structures are disjoint from the five known A templates and four C mixtures. Operation primitives are familiar RV32IMAC/CSR/atomic/control mechanisms; this is template-structure holdout, not unseen instruction-set or unseen-family generalization beyond those templates.",
+    "population": {
+      "families": [
+        "loop_carried_forwarding",
+        "mixed_width_boundary_control",
+        "csr_readonly_suppression",
+        "atomic_reservation_interference",
+        "fetch_boundary_precise_fault",
+        "branch_kill_younger_exception"
+      ],
+      "family_index": "zero-based in this exact array order",
+      "replicate_index": "one-based 1..3",
+      "programs_per_family": 3,
+      "program_count": 18,
+      "simulator_views": [
+        "xsim",
+        "verilator"
+      ],
+      "configuration": "rv32imac+zicsr+zifencei+priv-m",
+      "entry": "0x000",
+      "handler": "0x180",
+      "completion": "0x200; store 0x53544737 at 0xfffc then valid JAL x0,0 tail",
+      "completion_limit_cycles": 2000000
+    },
+    "seed_schedule": {
+      "base_hex": "0x16104000",
+      "arithmetic": "seed = base + family_index*0x10000 + replicate_index*0x100",
+      "integer": "unsigned 32-bit; overflow, duplicate seed, duplicate identity fail closed",
+      "operand_rng": "random.Random(seed); a=randrange(5,90), b=randrange(2,13), n=randrange(3,8); exact Python 3.11 implementation sealed"
+    },
+    "recipes": {
+      "loop_carried_forwarding": {
+        "intent": "bounded accumulation recurrence with loop-carried x9 and x10 dependencies; backward branch",
+        "operations": "li x8,n; li x9,a; li x10,0; loop: add x10,x10,x9; addi x9,x9,b; addi x8,x8,-1; bne x8,x0,loop; sw x10,0(x2)",
+        "registers": "x2=0x4000; x8 loop count; x9 recurrence value; x10 accumulator; x1 handler setup; x20-x21 handler; x30-x31 completion; x0 unchanged",
+        "bounds": "n in [3,7], b in [2,12], fixed word store in [0x4000,0x4004); no data-dependent target",
+        "expected_invariants": "loop executes exactly n iterations; accumulator consumes prior iteration's x9; sentinel then valid JAL x0,0 tail"
+      },
+      "mixed_width_boundary_control": {
+        "intent": "16-bit C.NOP at 0xfc followed by 32-bit ADDI at 0xfe spanning the 0x100 fetch-word boundary; C.BEQZ redirect at 0x102",
+        "operations": "li x8,0; li x9,0; .org 0xfc; c.nop; addi x8,x8,1; c.beqz x9,boundary_target; addi x10,x0,a; .org 0x110; boundary_target: addi x11,x8,b; jal x0,test_done",
+        "registers": "x8/x9/x10/x11 temporaries; handler x20/x21; completion x30/x31; x0 unchanged",
+        "bounds": "branch is assembler-relocated and skips x10 write; sparse code padding is metadata only; no data accesses",
+        "expected_invariants": "four-byte instruction starts at 0xfe and ends at 0x102; taken compressed branch reaches 0x110; valid completion tail"
+      },
+      "csr_readonly_suppression": {
+        "intent": "attempt CSRRW to read-only machine MISA CSR 0x301 and take one precise illegal-instruction trap",
+        "operations": "li x8,a; addi x9,x0,85; csrrw x9,0x301,x8; readonly_resume: addi x10,x0,b; jal x0,test_done",
+        "registers": "x8/x9/x10 source/destination; handler x20=mcause and x21=resume MEPC; x1 mtvec; x30/x31 completion; x0 unchanged",
+        "handler": "at 0x180 read mcause; la x21,readonly_resume; csrrw mepc,x21; mret",
+        "bounds": "fixed 32-bit CSR instruction; exactly one expected trap; no memory access except completion mailbox",
+        "expected_invariants": "read-only write is suppressed; trap resumes at label after CSR; destination x9 retains sentinel 85"
+      },
+      "atomic_reservation_interference": {
+        "intent": "same-hart ordinary SW between LR.W and SC.W invalidates the reservation",
+        "operations": "x2=0x4000; li x3,a; sw x0,0(x2); lr.w x4,(x2); sw x3,0(x2); addi x5,x4,b; sc.w x6,x5,(x2); sw x6,4(x2); lw x7,4(x2)",
+        "registers": "x2 base; x3 stored interference value; x4 LR; x5 SC data; x6 status; x7 loadback; handler x20/x21; completion x30/x31; x0 unchanged",
+        "bounds": "aligned accesses only in [0x4000,0x4008); no interrupts or faults",
+        "expected_invariants": "LR precedes interfering store, then SC; expected SC failure status is architectural feedback, not a generator filter; valid completion tail"
+      },
+      "fetch_boundary_precise_fault": {
+        "intent": "store sentinel bytes at 0xfffc, then perform 32-bit instruction fetch from 0xfffe; the sentinel upper half supplies a 32-bit prefix and next halfword is out of memory",
+        "operations": "li x30,0x10000; li x31,0x53574737; sw x31,-4(x30); li x8,0xfffe; jalr x0,0(x8); handler resumes at fetch_resume; completion later overwrites mailbox with 0x53544737",
+        "registers": "x30 mailbox base; x31 sentinel; x8 fetch target; handler x20 mcause and x21 resume label; x1 mtvec; x0 unchanged",
+        "handler": "at 0x180 read mcause; la x21,fetch_resume; write mepc; mret",
+        "bounds": "one deliberate instruction access boundary fault at 0x10000; no other accesses outside mailbox; recover to fixed label",
+        "expected_invariants": "The pre-fault word at 0xfffc has upper halfword 0x5357 whose low two bits are 11, so fetch at 0xfffe begins a 32-bit instruction and faults fetching the next halfword at 0x10000; handler records cause and resumes at fetch_resume. Completion overwrites the mailbox with 0x53544737."
+      },
+      "branch_kill_younger_exception": {
+        "intent": "taken older BEQ is immediately followed by a younger misaligned LW whose exception must be killed",
+        "operations": "li x8,0; beq x8,x0,branch_target; lw x9,1(x0); addi x10,x0,a; branch_target: addi x11,x0,b; jal x0,test_done",
+        "registers": "x8 branch condition; x9 younger destination; x10 wrong-path marker; x11 target marker; handler x20/x21; x0 unchanged",
+        "handler": "at 0x180 records mcause and advances MEPC by 4 for the fixed-width LW before MRET, providing a bounded recovery path if the exception is not killed",
+        "bounds": "one fixed misaligned address at 1; branch target is label-relocated; no loop or unbounded access",
+        "expected_invariants": "BEQ is taken; younger LW exception is architecturally suppressed in the intended pipeline case; valid completion tail"
+      }
+    },
+    "shared_assembly_contract": {
+      "clobbers": "only family-listed temporaries, x1 setup, x20-x21 trap scratch, x30-x31 completion scratch; x0 preserved; no ABI preservation claim",
+      "labels": "assembler-relocated direct branches/jumps; la fixed two-instruction relocation for trap return",
+      "handler_return": "direct mtvec=0x180; MRET; only family-declared exception paths; no IRQ schedule",
+      "data_bounds": "only declared [0x4000,0x4008), deliberate fetch boundary at 0x10000, and completion mailbox [0xfffc,0x10000); no unintended accesses or data-derived targets",
+      "source_to_image": "assemble using sealed RV32C/A assembler configuration; regenerate source/image twice and require exact bytes; code regions from assembler layout only"
+    },
+    "grouping": "unchanged from v1.0/v1.1: same preregistered template family, normalized source SHA-256, exact image SHA-256, equal-length byte Hamming <= ceil(0.02*n), transitive; simulator counterpart is one logical identity; common generator utility alone creates no group; contaminated components retained but excluded from final scoring without replacement.",
+    "feature_and_prediction_contract": {
+      "predictors": "Exact 71 non-configuration numeric predictors in v1.4 schema order; six known_configuration indicators are excluded because configuration is passed separately. No v1.4 schema/model changes. Missing predictor values remain null/NaN; identities, family, seed and hashes do not enter predictor vectors.",
+      "auxiliary": "v1.2 established configuration-aware semantic opcode-class heuristic; separate export, no v1.4 schema/model changes",
+      "models": "unchanged recovered v1.5 bundle, its four feature/cost pairs, calibration, thresholds, uncertainty and abstention rules; no fitting/retuning",
+      "simulator_views": "separate xsim/verilator predictions; all declared model pairs retained"
+    },
+    "policy_and_access": "Inherit v1.2 policy names, parameters, seeds, tie-breaks, initial-state and budgets verbatim. Save pre-outcome predictions and static-policy orders. Freeze adaptive scoring/update implementation; recompute only after selected reveal. The outcome gate requires this v1.6 evaluation seal and permits selected-only reads. Full-pool unions and actual costs remain evaluator-only.",
+    "change_log": [
+      "Add exact six held-out assembly recipes and their register, layout, control-relocation, handler, bounds, and architectural-intent contracts.",
+      "Freeze 18-program family/replicate indexing and B seed schedule implementation details.",
+      "Require source/image/generator metadata and static-only preparation/inference before outcomes.",
+      "Bind the existing v1.5 model bundle without changing model, feature, policy, calibration, uncertainty or budget choices.",
+      "Explicitly distinguish template-structure holdout from new seeds or familiar-operation mixtures."
+    ],
+    "generator": {
+      "path": "scripts/machine_learning/stage16_8a/final_evaluation_corpus.py",
+      "raw_sha256": "80a2e8f2ec1b375c62d544758691833d8220d9ab866625279aea21094eb9cec8",
+      "source_snapshot": "documentation/machine_learning/stage16/protocol_v1_6_2/source_snapshot/final_evaluation_corpus.py"
+    },
+    "generator_dependencies": {
+      "scripts/simulation/rv32c_asm.py": "707a4e1382d42934161f9eb270244b1331feafbaf1a25ba4a0114ff5879d07ab",
+      "scripts/simulation/stage8_scenarios.py": "d311bd600f2723ff8a786ac38a32ed55c3fbe9b3637fdd9cb196b94b3b4b31b6",
+      "scripts/machine_learning/stage16/static_features.py": "126cc4d8c48063ea249a4856abd29a311dd74911a94fad4f1edddceb71c029ab",
+      "scripts/machine_learning/stage16_6a/pilot_corpus.py": "5ee75e32e92433f838a1afcd973e0d7c1734060fd75b85a3f59a2cd40095e7b9",
+      "scripts/machine_learning/stage16_5/static_heuristic.py": "8df123218e8f80496e5843e7cf5176b8929466a2e4d19df3aec0c898b25e771e",
+      "scripts/machine_learning/stage16_7b/s16_7b_infer_final.m": "89b720d13e379e862ef8679321ba44bfaeabc66f1fa8877383eaae69543eff3f",
+      "scripts/machine_learning/stage16_7b/validate_final_predictions.py": "8ac44e656bcc381f251a98d1ed2fe05840a9f19e4a7a06379e92968b9b5c7d6c",
+      "scripts/machine_learning/stage16_7b/verify_final_bundle.py": "fd0e7edc05f4275d1e7aca669ef0d9484fdbabd28b4510c99934aadf3010683f",
+      "scripts/machine_learning/stage16_7b/final_gate.py": "0b0f011cc2a11693ae73cb55e208275d6ebdd6dbf171d2603359dd38fbc90542"
+    },
+    "model_freeze": {
+      "path": "reports/stage16_7b_final_models/run_20261118T_final_228_fit_v1_recovered_v4/model_freeze_record.sha256",
+      "sha256": "c966e29a3e59183927cba2405fce1f887d2172078eaa7fc6cee2441ff53b4c22",
+      "bundle_sha256": "1df3e940351608bfd59e1bdafe7e292ed6077af3995c3aa1b1f5f98c8e83d011"
+    },
+    "outcome_boundary": {
+      "final_programs_executed": false,
+      "iss_preparation": false,
+      "rtl_simulation": false,
+      "reference_traces": false,
+      "coverage_labels": false,
+      "actual_costs": false
+    },
+    "generator_correction": {
+      "reason": "Engineering inspection established that 0x5354 at 0xfffe has low instruction-length bits 00 and does not form the declared 32-bit boundary fault.",
+      "correction": "Use pre-fault word 0x53574737 so upper halfword 0x5357 has low bits 11; after handler recovery the normal completion marker 0x53544737 overwrites the mailbox.",
+      "scope": "fetch_boundary_precise_fault recipe only; no model, policy, seed, grouping, target or other family recipe changes",
+      "prior_preoutcome_attempt": "reports/stage16_8a_preparations/run_20261118T_final18_preoutcome_v2; preserved, no ISS/simulator/outcomes were produced",
+      "protocol_choices_changed": false
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_id": "stage16.9a-computational-qualification-addendum-v1",
+  "status": "HOLD_PREDICTED_CYCLE_COMPARISONS_PROVISIONAL",
+  "authoritative_evaluation": "reports/stage16_8c_evaluation/run_frozen_final_v7",
+  "authoritative_evaluation_report_sha256": "7d632632f6decd3dec680df4541190274397d3b415c47c039c30b95ce5f733f6",
+  "finding_type": "computational_policy_fidelity_mismatch",
+  "finding": "The frozen Stage 16.5 take_predicted_cycle_budget helper continues through the ranking after a candidate does not fit the remaining predicted-cycle allowance. Stage 16.8C instead stops the trajectory at the first ranked candidate whose predicted cost would exceed the remaining allowance.",
+  "source_evidence": {
+    "frozen_helper_path": "scripts/machine_learning/stage16_5/policy_replay.py:300",
+    "frozen_helper_sha256": "3dbfda55f21e579138ef589fce61320c20e7aae8acd6d0c728449ad9c36472f5",
+    "stage16_8c_evaluator_path": "scripts/machine_learning/stage16_8c/evaluate.py:347",
+    "stage16_8c_evaluator_sha256": "30065fd13b9e2d8f38ef589fce61320c20e7aae8acd6d0c728449ad9c36472f5",
+    "protocol_path": "documentation/machine_learning/stage16/protocol_v1_6_5/protocol.json",
+    "protocol_sha256": "4297daf337a5e10ecc0a671f49b7a10c1d4c6964b266d4f78bde77aabdf04b3e"
+  },
+  "scope": {
+    "budget_mode": "predicted_cycles_fraction",
+    "trajectories": 640,
+    "target_rows": 1920,
+    "affected_artifacts": [
+      "reports/stage16_8c_evaluation/run_frozen_final_v7/policy_runs.json",
+      "reports/stage16_8c_evaluation/run_frozen_final_v7/policy_results.json",
+      "reports/stage16_8c_evaluation/run_frozen_final_v7/evaluation_report.json",
+      "reports/stage16_9a_audits/run_final_results_v2/release_readiness_report.md"
+    ],
+    "affected_aggregate_claims": "Any policy totals or rates that combine the predicted-cycle mode with test-count or sequential observed-cycle modes are provisional. Predictive metrics, label masks, test-count trajectories, and sequential observed-cycle trajectories are outside this specific mismatch."
+  },
+  "selected_only_access": {
+    "result": "PASS",
+    "test": "Using the saved frozen XSim control/control inputs, the first Predicted marginal coverage selection was unchanged after replacing the labels and costs of all 17 unselected identities; each run logged one authorized reveal for the selected identity.",
+    "leakage_defect_found": false
+  },
+  "action_taken": "Recorded qualification only. The Stage 16.8C evaluation artifacts were not edited. No alternate selector was run and no affected policy outcome was recomputed.",
+  "release_readiness": "HOLD",
+  "remaining_limitations": [
+    "No policy-level duplicate-image or family-weighted sensitivity replay was performed.",
+    "Cycle prediction R-squared is negative and empirical 90% intervals are broad on 18 rows.",
+    "No measured host-runtime savings or calibrated target-success probability is available.",
+    "The corpus correction followed ISS inspection; corrected RTL was evaluated with models trained on earlier-revision observations."
+  ]
+}

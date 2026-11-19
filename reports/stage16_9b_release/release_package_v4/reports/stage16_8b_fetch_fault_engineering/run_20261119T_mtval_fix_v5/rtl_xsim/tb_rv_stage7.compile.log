@@ -1,0 +1,3 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/verification/environment/tb_rv_stage7.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_rv_core_stage7
+INFO: [VRFC 10-311] analyzing module tb_rv_pipe_stage7

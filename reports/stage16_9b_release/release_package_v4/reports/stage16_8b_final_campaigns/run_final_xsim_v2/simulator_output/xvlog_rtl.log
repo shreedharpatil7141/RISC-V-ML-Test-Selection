@@ -1,0 +1,58 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/verification/stage8/rv_stage8_components.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_s8_memory_driver
+INFO: [VRFC 10-311] analyzing module rv_s8_interrupt_driver
+INFO: [VRFC 10-311] analyzing module rv_s8_retirement_monitor
+INFO: [VRFC 10-311] analyzing module rv_s8_trap_monitor
+INFO: [VRFC 10-311] analyzing module rv_s8_csr_monitor
+INFO: [VRFC 10-311] analyzing module rv_s8_atomic_monitor
+INFO: [VRFC 10-311] analyzing module rv_s8_divider_monitor
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/packages/rv32_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/packages/rv_pipe_pkg.sv" into library work
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/decoder/rv_decoder.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_decoder
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/decoder/rv_imm_gen.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_imm_gen
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/decoder/rv32c_decompressor.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv32c_decompressor
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/register_file/rv_regfile.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_regfile
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/alu/rv_alu.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_alu
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/alu/rv_md_comb.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_md_comb
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/alu/rv_mul.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_mul
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/alu/rv_div_iter.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_div_iter
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/alu/rv_md_exec.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_md_exec
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/alu/rv_a_unit.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_a_unit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/alu/rv_branch_cmp.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_branch_cmp
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/control_unit/rv_control.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_control
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/memory/rv_lsu.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_lsu
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/core/rv_machine_state.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_machine_state
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/pipeline/rv_hazard_unit.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_hazard_unit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/pipeline/rv_forward_unit.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_forward_unit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/pipeline/rv_if_stage.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_if_stage
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/pipeline/rv_id_stage.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_id_stage
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/pipeline/rv_ex_stage.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_ex_stage
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/pipeline/rv_mem_stage.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_mem_stage
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/pipeline/rv_wb_stage.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_wb_stage
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/pipeline/rv_pipe_regs.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_pipe_regs
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/core/rv_core_single.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_core_single
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/RISC-V-ML-Test-Selection/rtl/core/rv_core_pipe.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv_core_pipe
