@@ -125,6 +125,7 @@ module rv_ex_stage
   always_comb begin
     ex_mem_next.valid      = id_ex.valid;
     ex_mem_next.pc         = id_ex.pc;
+    ex_mem_next.fetch_fault_addr = id_ex.fetch_fault_addr;
     ex_mem_next.raw_insn   = id_ex.raw_insn;
     ex_mem_next.insn       = id_ex.insn;
     ex_mem_next.ilen_bytes = id_ex.ilen_bytes;

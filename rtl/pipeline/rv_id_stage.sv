@@ -86,6 +86,7 @@ module rv_id_stage
   always_comb begin
     id_ex_next.valid     = if_id.valid;
     id_ex_next.pc        = if_id.pc;
+    id_ex_next.fetch_fault_addr = if_id.fetch_fault_addr;
     id_ex_next.raw_insn  = if_id.raw_insn;
     id_ex_next.insn      = if_id.insn;
     id_ex_next.ilen_bytes = if_id.ilen_bytes;

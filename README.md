@@ -1,129 +1,57 @@
-# Machine Learning-Based Test Selection for Accelerated Functional Coverage Closure in RISC-V Processor Verification
+# RISC-V ML Test Selection
 
-**Status:** Stages 3, 4, and 5 are complete and released on `main`; Stage 5 is marked by annotated tag `stage5-complete`. Separate Stage 5 XSim and Verilator runs each passed 248 cases, 496 ISS comparisons, 248 pipeline-to-golden traces, eight unit suites, and atomic checks. Verilator-only mutation evidence spans the original run, focused A01/A02 run, and A02 saved-evidence reanalysis; original INVALID records remain preserved, and the updated A02 classifier implementation check remains unexecuted. Results are finite directed verification, not full architectural compliance. No multi-hart/RVWMO, synthesis/timing, unsupported extension, or ML result is claimed. Stage 4 release is recorded by the annotated `stage4-complete` tag on `main`.
+This project evaluates whether static program features and learned coverage predictions can reduce the number of directed verification tests needed to cover a given pool. The active sources in this integration are derived from the frozen Stage 16 RC at `c15e8f99c8ae9ad66b7335eafddeaae052198e21`.
 
-## Overview
-A simulation-based verification project with independently modeled RV32IMC
-golden and pipeline cores plus a validated RV32A word-integer subset: LR.W,
-SC.W, and nine AMOs. RV32C uses mixed 16/32-bit fetch and preserves original
-PC, raw instruction bits, and length through retirement and precise fault
-reporting. C- and A-disabled modes preserve prior-stage behavior. The RV32IM
-multiplier is combinational; DIV/REM use a fixed 34-cycle iterative protocol
-with pipeline holds. A verification is single-hart, no-wait-state, and has no
-concurrent writer. Floating-point/Zc, CSR, privileged trap/interrupt machinery,
-and Zifencei are not implemented. Results do not claim full compliance,
-multi-hart/RVWMO validation, synthesis/timing evidence, or ML results.
+## Processor and verification
 
-## Toolchain
-Stage 3 simulation uses Vivado 2026.1 XSim on Windows or Verilator 5.x,
-Python 3, GNU make, and a C++ compiler under WSL. MATLAB work is planned and
-has no results in this Stage 3 package. **UVM is not used.** No FPGA hardware
-is required for the simulation evidence.
+The RTL includes a single-cycle reference core and a five-stage pipeline. The verification environment compares instruction retirement, traps, and coverage observations against an independent instruction-set simulator (ISS). Configuration controls the RISC-V extensions in use, including compressed instructions, multiply/divide, atomics, CSRs, and machine-mode behavior. The corrected split-parcel fetch path preserves the faulting instruction PC in `mepc` and reports the inaccessible second parcel at `pc + 2` in `mtval`. [Architecture](docs/ARCHITECTURE.md)
 
-## Layout
-| Folder | Contents |
+## ML method
+
+Predictors come from test images and declared configuration. The control view uses basic image features. The enriched view adds statically decoded instruction, dependency, and control-flow features. The MATLAB pipeline fits coverage classifiers and cycle regressors with group-aware development splits, training-only preprocessing, and explicit fallbacks and abstentions. The coverage-only policy ranks candidates by predicted marginal gain. Other saved policies use predicted cost or uncertainty, and the evaluator controls access to outcomes during replay. [Methodology](docs/METHODOLOGY.md)
+
+## Prerequisites and quick start
+
+Use Git for Windows, Git LFS, and Python 3.11 or newer. The commands use the per-user Python 3.11 path or the Windows Python launcher. Set `STAGE16_PYTHON_EXE` in CMD to override the executable. From the repository root in Windows CMD, run:
+
+```cmd
+scripts\project.cmd demo
+scripts\project.cmd verify
+scripts\project.cmd inference-preflight
+scripts\project.cmd predict --help
+scripts\project.cmd tests
+```
+
+The demo is a saved-result replay. Verification checks active-source hashes, dataset and result bindings, and the published saved evidence. The inference preflight verifies the local bundle and sealed predictor input and reports the MATLAB executable and active MATLAB paths. The separate prediction command launches native MATLAB on the sealed feature-only batch and validates its saved output. Native MATLAB R2025a inference completed on the sealed feature-only inputs and matched the sealed predictions byte for byte. Full retraining and fresh simulator reproduction remain unverified. The training preflight lists missing legacy refit prerequisites. [Usage and installation](docs/USAGE.md) · [Native prediction validation](docs/prediction_integration_provenance.json)
+
+## Data and model access
+
+```cmd
+scripts\project.cmd data training
+scripts\project.cmd data development
+scripts\project.cmd data evaluation
+scripts\project.cmd models
+```
+
+The published fit used 196 historical training identities and 32 development identities. The consumed final evaluation data is for saved analysis only. Keep it out of training, preprocessing fitting, calibration, and tuning. The access commands check published hashes and report exact local paths. On a fresh checkout, install Git LFS locally if needed and materialize the v4 payloads. Inference needs MATLAB R2025a and the Statistics and Machine Learning Toolbox. [Data schema and real example](data/README.md) · [Model access and LFS instructions](models/README.md)
+
+## Saved results and limits
+
+In one saved setting, ML preserved the final pool's observed coverage of **60/60 bins** with **10 tests rather than 18**. Random also reached 60/60 at the same 10-test budget for seeds **16502** and **16503**. Seed 16501 reached 56/60. The setting used XSim, control coverage and cost feature views, and an empty initial selection. The denominator is the observed bin union of that pool.
+
+Cycle prediction was weak. The final corpus comprised **18 identities, 15 unique images, and six families**. The comparison used paired saved simulator observations. Live active-learning deployment has not been demonstrated. The published saved checks passed with release readiness **HOLD_WITH_LIMITATIONS**. [Saved results](results/README.md) · [Evidence index](docs/EVIDENCE.md)
+
+## Repository map
+
+| Path | Purpose |
 |---|---|
-| `rtl/` | Implemented RV32I/RV32M packages, core, pipeline, ALU, decoder, regfile, control, memory |
-| `verification/environment/` | Self-checking RTL unit and pipeline testbenches used by the Stage 3 regressions |
-| `tests/` | Directed (per extension), random, corner-case, integration tests |
-| `dataset/` | `raw/`, `processed/`, `training/`, `reports/` (features, coverage, runs, bin_dictionary CSVs) |
-| `matlab/` | Preprocessing, models, selection, evaluation, active learning, visualization |
-| `scripts/` | Simulation, dataset and automation scripts |
-| `documentation/` | Architecture, verification, ML and research docs |
-| `reports/` | Generated regression/coverage/experiment reports |
+| `rtl/` | Active corrected processor |
+| `verification/`, `scripts/simulation/` | Testbenches and runners |
+| `ml/` | Active static extractor, model components, and selection engine |
+| `data/` | Role-aware manifest tooling, schema, and one real development record |
+| `models/` | Verified bundle and prediction access |
+| `results/` | Hash-bound saved-result table and reader |
+| `scripts/`, `tests/integration/` | Windows entry point and automated checks |
+| `docs/` | Architecture, methodology, usage, evidence, and source mapping |
 
-## Key documents
-- `PROJECT_PLAN.md` - stages, deliverables, exit criteria
-- `IMPLEMENTATION_LOG.md` - running progress log
-- `documentation/architecture/` - ISA scope, module definitions, microarchitecture
-- `documentation/verification/` - component responsibilities, compile order
-- `documentation/machine_learning/` - dataset schemas, MATLAB ML architecture
-- `documentation/vivado_setup.md` - creating the `.xpr` project
-- `documentation/machine_learning/stage15_final_integration.md` - integrated
-  saved-evidence validation and reproduction limits
-
-## Integrity rules
-No fabricated simulation or ML results. No post-execution data as model input.
-Offline replay is never presented as real simulation savings. No claim of full
-RISC-V compliance without architectural-test validation.
-
-## Quick start
-```
-# Stage 1 (single-cycle golden core)
-scripts\simulation\run_stage1_xsim.bat                 # Vivado XSim (validated)
-python scripts/simulation/run_stage1.py                 # Verilator (Linux)
-
-# Stage 2 (5-stage pipeline vs golden core vs ISS)
-scripts\simulation\run_stage2_xsim.bat                 # Vivado XSim
-python scripts/simulation/run_stage2.py                 # Verilator (Linux)
-
-# Consolidated Stage 3 RV32M regression (209 tests; XSim or Verilator)
-scripts\simulation\run_stage3_regression_xsim.bat      # Windows CMD after Vivado setup
-wsl.exe --distribution Ubuntu --cd /mnt/c/RISC-V-ML-Test-Selection --exec python3 scripts/simulation/run_stage3_regression.py
-
-# Separate, explicit Stage 3.6 mutation campaign (long running; Verilator in WSL)
-wsl.exe --distribution Ubuntu --cd /mnt/c/RISC-V-ML-Test-Selection --exec python3 scripts/simulation/run_stage6_mutation.py
-
-# Full Stage 4 coverage + regression (230 cases; separate output/report per simulator)
-scripts\simulation\run_stage4_coverage_xsim.bat
-wsl.exe --distribution Ubuntu --cd /mnt/c/RISC-V-ML-Test-Selection --exec bash scripts/simulation/run_stage4_coverage_verilator.sh
-
-# Explicit Verilator-only mutation campaign
-wsl.exe --distribution Ubuntu --cd /mnt/c/RISC-V-ML-Test-Selection --exec python3 scripts/simulation/run_stage4_mutation.py
-
-# Stage 5 RV32A full XSim regression (Vivado CMD)
-scripts\simulation\run_stage5_a_xsim.bat
-
-# Stage 5 RV32A full Verilator regression (Windows CMD -> Ubuntu WSL)
-wsl.exe --distribution Ubuntu --cd /mnt/c/RISC-V-ML-Test-Selection --exec bash scripts/simulation/run_stage5_a_verilator.sh
-
-# Stage 5 Verilator mutation campaign (separate explicit command)
-wsl.exe --distribution Ubuntu --cd /mnt/c/RISC-V-ML-Test-Selection --exec python3 scripts/simulation/run_stage5_a_mutation.py
-
-# Stage 15 integrated saved-evidence validation (Windows CMD; no simulator rerun)
-scripts\machine_learning\validate_stage15.cmd
-```
-
-The Stage 4 coverage batch preserves all 209 C-disabled legacy cases and runs
-21 RV32IMC cases. Each case is checked against the independent software ISS;
-pipeline traces also match the golden RTL. It runs seven arithmetic, decoder,
-pipeline, divider, wrapper, and decompressor unit suites. Mutation evidence
-combines eight detections from the original run with focused C07/C09
-detections; this was not one fresh ten-mutant run. XSim mutation results are
-not claimed. See
-[`documentation/architecture/stage4_4_pipeline.md`](documentation/architecture/stage4_4_pipeline.md)
-and [`documentation/architecture/stage4_c_coverage_mutation.md`](documentation/architecture/stage4_c_coverage_mutation.md)
-for the fetch/retirement contract, coverage and mutation scope, dependencies,
-commands, reports, and expected markers. The Stage 4 file manifest is in
-[`documentation/verification/stage4_coverage_manifest.md`](documentation/verification/stage4_coverage_manifest.md).
-
-The Stage 5 A-extension specification, software, MEM transaction contract,
-commands, evidence, and limitations are described in
-[`documentation/architecture/stage5_0_rv32a_review.md`](documentation/architecture/stage5_0_rv32a_review.md).
-The software gate compared all 230 preserved Stage 4 images and traces in
-A-disabled mode. Stage 5 adds LR.W, SC.W, and nine word AMOs in the golden and
-pipeline cores while preserving C/M and A-disabled modes. See the architecture
-review for canonical Windows XSim and Windows CMD-to-WSL Verilator commands,
-report paths, mutation provenance, and limitations. No Stage 5 completion tag
-has been created.
-
-The consolidated Stage 3 regression runs all 209 current system tests on the
-single-cycle golden core and the M-enabled pipeline, compares architectural
-traces against the independent ISS, checks the cycle model and divider
-protocol counters, runs arithmetic/decoder/pipeline/divider/wrapper unit
-suites, and requires all 108 defined M dictionary bins and 16 pipeline events.
-The XSim command writes `reports/stage3_7_regression_xsim.txt` and a fresh
-`sim_out_stage3_7_xsim_<UTC>/` directory. Verilator writes
-`reports/stage3_7_regression_verilator.txt` and a fresh
-`sim_out_stage3_7_verilator_<UTC>/` directory. The mutation campaign is a
-separate command.
-
-The existing script filenames `run_stage4.py`, `run_stage5.py`, and their
-XSim counterparts are historical implementation-step names within the RV32M
-extension. They do not select RISC-V ISA stages or change the Stage 1/2
-scripts. The `run_stage3_regression` entry points reuse the final `run_stage5`
-suite while keeping Stage 3.5 reports and mutation-harness behavior separate.
-See [`documentation/architecture/stage3_rv32m_status.md`](documentation/architecture/stage3_rv32m_status.md)
-for implementation scope and separate simulator evidence, and
-[`documentation/verification/stage3_artifact_manifest.md`](documentation/verification/stage3_artifact_manifest.md)
-for the Stage 3 artifact manifest and reproducibility map.
+The frozen package at `reports/stage16_9b_release/release_package_v4` retains its original structure and producer provenance. [Integration source mapping](docs/INTEGRATION.md)

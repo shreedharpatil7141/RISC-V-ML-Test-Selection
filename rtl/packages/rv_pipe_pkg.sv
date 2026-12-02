@@ -8,6 +8,7 @@ package rv_pipe_pkg;
   typedef struct packed {
     logic  valid;
     word_t pc;
+    word_t fetch_fault_addr;
     word_t raw_insn;
     word_t insn;
     logic [4:0] ilen_bytes;
@@ -18,6 +19,7 @@ package rv_pipe_pkg;
   typedef struct packed {
     logic        valid;
     word_t       pc;
+    word_t       fetch_fault_addr;
     word_t       raw_insn;
     word_t       insn;
     logic [4:0]  ilen_bytes;
@@ -54,6 +56,7 @@ package rv_pipe_pkg;
   typedef struct packed {
     logic        valid;
     word_t       pc;
+    word_t       fetch_fault_addr;
     word_t       raw_insn;
     word_t       insn;
     logic [4:0]  ilen_bytes;

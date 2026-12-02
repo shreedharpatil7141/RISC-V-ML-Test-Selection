@@ -61,7 +61,7 @@ module rv_core_single
   output logic [4:0]  halt_ilen_bytes
 );
   // ---------------- Fetch ----------------
-  word_t pc, pc_after, pc_next, insn, raw_insn;
+  word_t pc, pc_after, pc_next, insn, raw_insn, fetch_fault_addr;
   logic [15:0] raw_parcel;
   logic [7:0] c_length_bits;
   logic c_is_compressed, c_is_32bit, c_unsupported_length;
@@ -88,6 +88,7 @@ module rv_core_single
     fetch_pc_misaligned = 1'b0;
     fetch_access_fault = 1'b0;
     fetch_unsupported = 1'b0;
+    fetch_fault_addr = pc;
     if (ENABLE_C) begin
       if (pc[0]) begin
         insn = 32'b0;
@@ -109,6 +110,7 @@ module rv_core_single
           insn = 32'b0;
           raw_insn = {16'b0, raw_parcel};
           fetch_access_fault = 1'b1;
+          fetch_fault_addr = pc + 32'd2;
         end else if (pc[1]) begin
           insn = {imem_rdata_next[15:0], imem_rdata[31:16]};
           raw_insn = insn;
@@ -291,7 +293,7 @@ module rv_core_single
     trap_value = 0;
     case (cause)
       HALT_FETCH_MISALIGN: begin architectural_cause = 0; trap_value = redirect ? target : pc; end
-      HALT_FETCH_ACCESS: begin architectural_cause = 1; trap_value = pc; end
+      HALT_FETCH_ACCESS: begin architectural_cause = 1; trap_value = fetch_fault_addr; end
       HALT_ILLEGAL: begin architectural_cause = 2; trap_value = raw_insn; end
       HALT_EBREAK: architectural_cause = 3;
       HALT_LOAD_MISALIGN: begin architectural_cause = 4; trap_value = is_a ? atomic_addr : alu_y; end

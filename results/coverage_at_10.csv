@@ -1,0 +1,6 @@
+policy,seed,budget,selected_count,covered_bin_count,pool_union_count_evaluator_only
+Full-suite reference,,20,18,60,60
+Predicted marginal coverage,,10,10,60,60
+Random,16501,10,10,56,60
+Random,16502,10,10,60,60
+Random,16503,10,10,60,60

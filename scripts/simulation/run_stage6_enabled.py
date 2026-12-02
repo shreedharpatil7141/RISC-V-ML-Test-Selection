@@ -89,12 +89,21 @@ def simulator_path(path):
     return str(Path(path).resolve()).replace("\\", "/")
 
 
-def run(args, cwd, log):
+def run(args, cwd, log, timeout=None):
     COMMAND_LOG.append({"argv":[str(x) for x in args],"cwd":str(Path(cwd).resolve()),"log":str(Path(log).resolve())})
     actual, executable = command_for(list(map(str, args)))
     try:
         result = subprocess.run(actual, cwd=cwd, text=True,
-                                stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+                                stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                                timeout=timeout)
+    except subprocess.TimeoutExpired as exc:
+        partial=exc.stdout or ""
+        if isinstance(partial,bytes): partial=partial.decode("utf-8",errors="replace")
+        diagnostic=(f"HOST_TIMEOUT seconds={timeout} executable={args[0]!r} args={list(args[1:])!r} "
+                    f"cwd={str(Path(cwd).resolve())!r}\n{partial}")
+        Path(log).write_text(diagnostic+"\n",encoding="utf-8",newline="\n")
+        print(f"FIRST_TOOL_TIMEOUT timeout={timeout} log={log}",file=sys.stderr,flush=True)
+        raise RuntimeError(diagnostic) from exc
     except OSError as exc:
         diagnostic = (f"LAUNCH_FAILURE executable={args[0]!r} args={list(args[1:])!r} "
                       f"resolved={executable!r} cwd={str(Path(cwd).resolve())!r} "

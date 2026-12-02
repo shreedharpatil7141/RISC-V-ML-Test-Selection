@@ -207,7 +207,7 @@ module rv_core_pipe
     trap_value = 0;
     case (fault_cause)
       HALT_FETCH_MISALIGN: begin architectural_cause = 0; trap_value = ex_mem.alu_y; end
-      HALT_FETCH_ACCESS: begin architectural_cause = 1; trap_value = ex_mem.pc; end
+      HALT_FETCH_ACCESS: begin architectural_cause = 1; trap_value = ex_mem.fetch_fault_addr; end
       HALT_ILLEGAL: begin architectural_cause = 2; trap_value = ex_mem.raw_insn; end
       HALT_EBREAK: architectural_cause = 3;
       HALT_LOAD_MISALIGN: begin architectural_cause = 4; trap_value = ex_mem.alu_y; end

@@ -26,7 +26,7 @@ module rv_if_stage
   logic [15:0] parcel;
   logic [7:0] length_bits;
   logic c_compressed, c_prefix32, c_long, c_illegal, c_hint;
-  word_t expanded, raw, execution_insn;
+  word_t expanded, raw, execution_insn, fetch_fault_addr;
   logic [4:0] instruction_bytes;
   halt_cause_e fetch_cause;
 
@@ -44,6 +44,7 @@ module rv_if_stage
     instruction_bytes = ENABLE_C ? 5'd2 : 5'd4;
     execution_insn = imem_rdata;
     raw = imem_rdata;
+    fetch_fault_addr = pc;
     fetch_cause = HALT_NONE;
     if (ENABLE_C) begin
       if (pc[0]) begin
@@ -69,6 +70,7 @@ module rv_if_stage
           if (!imem_next_valid) begin
             execution_insn = 32'b0;
             fetch_cause = HALT_FETCH_ACCESS;
+            fetch_fault_addr = pc + 32'd2;
           end
         end else begin
           raw = imem_rdata;
@@ -94,6 +96,7 @@ module rv_if_stage
     if_id_next = '0;
     if_id_next.valid = 1'b1;
     if_id_next.pc = pc;
+    if_id_next.fetch_fault_addr = fetch_fault_addr;
     if_id_next.raw_insn = raw;
     if_id_next.insn = ENABLE_C ? execution_insn : imem_rdata;
     if_id_next.ilen_bytes = instruction_bytes;

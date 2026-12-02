@@ -1,0 +1,43 @@
+{
+  "package_manifest_sha256": "20d852aaf6558a482356d0877db20e7654d1bfe8cb5dc1704907067e2d8177d5",
+  "populations": {
+    "training": {
+      "fit_membership": "196 historical train identities; use the split and authorized member list",
+      "paths": [
+        "reports/stage16_7b_final_models/run_20261118T_final_228_fit_v1_recovered_v4/authorized_final_training_rows.json",
+        "reports/stage16_7b_final_models/run_20261118T_final_228_fit_v1_recovered_v4/run_contract.json",
+        "reports/stage10_dataset/manifest.json",
+        "reports/stage10_dataset/split_assignments.csv",
+        "reports/stage10_dataset/features.csv",
+        "reports/stage10_dataset/coverage_labels.csv",
+        "reports/stage10_dataset/execution_costs.csv",
+        "reports/stage10_dataset/bin_dictionary.csv",
+        "reports/stage16_3_static_features_v1_4/features.csv",
+        "documentation/machine_learning/stage16/static_features_v1_4/schema.json"
+      ]
+    },
+    "development": {
+      "fit_membership": "32 development identities in the published fit",
+      "paths": [
+        "reports/stage16_7b_final_models/run_20261118T_final_228_fit_v1_recovered_v4/authorized_final_training_rows.json",
+        "reports/stage16_6b_development/run_20261118T_dev32_v1_3_12/development_manifest.json",
+        "reports/stage16_6b_development/run_20261118T_dev32_v1_3_12/duplicate_group_audit.json",
+        "reports/stage16_6b_development/run_20261118T_dev32_v1_3_12/static_auxiliary_features.json",
+        "reports/stage16_6b_development_observations/run_20261118T_dev32_v1_3_12_xsim.json",
+        "reports/stage16_6b_development_observations/run_20261118T_dev32_v1_3_12_verilator.json"
+      ]
+    },
+    "evaluation": {
+      "fit_membership": "None; consumed final-evaluation evidence",
+      "paths": [
+        "reports/stage16_8b_preparations/run_20261119T_final18_corrected_preoutcome_v1/evaluation_corpus_manifest.json",
+        "reports/stage16_8b_preparations/run_20261119T_final18_corrected_preoutcome_v1/evaluation_freeze.json",
+        "reports/stage16_8b_preparations/run_20261119T_final18_corrected_preoutcome_v1/predictor_input.json",
+        "reports/stage16_8b_preparations/run_20261119T_final18_corrected_preoutcome_v1/predictions.json",
+        "reports/stage16_8b_final_observations/run_saved_validation_v6/saved_run_validation.json",
+        "reports/stage16_8b_final_observations/run_saved_validation_v6/stage16_8b_xsim_observations.json",
+        "reports/stage16_8b_final_observations/run_saved_validation_v6/stage16_8b_verilator_observations.json"
+      ]
+    }
+  }
+}

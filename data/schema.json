@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Published Stage 16 development example",
+  "type": "object",
+  "required": [
+    "population",
+    "source",
+    "record"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "population": {
+      "const": "development"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "package_path",
+        "sha256"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "package_path": {
+          "const": "reports/stage16_7b_final_models/run_20261118T_final_228_fit_v1_recovered_v4/authorized_final_training_rows.json"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "record": {
+      "type": "object",
+      "required": [
+        "logical_id",
+        "group_id",
+        "configuration",
+        "role",
+        "features",
+        "simulators"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "logical_id": {
+          "type": "string",
+          "pattern": "^stage16_dev:"
+        },
+        "group_id": {
+          "type": "string",
+          "pattern": "^component:"
+        },
+        "configuration": {
+          "type": "string"
+        },
+        "role": {
+          "const": "development"
+        },
+        "features": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "number",
+              "null"
+            ]
+          }
+        },
+        "simulators": {
+          "type": "object",
+          "required": [
+            "xsim",
+            "verilator"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "xsim": {
+              "type": "object",
+              "required": [
+                "coverage",
+                "observed_cycles"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "coverage": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "bin_id",
+                      "state",
+                      "value"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "bin_id": {
+                        "type": "string"
+                      },
+                      "state": {
+                        "enum": [
+                          "observed_hit",
+                          "observed_zero",
+                          "inapplicable"
+                        ]
+                      },
+                      "value": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ]
+                      }
+                    },
+                    "oneOf": [
+                      {
+                        "properties": {
+                          "state": {
+                            "const": "observed_hit"
+                          },
+                          "value": {
+                            "const": 1
+                          }
+                        }
+                      },
+                      {
+                        "properties": {
+                          "state": {
+                            "const": "observed_zero"
+                          },
+                          "value": {
+                            "const": 0
+                          }
+                        }
+                      },
+                      {
+                        "properties": {
+                          "state": {
+                            "const": "inapplicable"
+                          },
+                          "value": {
+                            "const": null
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "observed_cycles": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              }
+            },
+            "verilator": {
+              "type": "object",
+              "required": [
+                "coverage",
+                "observed_cycles"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "coverage": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "bin_id",
+                      "state",
+                      "value"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "bin_id": {
+                        "type": "string"
+                      },
+                      "state": {
+                        "enum": [
+                          "observed_hit",
+                          "observed_zero",
+                          "inapplicable"
+                        ]
+                      },
+                      "value": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ]
+                      }
+                    },
+                    "oneOf": [
+                      {
+                        "properties": {
+                          "state": {
+                            "const": "observed_hit"
+                          },
+                          "value": {
+                            "const": 1
+                          }
+                        }
+                      },
+                      {
+                        "properties": {
+                          "state": {
+                            "const": "observed_zero"
+                          },
+                          "value": {
+                            "const": 0
+                          }
+                        }
+                      },
+                      {
+                        "properties": {
+                          "state": {
+                            "const": "inapplicable"
+                          },
+                          "value": {
+                            "const": null
+                          }
+                        }
+                      }
+                    ]
+                  }
+                },
+                "observed_cycles": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

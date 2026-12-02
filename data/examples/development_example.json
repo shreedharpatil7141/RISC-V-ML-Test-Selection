@@ -1,0 +1,3258 @@
+{
+  "population": "development",
+  "source": {
+    "package_path": "reports/stage16_7b_final_models/run_20261118T_final_228_fit_v1_recovered_v4/authorized_final_training_rows.json",
+    "sha256": "25289c474f577f85901129958e8fba55b8dc44f1cb94f2dd013b684780a26db6"
+  },
+  "record": {
+    "configuration": "rv32imac+zicsr+zifencei+priv-m",
+    "features": {
+      "amo_count": 0.0,
+      "atomic_ratio": 0.0,
+      "backward_control_edges": 1.0,
+      "basic_block_count": 6.0,
+      "branch_count": 1.0,
+      "branch_ratio": 0.05263157894736842,
+      "compressed_instruction_ratio": 0.0,
+      "control_flow_edge_count": 19.0,
+      "csr_immediate_source_count": 0.0,
+      "csr_ratio": 0.05263157894736842,
+      "csr_register_source_count": 1.0,
+      "cyclic_scc_count": 1.0,
+      "decoded_instruction_bytes": 76.0,
+      "decoded_instruction_count": 19.0,
+      "dependency_chain_max_instructions": 5.0,
+      "dependency_chain_mean_instructions": 2.0526315789473686,
+      "destination_register_writes": 15.0,
+      "direct_control_edges": 3.0,
+      "direct_jump_count": 2.0,
+      "direct_jump_ratio": 0.10526315789473684,
+      "distinct_nonzero_destination_registers": 11.0,
+      "distinct_nonzero_source_registers": 9.0,
+      "divrem_count": 0.0,
+      "fencei_count": 0.0,
+      "immediate_abs_16_255_ratio": 0.125,
+      "immediate_abs_ge256_ratio": 0.375,
+      "immediate_abs_lt16_ratio": 0.5,
+      "immediate_abs_mean_normalized": 0.04069050631369464,
+      "immediate_aligned16_ratio": 0.5,
+      "immediate_aligned4_ratio": 0.6875,
+      "immediate_count": 16.0,
+      "immediate_even_ratio": 0.8125,
+      "immediate_negative_ratio": 0.125,
+      "immediate_zero_ratio": 0.1875,
+      "indirect_jump_count": 0.0,
+      "indirect_jump_ratio": 0.0,
+      "integer_instruction_count": 19.0,
+      "largest_cyclic_scc_instructions": 1.0,
+      "load_count": 1.0,
+      "load_ratio": 0.05263157894736842,
+      "load_to_consumer_dependency_pairs": 2.0,
+      "lr_count": 0.0,
+      "m_extension_ratio": 0.0,
+      "m_result_to_consumer_dependency_pairs": 0.0,
+      "mul_count": 0.0,
+      "program_bytes": 532.0,
+      "program_zero_byte_ratio": 0.8872180451127819,
+      "raw_16bit_instruction_ratio": 0.0,
+      "raw_32bit_instruction_ratio": 1.0,
+      "raw_dependency_pairs_per_instruction": 0.6842105263157895,
+      "raw_dependency_pairs_window8": 13.0,
+      "sc_count": 0.0,
+      "semantic_arithmetic_ratio": 0.3684210526315789,
+      "semantic_compare_ratio": 0.0,
+      "semantic_logic_ratio": 0.0,
+      "semantic_shift_ratio": 0.05263157894736842,
+      "semantic_upper_ratio": 0.15789473684210525,
+      "source_register_references": 17.0,
+      "store_count": 2.0,
+      "store_ratio": 0.10526315789473684,
+      "transition_alu_branch_ratio": 0.05555555555555555,
+      "transition_alu_store_ratio": 0.1111111111111111,
+      "transition_atomic_alu_ratio": 0.0,
+      "transition_branch_branch_ratio": 0.0,
+      "transition_compressed_to_compressed_ratio": 0.0,
+      "transition_csr_csr_ratio": 0.0,
+      "transition_load_alu_ratio": 0.05555555555555555,
+      "transition_m_branch_ratio": 0.0,
+      "unique_byte_values": 40.0,
+      "x0_destination_writes": 3.0,
+      "x0_source_references": 4.0
+    },
+    "group_id": "component:9b7cfe5f8bab337ea12232f091072128d74a72c1c4208a670b526eb81b17029e",
+    "logical_id": "stage16_dev:dev_dependency_redirect_16102100",
+    "role": "development",
+    "simulators": {
+      "verilator": {
+        "coverage": [
+          {
+            "bin_id": "ARCH.OP.LUI",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.OP.AUIPC",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.JAL",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.OP.JALR",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.BEQ",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.OP.BNE",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.BLT",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.BGE",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.BLTU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.BGEU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.LB",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.LH",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.LW",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.OP.LBU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.LHU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SB",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SH",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SW",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.OP.ADDI",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.OP.SLTI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SLTIU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.XORI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.ORI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.ANDI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SLLI",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.OP.SRLI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SRAI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.ADD",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SUB",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.OP.SLL",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SLT",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SLTU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.XOR",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SRL",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SRA",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.OR",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AND",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.FENCE",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.FENCEI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.ECALL",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.EBREAK",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.CSRRW",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.OP.CSRRS",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.CSRRC",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.CSRRWI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.CSRRSI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.CSRRCI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.MRET",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.WFI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.MUL",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.MULH",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.MULHSU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.MULHU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.DIV",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.DIVU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.REM",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.REMU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.LR.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SC.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AMOSWAP.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AMOADD.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AMOXOR.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AMOAND.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AMOOR.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AMOMIN.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AMOMAX.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AMOMINU.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AMOMAXU.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.EXT.I",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.EXT.M",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.EXT.C",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.EXT.A",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.EXT.Z",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.EXT.PRIV",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.FORMAT.COMPRESSED",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.FORMAT.WORD32",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.Z.CSR_ACCESS",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.Z.CSR_WRITE",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.Z.FENCEI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.Z.CSR_ILLEGAL_FAULT",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.ATOMIC",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.AMOADD_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.AMOAND_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.AMOMAX_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.AMOMAXU_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.AMOMIN_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.AMOMINU_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.AMOOR_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.AMOSWAP_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.AMOXOR_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.LR_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.SC_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.ATTEMPTED",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "PIPE.RETIRED",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "PIPE.FAULTING",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.SQUASHED",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.ATTEMPTED",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.RETIRED",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.FAULTING",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "P.SQUASH.REDIRECT",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.SQUASH.FAULT",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.ADDI4SPN",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.LW",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.SW",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.NOP",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.ADDI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.JAL",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.LI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.ADDI16SP",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.LUI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.SRLI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.SRAI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.ANDI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.SUB",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.XOR",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.OR",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.AND",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.J",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.BEQZ",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.BNEZ",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.SLLI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.LWSP",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.JR",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.MV",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.EBREAK",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.JALR",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.ADD",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.SWSP",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.HINT.RETIRED",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.NOP.RETIRED",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "P.DIV.HALFWORD",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "P.DIV.METADATA_HOLD_CYCLES",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.SQUASH.REDIRECT",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "PIPE.SQUASH.FAULT",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.HAZARD.DIV_HOLD",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.ISSUE.MUL",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.COMPLETE.MUL",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.RETIRE.MUL",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.ISSUE.MULH",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.COMPLETE.MULH",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.RETIRE.MULH",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.ISSUE.MULHSU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.COMPLETE.MULHSU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.RETIRE.MULHSU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.ISSUE.MULHU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.COMPLETE.MULHU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.RETIRE.MULHU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.ISSUE.DIV",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.COMPLETE.DIV",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.RETIRE.DIV",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.ISSUE.DIVU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.COMPLETE.DIVU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.RETIRE.DIVU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.ISSUE.REM",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.COMPLETE.REM",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.RETIRE.REM",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.ISSUE.REMU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.COMPLETE.REMU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.RETIRE.REMU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.DIV.ISSUE",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.DIV.COMPLETE",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.DIV.RETIRE",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.DIV.ABORT",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.DIV.RESTART",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.DIV.CONSECUTIVE",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.LOAD_USE.RS1",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.LOAD_USE.RS2",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.FAULT.DIV_START_SUPPRESSED",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.SQUASH.REDIRECT",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.SQUASH.FAULT",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.DIV.WRONG_PATH_SUPPRESSED",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.FWD.RS1.EXMEM",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.FWD.RS1.MEMWB",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.FWD.RS2.EXMEM",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.FWD.RS2.MEMWB",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.OP.MUL",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.ISSUE.MUL",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.COMPLETE.MUL",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.RETIRE.MUL",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.OP.MULH",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.ISSUE.MULH",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.COMPLETE.MULH",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.RETIRE.MULH",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.OP.MULHSU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.ISSUE.MULHSU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.COMPLETE.MULHSU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.RETIRE.MULHSU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.OP.MULHU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.ISSUE.MULHU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.COMPLETE.MULHU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.RETIRE.MULHU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.OP.DIV",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.ISSUE.DIV",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.COMPLETE.DIV",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.RETIRE.DIV",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.OP.DIVU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.ISSUE.DIVU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.COMPLETE.DIVU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.RETIRE.DIVU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.OP.REM",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.ISSUE.REM",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.COMPLETE.REM",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.RETIRE.REM",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.OP.REMU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.ISSUE.REMU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.COMPLETE.REMU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.RETIRE.REMU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS1.SIGN.NEG",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS1.SIGN.NONNEG",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS1.CLASS.ZERO",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS1.CLASS.POS_ONE",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS1.CLASS.NEG_ONE",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS1.CLASS.SMIN",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS1.CLASS.SMAX",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS1.CLASS.OTHER",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS1.CLASS.UMAX",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS2.SIGN.NEG",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS2.SIGN.NONNEG",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS2.CLASS.ZERO",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS2.CLASS.POS_ONE",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS2.CLASS.NEG_ONE",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS2.CLASS.SMIN",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS2.CLASS.SMAX",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS2.CLASS.OTHER",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS2.CLASS.UMAX",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.ALIAS.RD_EQ_RS1",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.ALIAS.RD_EQ_RS2",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RD.X0",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.CORNER.DIV_ZERO_QUOT",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.CORNER.DIV_ZERO_REM",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.CORNER.SIGNED_OVERFLOW_QUOT",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.CORNER.SIGNED_OVERFLOW_REM",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.CORNER.QUOT_ZERO",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.CORNER.QUOT_ONE",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.CORNER.QUOT_NEGATIVE",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.CORNER.REM_ZERO",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.CORNER.REM_NEGATIVE",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.SQUASH.REDIRECT.M",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.SQUASH.FAULT.M",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.FAULT.DIV_START_SUPPRESSED",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.FWD.RS1.EXMEM",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.FWD.RS1.MEMWB",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.FWD.RS2.EXMEM",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.FWD.RS2.MEMWB",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.LOAD_USE.RS1",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.LOAD_USE.RS2",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.DIV.CONSECUTIVE",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.DIV.WRONG_PATH_SUPPRESSED",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.RD.X0",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.START_CYCLE",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C01",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C02",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C03",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C04",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C05",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C06",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C07",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C08",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C09",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C10",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C11",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C12",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C13",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C14",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C15",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C16",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C17",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C18",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C19",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C20",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C21",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C22",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C23",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C24",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C25",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C26",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C27",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C28",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C29",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C30",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C31",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C32",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C33",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.00",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.01",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.02",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.03",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.04",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.05",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.06",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.07",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.08",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.09",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.10",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.11",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.12",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.13",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.14",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.15",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.MACHINE_MODE",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.MRET",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.TRAP.CAUSE.1",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.TRAP.CAUSE.2",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.TRAP.CAUSE.3",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.TRAP.CAUSE.4",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.TRAP.CAUSE.5",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.TRAP.CAUSE.6",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.TRAP.CAUSE.7",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.TRAP.CAUSE.11",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.IRQ.CAUSE.3",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.IRQ.CAUSE.7",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.IRQ.CAUSE.11",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "CROSS.MACHINE.FAULT_IRQ_OVERLAP",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "EXCLUDED.RVV",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "EXCLUDED.FP",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "EXCLUDED.RVWMO",
+            "state": "inapplicable",
+            "value": null
+          }
+        ],
+        "observed_cycles": 31.0
+      },
+      "xsim": {
+        "coverage": [
+          {
+            "bin_id": "ARCH.OP.LUI",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.OP.AUIPC",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.JAL",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.OP.JALR",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.BEQ",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.OP.BNE",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.BLT",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.BGE",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.BLTU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.BGEU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.LB",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.LH",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.LW",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.OP.LBU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.LHU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SB",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SH",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SW",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.OP.ADDI",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.OP.SLTI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SLTIU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.XORI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.ORI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.ANDI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SLLI",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.OP.SRLI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SRAI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.ADD",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SUB",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.OP.SLL",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SLT",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SLTU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.XOR",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SRL",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SRA",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.OR",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AND",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.FENCE",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.FENCEI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.ECALL",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.EBREAK",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.CSRRW",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.OP.CSRRS",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.CSRRC",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.CSRRWI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.CSRRSI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.CSRRCI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.MRET",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.WFI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.MUL",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.MULH",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.MULHSU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.MULHU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.DIV",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.DIVU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.REM",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.REMU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.LR.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.SC.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AMOSWAP.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AMOADD.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AMOXOR.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AMOAND.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AMOOR.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AMOMIN.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AMOMAX.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AMOMINU.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.OP.AMOMAXU.W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.EXT.I",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.EXT.M",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.EXT.C",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.EXT.A",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.EXT.Z",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.EXT.PRIV",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.FORMAT.COMPRESSED",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.FORMAT.WORD32",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.Z.CSR_ACCESS",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.Z.CSR_WRITE",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "ARCH.Z.FENCEI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.Z.CSR_ILLEGAL_FAULT",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.ATOMIC",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.AMOADD_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.AMOAND_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.AMOMAX_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.AMOMAXU_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.AMOMIN_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.AMOMINU_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.AMOOR_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.AMOSWAP_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.AMOXOR_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.LR_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "ARCH.A.SC_W",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.ATTEMPTED",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "PIPE.RETIRED",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "PIPE.FAULTING",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.SQUASHED",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.ATTEMPTED",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.RETIRED",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.FAULTING",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "P.SQUASH.REDIRECT",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.SQUASH.FAULT",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.ADDI4SPN",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.LW",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.SW",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.NOP",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.ADDI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.JAL",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.LI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.ADDI16SP",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.LUI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.SRLI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.SRAI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.ANDI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.SUB",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.XOR",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.OR",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.AND",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.J",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.BEQZ",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.BNEZ",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.SLLI",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.LWSP",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.JR",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.MV",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.EBREAK",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.JALR",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.ADD",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.FAMILY.SWSP",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.HINT.RETIRED",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.C.NOP.RETIRED",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "P.DIV.HALFWORD",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "P.DIV.METADATA_HOLD_CYCLES",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.SQUASH.REDIRECT",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "PIPE.SQUASH.FAULT",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.HAZARD.DIV_HOLD",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.ISSUE.MUL",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.COMPLETE.MUL",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.RETIRE.MUL",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.ISSUE.MULH",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.COMPLETE.MULH",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.RETIRE.MULH",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.ISSUE.MULHSU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.COMPLETE.MULHSU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.RETIRE.MULHSU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.ISSUE.MULHU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.COMPLETE.MULHU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.RETIRE.MULHU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.ISSUE.DIV",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.COMPLETE.DIV",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.RETIRE.DIV",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.ISSUE.DIVU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.COMPLETE.DIVU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.RETIRE.DIVU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.ISSUE.REM",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.COMPLETE.REM",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.RETIRE.REM",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.ISSUE.REMU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.COMPLETE.REMU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.RETIRE.REMU",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.DIV.ISSUE",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.DIV.COMPLETE",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.DIV.RETIRE",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.DIV.ABORT",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.DIV.RESTART",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.DIV.CONSECUTIVE",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.LOAD_USE.RS1",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.LOAD_USE.RS2",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.FAULT.DIV_START_SUPPRESSED",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.SQUASH.REDIRECT",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.SQUASH.FAULT",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.DIV.WRONG_PATH_SUPPRESSED",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.FWD.RS1.EXMEM",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.FWD.RS1.MEMWB",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.FWD.RS2.EXMEM",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PIPE.M.FWD.RS2.MEMWB",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "A.OP.MUL",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.ISSUE.MUL",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.COMPLETE.MUL",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.RETIRE.MUL",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.OP.MULH",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.ISSUE.MULH",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.COMPLETE.MULH",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.RETIRE.MULH",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.OP.MULHSU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.ISSUE.MULHSU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.COMPLETE.MULHSU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.RETIRE.MULHSU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.OP.MULHU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.ISSUE.MULHU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.COMPLETE.MULHU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.RETIRE.MULHU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.OP.DIV",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.ISSUE.DIV",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.COMPLETE.DIV",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.RETIRE.DIV",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.OP.DIVU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.ISSUE.DIVU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.COMPLETE.DIVU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.RETIRE.DIVU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.OP.REM",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.ISSUE.REM",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.COMPLETE.REM",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.RETIRE.REM",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.OP.REMU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.ISSUE.REMU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.COMPLETE.REMU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.RETIRE.REMU",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS1.SIGN.NEG",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS1.SIGN.NONNEG",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS1.CLASS.ZERO",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS1.CLASS.POS_ONE",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS1.CLASS.NEG_ONE",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS1.CLASS.SMIN",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS1.CLASS.SMAX",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS1.CLASS.OTHER",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS1.CLASS.UMAX",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS2.SIGN.NEG",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS2.SIGN.NONNEG",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS2.CLASS.ZERO",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS2.CLASS.POS_ONE",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS2.CLASS.NEG_ONE",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS2.CLASS.SMIN",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS2.CLASS.SMAX",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS2.CLASS.OTHER",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RS2.CLASS.UMAX",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.ALIAS.RD_EQ_RS1",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.ALIAS.RD_EQ_RS2",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.RD.X0",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.CORNER.DIV_ZERO_QUOT",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.CORNER.DIV_ZERO_REM",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.CORNER.SIGNED_OVERFLOW_QUOT",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.CORNER.SIGNED_OVERFLOW_REM",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.CORNER.QUOT_ZERO",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.CORNER.QUOT_ONE",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.CORNER.QUOT_NEGATIVE",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.CORNER.REM_ZERO",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "A.CORNER.REM_NEGATIVE",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.SQUASH.REDIRECT.M",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.SQUASH.FAULT.M",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.FAULT.DIV_START_SUPPRESSED",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.FWD.RS1.EXMEM",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.FWD.RS1.MEMWB",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.FWD.RS2.EXMEM",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.FWD.RS2.MEMWB",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.LOAD_USE.RS1",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.LOAD_USE.RS2",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.DIV.CONSECUTIVE",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.DIV.WRONG_PATH_SUPPRESSED",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.RD.X0",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.START_CYCLE",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C01",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C02",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C03",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C04",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C05",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C06",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C07",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C08",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C09",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C10",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C11",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C12",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C13",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C14",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C15",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C16",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C17",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C18",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C19",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C20",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C21",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C22",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C23",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C24",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C25",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C26",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C27",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C28",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C29",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C30",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C31",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C32",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "B.ABORT.C33",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.00",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.01",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.02",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.03",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.04",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.05",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.06",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.07",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.08",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.09",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.10",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.11",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.12",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.13",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.14",
+            "state": "observed_hit",
+            "value": 1
+          },
+          {
+            "bin_id": "P.PIPE_EVENT.15",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.MACHINE_MODE",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.MRET",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.TRAP.CAUSE.1",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.TRAP.CAUSE.2",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.TRAP.CAUSE.3",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.TRAP.CAUSE.4",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.TRAP.CAUSE.5",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.TRAP.CAUSE.6",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.TRAP.CAUSE.7",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.TRAP.CAUSE.11",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.IRQ.CAUSE.3",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.IRQ.CAUSE.7",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "PRIV.IRQ.CAUSE.11",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "CROSS.MACHINE.FAULT_IRQ_OVERLAP",
+            "state": "observed_zero",
+            "value": 0
+          },
+          {
+            "bin_id": "EXCLUDED.RVV",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "EXCLUDED.FP",
+            "state": "inapplicable",
+            "value": null
+          },
+          {
+            "bin_id": "EXCLUDED.RVWMO",
+            "state": "inapplicable",
+            "value": null
+          }
+        ],
+        "observed_cycles": 31.0
+      }
+    }
+  }
+}

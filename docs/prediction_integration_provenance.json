@@ -1,0 +1,71 @@
+{
+  "baseline_commit": "c15e8f99c8ae9ad66b7335eafddeaae052198e21",
+  "package_manifest_sha256": "20d852aaf6558a482356d0877db20e7654d1bfe8cb5dc1704907067e2d8177d5",
+  "historical_producer_helper": {
+    "historical_source_reference": "reports/stage16_4_coverage_recoveries/run_20261117T_control_checkpoint_recovery_v3/original_producer_source_snapshot/scripts/machine_learning/stage16_4/s16_4_positive_score.m",
+    "hash_confirmation_reference": "reports/stage16_post_release/targeted_development_v1/sentinel_training_v1/verified_run_v3/input_provenance.json",
+    "active_file": "ml/stages/stage16_4/s16_4_positive_score.m",
+    "raw_sha256": "b114dbf6615e874cfea93d8a3b36eede5e1523f6d2528d4c621e08565e910c04",
+    "scope": "The historical paths document the origin of the promoted bytes. The active file supplies the helper at runtime."
+  },
+  "integration_tool_hashes": {
+    "method": "SHA-256 over UTF-8 source bytes with CRLF normalized to LF.",
+    "files": {
+      "scripts/project.cmd": "b95c1d14783f62123d80b60665893fdac43f73aabcd5a2c29de06c7e18005045",
+      "scripts/project.py": "0ec0df038b943814216a6e6e675a26f58b6e6145119b61b227e7cda12831c3f9",
+      "scripts/release_artifacts.py": "5eae43912a2ad029d0f24f2c1ec36860386f404ee28a62651a713a97f3cea2ba",
+      "ml/pipeline.py": "2aae6d39d40a052fd751a6e70e47fb3dca5b3713d0fca9b653f6b3f01249b7e6",
+      "ml/predict.py": "b0db87e57a918e7508d10f7dc7ca307de93b5795ac446b7ecb136df0ea42f03b",
+      "ml/run_frozen_inference.m": "07739a78c2d151d4b26d2d28ccfde99eb31d81bd157b725350132c639b2feaad",
+      "models/access.py": "c72cacec4dec73b32ff48c89d74068d47de17d725d63eb4a294c93845a6a3804"
+    }
+  },
+  "native_prediction": {
+    "status": "PASS",
+    "matlab": "R2025a native Windows",
+    "command_template": "scripts\\project.cmd predict --matlab \"C:\\Program Files\\MATLAB\\R2025a\\bin\\matlab.exe\" --output-dir local_runs\\predictor_only_owner_v1",
+    "prior_attempt": {
+      "status": "FAILED_BEFORE_EXPORT",
+      "detail": "Undefined s16_4_positive_score; restored the recorded helper before retry."
+    },
+    "native_exit_code": 0,
+    "elapsed_seconds": 120.86,
+    "matlab_completion_marker": "STAGE16_7B_INFERENCE PASS candidates=18 views=8 bins=277 outcome_fields=0",
+    "sealed_assets": {
+      "bundle": {
+        "package_path": "reports/stage16_7b_final_models/run_20261118T_final_228_fit_v1_recovered_v4/final_model_bundle.mat",
+        "sha256": "1df3e940351608bfd59e1bdafe7e292ed6077af3995c3aa1b1f5f98c8e83d011"
+      },
+      "predictor_input": {
+        "package_path": "reports/stage16_8b_preparations/run_20261119T_final18_corrected_preoutcome_v1/predictor_input.json",
+        "sha256": "1f7866aa20d0f038d250dcd635f33f0ceb0d7198a83e7df199e595904a07f6a7"
+      },
+      "reference_predictions": {
+        "package_path": "reports/stage16_8b_preparations/run_20261119T_final18_corrected_preoutcome_v1/predictions.json",
+        "sha256": "fa768c92809cf89db417adf07d1686062a32a4de40bda9810ae7ac9646d85126"
+      }
+    },
+    "readback": {
+      "status": "PASS",
+      "saved_prediction_sha256": "fa768c92809cf89db417adf07d1686062a32a4de40bda9810ae7ac9646d85126",
+      "reference_prediction_sha256": "fa768c92809cf89db417adf07d1686062a32a4de40bda9810ae7ac9646d85126",
+      "byte_identical_to_reference": true,
+      "feature_count": 71,
+      "candidate_identities": 18,
+      "candidate_view_rows": 144,
+      "reachable_bins_per_view": 277,
+      "coverage_probabilities": 29232,
+      "inapplicable_bins": 10656,
+      "coverage_abstentions": 0,
+      "predicted_cycle_values": 144,
+      "maximum_absolute_difference": {
+        "probability": 0.0,
+        "cycles": 0.0
+      },
+      "absolute_tolerance": 1e-12,
+      "relative_tolerance": 1e-10
+    },
+    "feature_order_source": "reports/stage16_8b_preparations/run_20261119T_final18_corrected_preoutcome_v1/predictor_input.json",
+    "scope": "The previously executed native run used the sealed predictor-only inputs and fixed model. This record captures its verified output hash and checks. The published reference supplies the byte-identical JSON."
+  }
+}

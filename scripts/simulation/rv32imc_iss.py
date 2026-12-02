@@ -233,7 +233,7 @@ def run(words, c_enabled=False, max_steps=2_000_000, m_events=None, divider_cost
         elif ilen == 32:
             if pc + 4 > MEM_BYTES:
                 if machine_enabled:
-                    enter_trap(1, pc, pc)
+                    enter_trap(1, pc + 2, pc)
                     continue
                 cause = CAUSE_FETCH_ACCESS
                 break

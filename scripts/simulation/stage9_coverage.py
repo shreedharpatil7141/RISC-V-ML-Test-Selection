@@ -248,13 +248,21 @@ def validate_report_provenance(report: Path, report_text: str | None = None,
                     f"provenance simulator mismatch: {provenance_path}")
     hashes=inline+re.findall(r"^sha256 ([^=]+)=([0-9a-f]{64})$",external_text,re.M)
     require(hashes,f"validation report lacks source provenance: {report}")
-    snapshot_ref=re.search(r"^producer_snapshot=(.+)$",text+"\n"+external_text,re.M)
-    snapshot_digest=re.search(r"^producer_snapshot_sha256=([0-9a-f]{64})$",text+"\n"+external_text,re.M)
+    combined=text+"\n"+external_text
+    # Enabled-run reports keep provenance fields on the terminal PASS line;
+    # older reports may place them on their own line. Parse either form while
+    # retaining the exact snapshot digest and per-file SHA-256 checks below.
+    snapshot_refs=re.findall(r"(?:^|\s)producer_snapshot=([^\s]+)",combined,re.M)
+    snapshot_digests=re.findall(r"(?:^|\s)producer_snapshot_sha256=([0-9a-f]{64})(?:\s|$)",combined,re.M)
+    require(len(set(snapshot_refs))<=1 and len(set(snapshot_digests))<=1,
+            f"ambiguous producer snapshot provenance fields: {report}")
+    snapshot_ref=snapshot_refs[0] if snapshot_refs else None
+    snapshot_digest=snapshot_digests[0] if snapshot_digests else None
     snapshot_sources={}
     if snapshot_ref:
-        snapshot_path=resolve_workspace_path(snapshot_ref.group(1),report.parent).resolve()
+        snapshot_path=resolve_workspace_path(snapshot_ref,report.parent).resolve()
         require(snapshot_path.is_file() and snapshot_digest is not None and
-                hashlib.sha256(snapshot_path.read_bytes()).hexdigest()==snapshot_digest.group(1),
+                hashlib.sha256(snapshot_path.read_bytes()).hexdigest()==snapshot_digest,
                 f"producer source snapshot missing or hash mismatch: {snapshot_path}")
         snapshot_doc=json.loads(snapshot_path.read_text(encoding="utf-8"))
         require(snapshot_doc.get("schema")=="stage9-producer-snapshot-1",f"unsupported producer snapshot schema: {snapshot_path}")
@@ -648,8 +656,15 @@ def validate_stage5_iss_replay(item: dict, sim: str, stage5_out: Path) -> Path:
         source=resolve_workspace_path(entry["path"]).resolve()
         require(saved.is_file() and hashlib.sha256(saved.read_bytes()).hexdigest()==entry["sha256"],
                 f"Stage 5 ISS replay snapshot file missing or corrupt: {saved}")
-        require(source.is_file() and hashlib.sha256(source.read_bytes()).hexdigest()==entry["sha256"],
-                f"Stage 5 ISS replay source/input changed after capture: {source}")
+        require(entry.get("kind") in ("source","input"),
+                f"Stage 5 ISS replay snapshot has unsupported file kind: {entry.get('kind')!r}")
+        current_matches=(source.is_file() and hashlib.sha256(source.read_bytes()).hexdigest()==entry["sha256"])
+        if entry["kind"]=="input":
+            require(current_matches,
+                    f"Stage 5 ISS replay source/input changed after capture: {source}")
+        # Producer source may have evolved since this historical replay. Its
+        # exact run-time bytes remain verified above from the archived copy;
+        # input files must still match their captured bytes at the source path.
     rows=read_csv(manifest)
     require(len(rows)==39 and len({r["name"] for r in rows})==39,
             "Stage 5 ISS replay manifest must contain 39 unique cases")

@@ -55,6 +55,11 @@ def require(ok, message):
     if not ok: raise RuntimeError(message)
 
 
+def validate_base_inventory(rows, final_evaluation=False):
+    if not final_evaluation:
+        require(len(rows) == 13, "Stage 7 case inventory mismatch")
+
+
 def read_tsv_records(path, expected_fields, label):
     with path.open(newline="", encoding="ascii") as src:
         reader=csv.DictReader(src,delimiter="\t")
@@ -140,11 +145,64 @@ def main():
     global_args.add_argument("--case-list",type=Path)
     global_args.add_argument("--stage8", action="store_true", help="run the Stage 8 extended prepared inventory")
     global_args.add_argument("--cases-only",action="store_true",help="skip decoder unit; execute only the explicitly selected prepared cases")
+    global_args.add_argument("--stage16-pilot",action="store_true",help="guarded eight-case Stage 16 engineering-pilot inventory")
+    global_args.add_argument("--stage16-development",action="store_true",help="guarded 32-case Stage 16 development inventory")
+    global_args.add_argument("--stage16-final-evaluation",action="store_true",help="guarded exact 18-case sealed final evaluation inventory")
+    global_args.add_argument("--output-dir",type=Path,help="explicit fresh output directory")
     args = global_args.parse_args()
+    host_timeout_seconds=3600 if (args.stage16_pilot or args.stage16_development or args.stage16_final_evaluation) else None
+    def run_tool(argv,cwd,log):
+        return launch.run(argv,cwd,log,timeout=host_timeout_seconds)
     prep = Path(args.prepared).resolve()
-    prep_text=(prep / "stage7_preparation.txt").read_text(encoding="ascii")
-    marker = "STAGE7_PREPARATION READY stage6_compat=259 stage7_cases=13 images=13 references=13 errors=0"
-    require(marker in prep_text, "prepared Stage 7 inventory missing")
+    require(sum((args.stage16_pilot,args.stage16_development,args.stage16_final_evaluation))<=1, "select only one Stage 16 role")
+    require(not args.stage16_pilot or (args.stage8 and args.case_list is not None and not args.case and not args.cases_only),
+            "--stage16-pilot requires --stage8 and exactly one --case-list")
+    require(not args.stage16_development or (args.stage8 and args.case_list is not None and not args.case and not args.cases_only),
+            "--stage16-development requires --stage8 and exactly one --case-list")
+    require(not args.stage16_final_evaluation or (args.stage8 and args.case_list is not None and not args.case and not args.cases_only),
+            "--stage16-final-evaluation requires --stage8 and exactly one --case-list")
+    prep_inventory=(prep/"final_evaluation_manifest.json" if args.stage16_final_evaluation else
+                    prep.parent/"development_manifest.json" if args.stage16_development else
+                    prep/("stage16_6a_pilot_manifest.json" if args.stage16_pilot else "stage7_preparation.txt"))
+    prep_text=prep_inventory.read_text(encoding="utf-8" if (args.stage16_pilot or args.stage16_development or args.stage16_final_evaluation) else "ascii")
+    final_contract=json.loads(prep_text) if args.stage16_final_evaluation else None
+    if args.stage16_final_evaluation:
+        require(final_contract.get("role")=="final_evaluation" and final_contract.get("program_count")==18 and
+                len(final_contract.get("identities",[]))==18 and len(set(final_contract["identities"]))==18,
+                "Stage 16 final-evaluation contract has wrong role/count/identities")
+    marker = "STAGE16_6A_PILOT_PREPARATION READY cases=8" if args.stage16_pilot else \
+        "STAGE7_PREPARATION READY stage6_compat=259 stage7_cases=13 images=13 references=13 errors=0"
+    if args.stage16_development:
+        development_contract=json.loads(prep_text)
+        require(development_contract.get("status")=="STAGE16_6B_DEVELOPMENT_PREPARATION_READY" and
+                development_contract.get("role")=="development" and development_contract.get("program_count")==32 and
+                development_contract.get("development_observations_generated")==0 and development_contract.get("final_programs_generated")==0,
+                "Stage 16 development contract has wrong role/count status")
+        for path,key in ((prep/"m_manifest.csv","m_manifest_sha256"),(prep.parent/"pre_execution_metadata.json","metadata_sha256"),
+                         (prep.parent/"iss_reference_manifest.json","iss_manifest_sha256"),
+                         (prep.parent/"static_auxiliary_features.json","static_features_sha256"),
+                         (prep.parent/"duplicate_group_audit.json","duplicate_audit_sha256"),
+                         (prep/"development_case_list.txt","case_list_sha256"),
+                         (prep/"stage8_preparation.txt","stage8_preparation_sha256")):
+            require(path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest()==development_contract.get(key),
+                    f"Stage 16 development preparation artifact hash mismatch: {path}")
+    elif not args.stage16_final_evaluation:
+        require(marker in prep_text, "prepared Stage 7/Stage 16 pilot inventory missing")
+    pilot_contract=None
+    if args.stage16_pilot:
+        pilot_contract=json.loads(prep_text)
+        require(pilot_contract.get("status")=="STAGE16_6A_PILOT_PREPARATION_READY" and
+                pilot_contract.get("pilot_program_count")==8 and
+                pilot_contract.get("development_programs_generated")==0 and
+                pilot_contract.get("final_programs_generated")==0 and
+                pilot_contract.get("simulator_observations_generated")==0,
+                "Stage 16 pilot contract has wrong role/count status")
+        for rel,key in (("m_manifest.csv","m_manifest_sha256"),
+                        ("../pre_execution_metadata.json","pre_execution_metadata_sha256"),
+                        ("../iss_reference_manifest.json","iss_reference_manifest_sha256")):
+            artifact=(prep/rel).resolve()
+            require(artifact.is_file() and hashlib.sha256(artifact.read_bytes()).hexdigest()==pilot_contract.get(key),
+                    f"Stage 16 pilot preparation artifact hash mismatch: {artifact}")
     for line in prep_text.splitlines():
         m=re.fullmatch(r"(artifact_)?sha256 ([^=]+)=([0-9a-f]{64})",line)
         if not m: continue
@@ -152,11 +210,57 @@ def main():
         require(path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest()==m.group(3),
                 f"prepared provenance mismatch/missing file: {path}")
     rows = read_prepared_manifest(prep / "m_manifest.csv",stage8=args.stage8)
+    if args.stage16_development:
+        case_names=[x.strip() for x in (prep/"development_case_list.txt").read_text(encoding="ascii").splitlines() if x.strip()]
+        meta=json.loads((prep.parent/"pre_execution_metadata.json").read_text(encoding="utf-8"))
+        refs=json.loads((prep.parent/"iss_reference_manifest.json").read_text(encoding="utf-8"))
+        require(len(rows)==32 and len(case_names)==32 and len(set(case_names))==32 and len(meta)==32 and
+                set(case_names)=={r["name"] for r in rows}=={r["name"] for r in meta} and
+                [r["logical_id"] for r in meta]==development_contract.get("identities") and
+                len(refs.get("programs",[]))==32 and all(x.get("status")=="REFERENCE_PREPARATION_PASS" for x in refs["programs"]),
+                "Stage 16 development identities/reference inventory do not align")
+        for row,record in zip(rows,meta):
+            source=(prep/record["source_path"]).resolve(); image=(prep/record["image_path"]).resolve()
+            require(record.get("role")=="development" and record.get("predictor_input") is False and
+                    record.get("configuration")=="rv32imac+zicsr+zifencei+priv-m" and row.get("suite")=="stage8_seeded" and
+                    row.get("seed")==record.get("seed_hex") and row.get("source")==record.get("source_path") and
+                    row.get("hexpath")==f"@PREPARED@/{record['image_path']}" and source.is_file() and image.is_file() and
+                    hashlib.sha256(source.read_bytes()).hexdigest()==record.get("source_file_sha256") and
+                    hashlib.sha256(image.read_bytes()).hexdigest()==record.get("image_raw_sha256"),
+                    f"Stage 16 development identity/source/image mismatch: {record.get('logical_id')}")
+    if args.stage16_pilot:
+        case_path=prep/pilot_contract["case_list"]
+        case_names=[x.strip() for x in case_path.read_text(encoding="ascii").splitlines() if x.strip()]
+        meta=json.loads((prep.parent/"pre_execution_metadata.json").read_text(encoding="utf-8"))
+        require(len(meta)==8 and len(case_names)==8 and len(set(case_names))==8 and
+                set(case_names)=={r["name"] for r in rows} and
+                set(case_names)=={r["name"] for r in meta},
+                "Stage 16 pilot identities differ across preparation artifacts")
+        for record in meta:
+            image=(prep/record["image_path"]).resolve(); source=(prep/record["source_path"]).resolve()
+            require(image.is_file() and hashlib.sha256(image.read_bytes()).hexdigest()==record["image_raw_sha256"],
+                    f"Stage 16 pilot image hash mismatch: {image}")
+            require(source.is_file() and hashlib.sha256(source.read_bytes()).hexdigest()==record["source_file_sha256"],
+                    f"Stage 16 pilot source hash mismatch: {source}")
+            require(record.get("predictor_input") is False and record.get("role")=="engineering_pilot",
+                    "Stage 16 pilot identity/role leaked into predictor inventory")
+    if args.stage16_final_evaluation:
+        names=[x.strip() for x in args.case_list.read_text(encoding="ascii").splitlines() if x.strip()]
+        require(len(rows)==18 and len(names)==18 and len(set(names))==18 and
+                [r["name"] for r in rows]==names and [r["logical_id"] for r in final_contract["programs"]]==final_contract["identities"],
+                "Stage 16 final-evaluation identities differ across runner inputs")
     require(len({r["name"] for r in rows}) == len(rows), "duplicate case names in prepared inventory")
-    if args.stage8:
+    if args.stage8 and not args.stage16_final_evaluation:
         stage8_note=(prep / "stage8_preparation.txt").read_text(encoding="ascii")
-        match=re.search(r"STAGE8_PREPARATION READY base_cases=13 generated_cases=(\d+) total_cases=(\d+) errors=0",stage8_note)
-        require(match is not None and int(match.group(2)) == len(rows), "Stage 8 prepared inventory mismatch")
+        if args.stage16_pilot:
+            require("STAGE16_6A_PILOT_PREPARATION READY cases=8" in stage8_note and len(rows)==8,
+                    "Stage 16 pilot prepared inventory mismatch")
+        elif args.stage16_development:
+            require("STAGE8_PREPARATION READY base_cases=0 generated_cases=32 total_cases=32 errors=0" in stage8_note and len(rows)==32,
+                    "Stage 16 development prepared inventory mismatch")
+        else:
+            match=re.search(r"STAGE8_PREPARATION READY base_cases=13 generated_cases=(\d+) total_cases=(\d+) errors=0",stage8_note)
+            require(match is not None and int(match.group(2)) == len(rows), "Stage 8 prepared inventory mismatch")
         for line in stage8_note.splitlines():
             source_item=re.fullmatch(r"sha256 (.+)=([0-9a-f]{64})",line)
             if source_item:
@@ -170,7 +274,7 @@ def main():
                 require(path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest()==digest,
                         f"Stage 8 prepared artifact provenance mismatch: {path}")
     else:
-        require(len(rows) == 13, "Stage 7 case inventory mismatch")
+        validate_base_inventory(rows, args.stage16_final_evaluation)
     require(not (args.case and args.case_list),"use either --case or --case-list")
     require(not args.cases_only or args.stage8,"--cases-only requires --stage8")
     selected_names=([x.strip() for x in args.case_list.read_text(encoding="utf-8").splitlines() if x.strip()]
@@ -179,6 +283,15 @@ def main():
     run_rows=[row for row in rows if selected_names is None or row["name"] in set(selected_names)]
     require(len(run_rows)==(len(rows) if selected_names is None else len(selected_names)),
             f"selected case missing from manifest: {selected_names}")
+    if args.stage16_final_evaluation:
+        require(len(run_rows)==18 and [r["name"] for r in run_rows]==final_contract["names"],
+                "Stage 16 final-evaluation runner accepts exactly the sealed 18 cases")
+    if args.stage16_development:
+        require(len(run_rows)==32 and all(r["suite"]=="stage8_seeded" for r in run_rows),
+                "Stage 16 development runner accepts exactly 32 development cases")
+    if args.stage16_pilot:
+        require(len(run_rows)==8 and all(r["suite"]=="stage8_seeded" for r in run_rows),
+                "Stage 16 pilot runner accepts exactly eight pilot-only cases")
     if args.stage8 and args.cases_only:
         require(len(run_rows)==23 and {r["name"] for r in run_rows}=={r["name"] for r in rows},
                 "Stage 8 cases-only selection must be the complete 23-case Stage 8 manifest")
@@ -195,6 +308,14 @@ def main():
         path = shutil.which(tool)
         require(path is not None and Path(path).is_file(), f"simulator preflight missing {tool}")
         launch.TOOLS[tool] = str(Path(path).resolve())
+    tool_versions={}
+    for tool,path in launch.TOOLS.items():
+        try:
+            probe=subprocess.run([path,"--version"],capture_output=True,text=True,timeout=30,check=False)
+            tool_versions[tool]={"executable":path,"return_code":probe.returncode,
+                                 "version":(probe.stdout+probe.stderr).strip()[:4000]}
+        except Exception as exc:
+            tool_versions[tool]={"executable":path,"probe_error":f"{type(exc).__name__}: {exc}"}
     if args.sim == "verilator":
         require(any(shutil.which(c) for c in ("g++", "clang++", "c++")), "C++ compiler missing")
     else:
@@ -202,15 +323,17 @@ def main():
         require(launch.COMSPEC is not None, "COMSPEC/cmd.exe missing for XSim batch executables")
     stamp = __import__("datetime").datetime.now(__import__("datetime").timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     run_kind = ("selected_stage8" if args.stage8 and (args.case_list or args.cases_only) else (f"focused_{args.case}" if args.case else "full"))
-    out = ROOT / f"sim_out_{'stage8' if args.stage8 else 'stage7'}_{args.sim}_{run_kind}_{stamp}"
+    out = args.output_dir.resolve() if args.output_dir else ROOT / f"sim_out_{'stage8' if args.stage8 else 'stage7'}_{args.sim}_{run_kind}_{stamp}"
     require(not out.exists(), f"output directory exists: {out}")
     out.mkdir()
+    (out/"tool_versions.json").write_text(json.dumps(tool_versions,indent=2)+"\n",encoding="utf-8",newline="\n")
     selection_path=out/"selection_manifest.csv"
     write_selection_manifest(selection_path,run_rows,stage8=args.stage8)
     command_records={"owner_command": [sys.executable, *sys.argv], "commands": {}}
     commands_file=out/"commands.json"
     def record_command(label, argv, cwd):
-        command_records["commands"][label]={"argv":[str(x) for x in argv],"cwd":str(Path(cwd).resolve())}
+        command_records["commands"][label]={"argv":[str(x) for x in argv],"cwd":str(Path(cwd).resolve()),
+            "host_timeout_seconds":host_timeout_seconds}
         commands_file.write_text(json.dumps(command_records,indent=2)+"\n",encoding="utf-8",newline="\n")
     commands_file.write_text(json.dumps(command_records,indent=2)+"\n",encoding="utf-8",newline="\n")
     rtl = ROOT / "scripts/simulation/stage4_4_rtl.f"
@@ -232,27 +355,86 @@ def main():
         source_paths += [ROOT/"verification/stage8/rv_stage8_components.sv",ROOT/"verification/environment/tb_rv_stage8.sv",
                          ROOT/"verification/environment/tb_rv_stage8_components.sv",HERE/"stage8_scenarios.py",
                          HERE/"run_stage8_enabled.py",prep/"stage8_preparation.txt"]
+    if args.stage16_development:
+        dev_protocol=ROOT/"documentation/machine_learning/stage16/protocol_v1_3_12/protocol.json"
+        dev_protocol_seal=ROOT/"documentation/machine_learning/stage16/protocol_v1_3_12/protocol.sha256"
+        dev_spec=json.loads(dev_protocol.read_text(encoding="utf-8"))
+        require(hashlib.sha256(dev_protocol.read_bytes()).hexdigest()==development_contract.get("protocol_sha256")==
+                dev_protocol_seal.read_text(encoding="ascii").split()[0].lower(),"Stage 16 development protocol seal mismatch")
+        require(dev_spec.get("status")=="FROZEN_FOR_PROSPECTIVE_DEVELOPMENT" and
+                dev_spec.get("development_amendment",{}).get("generator_sha256")==development_contract.get("generator_sha256"),
+                "Stage 16 development protocol/generator contract mismatch")
+        for rel,digest in dev_spec["development_amendment"]["generator_dependencies"].items():
+            dependency=ROOT/rel
+            require(dependency.is_file() and hashlib.sha256(dependency.read_bytes()).hexdigest()==digest,
+                    f"Stage 16 development dependency hash mismatch: {dependency}")
+        for rel,digest in dev_spec["development_amendment"]["execution_sources"].items():
+            execution_source=ROOT/rel
+            require(execution_source.is_file() and hashlib.sha256(execution_source.read_bytes()).hexdigest()==digest,
+                    f"Stage 16 development execution-source hash mismatch: {execution_source}")
+        generator=ROOT/"scripts/machine_learning/stage16_6b/development_corpus.py"
+        require(generator.is_file() and hashlib.sha256(generator.read_bytes()).hexdigest()==development_contract.get("generator_sha256"),
+                "Stage 16 development generator hash mismatch")
+        source_paths += [prep_inventory,prep.parent/"pre_execution_metadata.json",prep.parent/"iss_reference_manifest.json",
+                         prep.parent/"static_auxiliary_features.json",prep.parent/"duplicate_group_audit.json",
+                         prep/"development_case_list.txt",generator,dev_protocol,dev_protocol_seal,
+                         ROOT/"documentation/machine_learning/stage16/protocol_v1_3_3/protocol.json",
+                         ROOT/"documentation/machine_learning/stage16/protocol_v1_3_4/protocol.json",
+                         ROOT/"documentation/machine_learning/stage16/protocol_v1_3_5/protocol.json",
+                         ROOT/"documentation/machine_learning/stage16/protocol_v1_3_6/protocol.json",
+                         ROOT/"documentation/machine_learning/stage16/protocol_v1_3_7/protocol.json",
+                         ROOT/"documentation/machine_learning/stage16/protocol_v1_3_8/protocol.json",
+                         ROOT/"documentation/machine_learning/stage16/protocol_v1_3_9/protocol.json",
+                         ROOT/"documentation/machine_learning/stage16/protocol_v1_3_10/protocol.json",
+                         ROOT/"documentation/machine_learning/stage16/protocol_v1_3_11/protocol.json",
+                         ROOT/"documentation/machine_learning/stage16/protocol_v1_3_2/protocol.json",
+                         ROOT/"documentation/machine_learning/stage16/protocol_v1_3_1/protocol.json",
+                         ROOT/"documentation/machine_learning/stage16/protocol_v1_3/protocol.json"]
+        source_paths += [ROOT/rel for rel in dev_spec["development_amendment"]["generator_dependencies"]]
+        source_paths += [ROOT/rel for rel in dev_spec["development_amendment"]["execution_sources"]]
+    if args.stage16_pilot:
+        source_paths += [prep/"stage16_6a_pilot_manifest.json",
+                         ROOT/"scripts/machine_learning/stage16_6a/pilot_corpus.py",
+                         ROOT/"scripts/machine_learning/stage16_6a/pilot_observations.py",
+                         ROOT/"scripts/machine_learning/stage16_6a/role_access.py",
+                         ROOT/"documentation/machine_learning/stage16/protocol_v1_1/protocol.json",
+                         ROOT/"documentation/machine_learning/stage16/protocol_v1_1/protocol.sha256",
+                         ROOT/"documentation/machine_learning/stage16/protocol_v1_2/protocol.json",
+                         ROOT/"documentation/machine_learning/stage16/protocol_v1_2/protocol.sha256",
+                         ROOT/"documentation/machine_learning/stage16/role_access_manifest_v1_2.json"]
     source_paths += sorted(rtl_sources)
-    input_paths=[prep/"stage7_preparation.txt",prep/"m_manifest.csv",selection_path]
+    input_paths=[prep_inventory,prep/"m_manifest.csv",selection_path]
+    if args.stage16_pilot:
+        input_paths += [prep.parent/"pre_execution_metadata.json",prep.parent/"iss_reference_manifest.json",
+                        prep/"pilot_case_list.txt",ROOT/"documentation/machine_learning/stage16/protocol_v1_1/protocol.json",
+                        ROOT/"documentation/machine_learning/stage16/protocol_v1_2/protocol.json"]
+    if args.stage16_development:
+        input_paths += [prep.parent/"pre_execution_metadata.json",prep.parent/"iss_reference_manifest.json",
+                        prep.parent/"static_auxiliary_features.json",prep.parent/"duplicate_group_audit.json",
+                        prep/"development_case_list.txt",prep_inventory,
+                        ROOT/"documentation/machine_learning/stage16/protocol_v1_3_12/protocol.json",
+                        ROOT/"documentation/machine_learning/stage16/protocol_v1_3_12/protocol.sha256"]
     if args.stage8: input_paths.append(prep/"stage8_preparation.txt")
     for row in run_rows:
         input_paths += [resolve_image(row),prep/"m_iss"/f"{row['name']}.trace",
                         prep/"m_iss"/f"{row['name']}.trap.tsv",prep/"m_iss"/f"{row['name']}.z.tsv"]
+        if args.stage16_pilot or args.stage16_development:
+            input_paths.append(prep/row["source"])
     snapshot_file=capture_snapshot(out/"producer_snapshot",source_paths,input_paths,
                                    [sys.executable,str(HERE/"run_stage7_enabled.py"),*sys.argv[1:]])
     tops = (("golden", "tb_rv_core_stage8"), ("pipe", "tb_rv_pipe_stage8")) if args.stage8 else \
            (("golden", "tb_rv_core_stage7"), ("pipe", "tb_rv_pipe_stage7"))
     snapshots = {}
     if args.sim == "verilator":
-        if not args.cases_only:
+        if not args.cases_only and not args.stage16_pilot and not args.stage16_development:
             unit_obj=out/"obj_decoder_machine"; unit_obj.mkdir()
             unit_build=["verilator","-sv","--binary","--timing","-Wno-fatal","-Wno-lint","-Wno-style",
                         "-f",rtl,env/"tb_rv_decoder_machine.sv","--top-module","tb_rv_decoder_machine",
                         "-Mdir",unit_obj,"-o","decoder_machine"]
             record_command("build_decoder_machine",unit_build,ROOT)
-            launch.run(unit_build,ROOT,out/"decoder_machine.build.log")
+            run_tool(unit_build,ROOT,out/"decoder_machine.build.log")
             record_command("run_decoder_machine",[unit_obj/"decoder_machine"],ROOT)
-            launch.run([unit_obj/"decoder_machine"],ROOT,out/"decoder_machine.unit.log")
+            run_tool([unit_obj/"decoder_machine"],ROOT,out/"decoder_machine.unit.log")
             require("STAGE7_DECODER_UNIT PASS checks=15 errors=0" in (out/"decoder_machine.unit.log").read_text(encoding="utf-8"),
                     "Verilator M-mode decoder unit did not pass")
         build_errors={}
@@ -264,7 +446,7 @@ def main():
                         "-f",rtl,*top_sources,"--top-module",top,"-Mdir",obj,"-o",name]
             record_command(f"build_{name}",build_args,ROOT)
             try:
-                launch.run(build_args, ROOT, out/f"{name}.build.log")
+                run_tool(build_args, ROOT, out/f"{name}.build.log")
                 binary=obj/name
                 require(binary.is_file(), f"missing successful build output: {binary}")
                 snapshots[name]=("verilator",binary)
@@ -275,25 +457,25 @@ def main():
         xdir=out/"xsim"; xdir.mkdir()
         absfl=out/"stage7_rtl_abs.f"
         absfl.write_text("".join(str((ROOT/ln.strip()).resolve()).replace("\\","/")+"\n" for ln in rtl.read_text(encoding="utf-8").splitlines() if ln.strip()),encoding="utf-8",newline="\n")
-        launch.run(["xvlog","-sv","-f",launch.simulator_path(absfl)],xdir,out/"xvlog_rtl.log")
+        run_tool(["xvlog","-sv","-f",launch.simulator_path(absfl)],xdir,out/"xvlog_rtl.log")
         compile_sources=["tb_rv_core.sv","tb_rv_pipe_stage4.sv","tb_rv_stage7.sv"]
         if args.stage8: compile_sources.append("tb_rv_stage8.sv")
         for source in compile_sources:
             args0=["xvlog","-sv",launch.simulator_path(env/source)]
             record_command(f"compile_{source}",args0,xdir)
-            launch.run(args0,xdir,out/(source+".compile.log"))
-        if not args.cases_only:
+            run_tool(args0,xdir,out/(source+".compile.log"))
+        if not args.cases_only and not args.stage16_pilot:
             args0=["xvlog","-sv",launch.simulator_path(env/"tb_rv_decoder_machine.sv")]
-            record_command("compile_decoder_machine",args0,xdir); launch.run(args0,xdir,out/"decoder_machine.compile.log")
+            record_command("compile_decoder_machine",args0,xdir); run_tool(args0,xdir,out/"decoder_machine.compile.log")
             args0=["xelab","-debug","off","tb_rv_decoder_machine","-s","decoder_machine"]
-            record_command("elab_decoder_machine",args0,xdir); launch.run(args0,xdir,out/"decoder_machine.elab.log")
+            record_command("elab_decoder_machine",args0,xdir); run_tool(args0,xdir,out/"decoder_machine.elab.log")
             args0=["xsim","decoder_machine","--runall","--log",launch.simulator_path(out/"decoder_machine.unit.log")]
-            record_command("run_decoder_machine",args0,xdir); launch.run(args0,xdir,out/"decoder_machine.launch.log")
+            record_command("run_decoder_machine",args0,xdir); run_tool(args0,xdir,out/"decoder_machine.launch.log")
             require("STAGE7_DECODER_UNIT PASS checks=15 errors=0" in (out/"decoder_machine.unit.log").read_text(encoding="utf-8"),
                     "XSim M-mode decoder unit did not pass")
         for name,top in tops:
             args0=["xelab","-debug","off",top,"-s",name]
-            record_command(f"elab_{name}",args0,xdir); launch.run(args0,xdir,out/(name+".elab.log"))
+            record_command(f"elab_{name}",args0,xdir); run_tool(args0,xdir,out/(name+".elab.log"))
             snapshots[name]=("xsim",name)
 
     full=gold_pipe=trap_count=csr_commits=mret_count=fencei_count=div_irq_aborts=0
@@ -328,11 +510,11 @@ def main():
                     args0=["xsim",exe,"--runall","--log",launch.simulator_path(log)]
                     for p in plus: args0 += ["--testplusarg",p[1:]]
                     record_command(f"run_{name}_{kind}",args0,out/"xsim")
-                    launch.run(args0,out/"xsim",out/f"{name}.{kind}.launch.log")
+                    run_tool(args0,out/"xsim",out/f"{name}.{kind}.launch.log")
                 else:
                     args0=[exe,*plus]
                     record_command(f"run_{name}_{kind}",args0,ROOT)
-                    launch.run(args0,ROOT,log)
+                    run_tool(args0,ROOT,log)
             except Exception as exc:
                 launch_errors[kind]=f"{type(exc).__name__}: {exc}"
         for kind in ("golden","pipe"):
@@ -407,7 +589,9 @@ def main():
             cause=int(event["mcause"],16)
             (irq_causes if cause & 0x80000000 else sync_causes).add(cause & 0x7fffffff)
     report_prefix="stage8" if args.stage8 else "stage7"
-    report=ROOT/"reports"/f"{report_prefix}_{args.sim}_{run_kind}_{stamp}.txt"; report.parent.mkdir(exist_ok=True)
+    report=(out/f"{report_prefix}_{args.sim}_campaign_report.txt" if args.output_dir else
+            ROOT/"reports"/f"{report_prefix}_{args.sim}_{run_kind}_{stamp}.txt")
+    report.parent.mkdir(parents=True,exist_ok=True)
     files=source_paths
     verify_snapshot(snapshot_file)
     digest="\n".join(f"sha256 {p.relative_to(ROOT).as_posix()}={hashlib.sha256(p.read_bytes()).hexdigest()}" for p in files)
